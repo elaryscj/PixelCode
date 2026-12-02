@@ -1,5 +1,25 @@
 # PixelCode Arena release notes
 
+## v0.9.5-beta (2 December 2026)
+
+Code freeze moved to Friday, 4 December 2026, 23:59 (see README).
+
+### Added
+- **Jumping feels precise.** Tap jump for a short hop, hold it for the full jump (the full jump is unchanged, so every map plays as before). A jump pressed just before landing is no longer lost. Jumping into the rim of a floor above slides you into the gap instead of stopping you.
+- **Ceiling hits** land with a flash, sparks, falling grit, the block jolting, the character squashing and a steel clank; harder landings squash the character too.
+- **Respawn:** the character bursts into its own pixels and a teleport beam rebuilds it at the last safe spot.
+- **Doors** stop the action for a split second and punch the camera in when they open.
+- **Arena depth:** the city backdrop drifts with the player (parallax), a soft light follows the character, doors light the wall around them (red sealed, amber with a task open, cyan open).
+- **Race music:** a synthesized layer swells over the lo-fi track when the rival is ahead or one door is left, and drives hard once every door is open. It follows the music volume.
+- **Icicles** redrawn: ice clusters with a frosted cap, a glint and melt drips, hanging from frost on the ceiling.
+
+### Fixed
+- FROST LINE: the spot under a dropping icicle could be saved as the respawn point, so the player died again on every respawn (90 repeat deaths in a 100-second simulation, now 0).
+
+### Tested
+- Backend tests: 57 passed (bot pathfinder on all 6 maps with the corner correction). Frontend type check and build. Physics simulations: full jump height unchanged (14.8), short hop 7.2, buffered jump, corner correction, respawn safety on all 6 maps. Checked in the browser on practice maps 0 and 3.
+
+
 ## v0.9.4-beta (25 November 2026)
 
 ### Added
@@ -36,7 +56,7 @@
 
 ## v0.9.1-beta (24 November 2026)
 
-Released after the code freeze (23 November) as an exception: the arena looked unfinished next to other 2D games, and players could jump up through the floors. Tested on staging and production before the tag.
+Released after the original code freeze date (23 November, later moved to 4 December) as an exception: the arena looked unfinished next to other 2D games, and players could jump up through the floors. Tested on staging and production before the tag.
 
 ### Changed
 - **Solid floors.** Fixed platforms are solid blocks: you bump your head on the underside and the sides stop you. Lifts, blinking and crumbling blocks stay one-way. Same rules in the browser (physics.ts) and in the bot's server copy (BotPhysics.java).

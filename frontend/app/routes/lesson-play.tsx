@@ -1,4 +1,5 @@
-import { before, feel, newFeel } from "~/game/feel";
+import { raceTension, useTension } from "~/lib/tension";
+import { before, doorHitStop, feel, newFeel, spriteTransform, stage, teleportBack } from "~/game/feel";
 // app/routes/lesson-play.tsx — /lesson/:code/play : a student's run in a lesson. Everyone in the class gets the
 // same map and the same four tasks; a door opens only with an accepted solution. The teacher watches the table.
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -25,7 +26,7 @@ import {
 import { getMap, worldTime } from "~/game/maps";
 import { burst, doorOpenFx, flash, shake } from "~/components/game/fx";
 import { sfx } from "~/lib/sfx";
-import { CHAR_H, CHAR_W, DOORS, createPlayer, doorRespawn, respawn, stepPlayer, type CrumbleState } from "~/game/physics";
+import { CHAR_H, CHAR_W, DOORS, createPlayer, doorRespawn, stepPlayer, type CrumbleState } from "~/game/physics";
 import { ApiError } from "~/api/http";
 
 export function meta() {
@@ -58,6 +59,7 @@ function LessonPlayScreen() {
   const skin = getCurrentUser()?.activeSkin ?? "neon_ronin";
   const unlockedCount = state?.unlocked ?? 0;
   const unlocked = Array.from({ length: unlockedCount }, (_, i) => i + 1);
+  useTension(raceTension(unlockedCount, null, DOORS, state?.status !== "RUNNING"));
 
   const feelRef = useRef(newFeel());
 
@@ -154,6 +156,7 @@ function LessonPlayScreen() {
     const d = map.doors.find((x) => x.num === num);
     sfx.doorOpen();
     flash(arenaRef.current);
+    doorHitStop(arenaRef.current, player.current);
     if (d) {
       doorOpenFx(arenaRef.current, d.x + 3.25, d.y);
       burst(arenaRef.current, d.x + 3, d.y + 6, { count: 12, spread: 70 });
@@ -172,7 +175,7 @@ function LessonPlayScreen() {
         const num = nearRef.current;
         if (num === unlockedRef.current.length + 1) void openDoor(num);
       }
-      if (e.code === "KeyR") respawn(player.current);
+      if (e.code === "KeyR") teleportBack(arenaRef.current, spriteDom.current, player.current, false);
       if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) e.preventDefault();
     };
     const up = (e: KeyboardEvent) => {
@@ -215,10 +218,9 @@ function LessonPlayScreen() {
         );
         feel(arenaRef.current, p, b, res, feelRef.current, dt);
         if (res.hitHazard) {
-          burst(arenaRef.current, p.x + CHAR_W / 2, p.y + 4, { color: "#FE2C96", count: 22, spread: 60 });
           shake(arenaRef.current, 10);
           sfx.hazard();
-          respawn(p);
+          teleportBack(arenaRef.current, spriteDom.current, p);
           setFalls((f) => f + 1);
         }
         if (res.nearDoor !== nearRef.current) setNear(res.nearDoor);
@@ -236,11 +238,12 @@ function LessonPlayScreen() {
         }
       }
       animateMap(arenaRef.current, map, t, false, crumble.current);
+      stage(arenaRef.current, p);
       if (playerDom.current) {
         playerDom.current.style.left = `${p.x}%`;
         playerDom.current.style.bottom = `${p.y}%`;
       }
-      if (spriteDom.current) spriteDom.current.style.transform = `scaleX(${p.facingLeft ? -1 : 1})`;
+      if (spriteDom.current) spriteDom.current.style.transform = spriteTransform(p);
       skinRef.current?.setAnim(!p.isGrounded ? (p.vy > 0 ? "jump" : "fall") : Math.abs(p.vx) > 0.08 ? "walk" : "idle");
       tPrev = t;
       id = requestAnimationFrame(loop);
@@ -272,7 +275,7 @@ function LessonPlayScreen() {
           keys={keys.current}
           canInteract={near !== null && near === unlockedCount + 1}
           onInteract={() => near && near === unlockedCount + 1 && void openDoor(near)}
-          onRespawn={() => respawn(player.current)}
+          onRespawn={() => teleportBack(arenaRef.current, spriteDom.current, player.current, false)}
         />
       )}
       <div className="hidden pointer-coarse:portrait:flex fixed inset-0 z-[55] flex-col items-center justify-center gap-6 bg-[#050814]/95 text-center px-8">
@@ -313,7 +316,7 @@ function LessonPlayScreen() {
             className="absolute z-20 pointer-events-none"
             style={{ left: `${map.start.x}%`, bottom: `${map.start.y}%`, width: `${CHAR_W}%`, height: `${CHAR_H}%` }}
           >
-            <div ref={spriteDom} className="relative w-full h-full">
+            <div ref={spriteDom} className="relative w-full h-full origin-bottom">
               <AnimatedSkin ref={skinRef} id={skin} className="w-full h-full" fillBox />
             </div>
           </div>

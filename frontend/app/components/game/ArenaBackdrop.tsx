@@ -92,13 +92,28 @@ function ArenaBackdropImpl({ map, tone }: { map: MapDef; tone: Tone }) {
         }}
       />
 
-      {/* far silhouette (lit by the haze) and the nearer dark one */}
-      <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none" shapeRendering="crispEdges">
+      {/* far silhouette (lit by the haze) and the nearer dark one. Both drift against the player's
+          position (--pc-px / --pc-py, set every frame by stage() in feel.ts): far = slow, near = faster. */}
+      <svg
+        className="absolute inset-0 w-full h-full"
+        viewBox="0 0 100 100"
+        preserveAspectRatio="none"
+        shapeRendering="crispEdges"
+        style={{ transform: "translate(calc(var(--pc-px, 0) * -1%), calc(var(--pc-py, 0) * 0.6%)) scale(1.04)" }}
+      >
         <g fill={mood.haze} opacity={0.13} transform="translate(0 -12) scale(1 1.12)">
           {far.map((s, i) => (
             <rect key={i} x={s.x} y={s.y} width={s.w} height={s.h} />
           ))}
         </g>
+      </svg>
+      <svg
+        className="absolute inset-0 w-full h-full"
+        viewBox="0 0 100 100"
+        preserveAspectRatio="none"
+        shapeRendering="crispEdges"
+        style={{ transform: "translate(calc(var(--pc-px, 0) * -2.4%), calc(var(--pc-py, 0) * 1.4%)) scale(1.07)" }}
+      >
         <g fill="#02030a" opacity={0.8}>
           {shapes.map((s, i) => (
             <rect key={i} x={s.x} y={s.y} width={s.w} height={s.h} opacity={s.o ?? 1} />

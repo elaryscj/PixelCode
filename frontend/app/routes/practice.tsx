@@ -1,6 +1,7 @@
 // app/routes/practice.tsx
 // Solo practice: run any arena map offline. Doors open instantly with E (no challenge, no rating).
-import { before, feel, newFeel } from "~/game/feel";
+import { raceTension, useTension } from "~/lib/tension";
+import { before, doorHitStop, feel, newFeel, spriteTransform, stage, teleportBack } from "~/game/feel";
 import { useEffect, useRef, useState } from "react";
 import { ClientOnly } from "~/lib/currentUser";
 import ScreenLoading from "~/components/ScreenLoading";
@@ -16,7 +17,7 @@ import { burst, doorOpenFx, flash, shake } from "~/components/game/fx";
 import { sfx } from "~/lib/sfx";
 import ChallengeModal from "~/components/game/ChallengeModal";
 import { checkPractice, getPracticeChallenge, type PracticeChallenge } from "~/api/stats";
-import { CHAR_H, CHAR_W, DOORS, createPlayer, doorRespawn, respawn, stepPlayer, type CrumbleState } from "~/game/physics";
+import { CHAR_H, CHAR_W, DOORS, createPlayer, doorRespawn, stepPlayer, type CrumbleState } from "~/game/physics";
 
 export function meta() {
   return [{ title: "Practice | PixelCode Arena" }];
@@ -57,6 +58,7 @@ function PracticeScreen() {
   const touch = typeof window !== "undefined" && window.matchMedia?.("(pointer: coarse)").matches;
   const [elapsed, setElapsed] = useState(0);
   const [finished, setFinished] = useState<number | null>(null);
+  useTension(raceTension(unlocked.length, null, DOORS, finished !== null));
   const [deaths, setDeaths] = useState(0);
 
   const feelRef = useRef(newFeel());
@@ -108,6 +110,7 @@ function PracticeScreen() {
     const d = map.doors.find((x) => x.num === num);
     sfx.doorOpen();
     flash(arenaRef.current);
+    doorHitStop(arenaRef.current, player.current);
     if (d) {
       doorOpenFx(arenaRef.current, d.x + 3.25, d.y);
       burst(arenaRef.current, d.x + 3, d.y + 6, { count: 12, spread: 70 });
@@ -159,7 +162,7 @@ function PracticeScreen() {
         }
       }
       setHints(false);
-      if (e.code === "KeyR") respawn(player.current);
+      if (e.code === "KeyR") teleportBack(arenaRef.current, spriteDom.current, player.current, false);
       if (e.code === "Escape") navigate("/");
       if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.code)) e.preventDefault();
     };
@@ -216,10 +219,9 @@ function PracticeScreen() {
           }
         }
         if (res.hitHazard) {
-          burst(arenaRef.current, p.x + CHAR_W / 2, p.y + 4, { color: "#FE2C96", count: 22, spread: 60 });
           shake(arenaRef.current, 10);
           sfx.hazard();
-          respawn(p);
+          teleportBack(arenaRef.current, spriteDom.current, p);
           setDeaths((d) => d + 1);
         }
         if (res.nearDoor !== nearRef.current) setNear(res.nearDoor);
@@ -231,13 +233,13 @@ function PracticeScreen() {
         if (++frame % 15 === 0) setElapsed((now - startedAt.current) / 1000);
       }
       animateMap(arenaRef.current, map, t, false, crumble.current);
+      stage(arenaRef.current, p);
       if (playerDom.current) {
         playerDom.current.style.left = `${p.x}%`;
         playerDom.current.style.bottom = `${p.y}%`;
       }
       if (spriteDom.current) {
-        const squash = p.bounced < 8 ? ` scaleY(${1.25 - p.bounced * 0.03})` : "";
-        spriteDom.current.style.transform = `scaleX(${p.facingLeft ? -1 : 1})${squash}`;
+        spriteDom.current.style.transform = spriteTransform(p);
       }
       skinRef.current?.setAnim(!p.isGrounded ? (p.vy > 0 ? "jump" : "fall") : Math.abs(p.vx) > 0.08 ? "walk" : "idle");
       tPrev = t;
@@ -362,7 +364,7 @@ function PracticeScreen() {
             className="absolute z-20 pointer-events-none"
             style={{ left: `${map.start.x}%`, bottom: `${map.start.y}%`, width: `${CHAR_W}%`, height: `${CHAR_H}%` }}
           >
-            <div ref={spriteDom} className="relative w-full h-full">
+            <div ref={spriteDom} className="relative w-full h-full origin-bottom">
               <AnimatedSkin ref={skinRef} id={skin} className="w-full h-full" fillBox />
             </div>
           </div>

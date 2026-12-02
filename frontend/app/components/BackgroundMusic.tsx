@@ -22,10 +22,17 @@ export function BackgroundMusic() {
   const { pathname } = useLocation();
   const isPlayPage = /^\/play(?:\/|$)/i.test(pathname);
 
-  // Keep both players at the current volume whenever it changes.
+  // Keep both players at the current volume whenever it changes; the race music (lib/tension.ts)
+  // ducks the lo-fi track while it swells.
   useEffect(() => {
     if (menuRef.current) menuRef.current.volume = volume;
     if (playRef.current) playRef.current.volume = volume;
+    const duck = (e: Event) => {
+      const level = Number((e as CustomEvent).detail) || 0;
+      if (playRef.current) playRef.current.volume = volume * (1 - 0.65 * level);
+    };
+    window.addEventListener("pc-tension", duck);
+    return () => window.removeEventListener("pc-tension", duck);
   }, [volume]);
 
   // Swap which playlist plays based on the route.
