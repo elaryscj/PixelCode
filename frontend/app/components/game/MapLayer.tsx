@@ -87,6 +87,7 @@ function PlatformView({ p, i, mirror, tone }: { p: PlatformDef; i: number; mirro
   return (
     <div
       data-plat={isDynamic(p) ? i : undefined}
+      data-block={isSolidBlock(p) ? i : undefined}
       className="absolute flex items-start justify-center overflow-hidden pointer-events-none"
       style={{
         left: `${mx(p.x, p.w)}%`,

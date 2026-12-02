@@ -231,3 +231,100 @@ export function doorOpenFx(arena: HTMLElement | null, x: number, y: number, tint
     ).onfinish = () => el.remove();
   }
 }
+
+/**
+ * Head hitting the underside of a steel block. x / y = the contact point (arena percentages), `strength`
+ * 0..1 from the upward speed. Layers: a white impact streak along the underside, sparks skidding along
+ * it and then dropping, grit shaken loose from the ceiling, and the block itself jolting up and back.
+ */
+export function ceilingImpact(arena: HTMLElement | null, x: number, y: number, strength: number, block?: HTMLElement | null) {
+  if (!arena || reduced()) return;
+  const s = Math.max(0.15, Math.min(1, strength));
+  const k = Math.max(0.6, arena.clientWidth / 600); // sizes scale with the arena
+  const px = (n: number) => `${(n * k).toFixed(1)}px`;
+  const add = (style: Partial<CSSStyleDeclaration>) => {
+    const el = document.createElement("div");
+    Object.assign(el.style, { position: "absolute", pointerEvents: "none", zIndex: "24", left: `${x}%`, bottom: `${y}%`, ...style });
+    arena.appendChild(el);
+    return el;
+  };
+  // flash right at the contact point
+  const glow = add({
+    width: px(26),
+    height: px(26),
+    marginLeft: px(-13),
+    marginBottom: px(-13),
+    borderRadius: "50%",
+    background: "radial-gradient(circle, rgba(255,255,255,0.95) 0 18%, rgba(1,228,255,0.45) 40%, rgba(1,228,255,0) 70%)",
+  });
+  glow.animate(
+    [
+      { transform: "scale(0.4)", opacity: 1 },
+      { transform: `scale(${1 + s * 0.8})`, opacity: 0 },
+    ],
+    { duration: 180, easing: "ease-out" },
+  ).onfinish = () => glow.remove();
+  // impact streak hugging the underside
+  const streak = add({
+    width: px(34),
+    height: px(2.5),
+    marginLeft: px(-17),
+    marginBottom: px(-1),
+    background: "#fff",
+    boxShadow: "0 0 8px #fff, 0 0 14px #01E4FF",
+  });
+  streak.animate(
+    [
+      { transform: "scaleX(0.3)", opacity: 1 },
+      { transform: `scaleX(${1.4 + s})`, opacity: 0 },
+    ],
+    { duration: 200, easing: "cubic-bezier(.1,.8,.3,1)" },
+  ).onfinish = () => streak.remove();
+  // sparks: skid sideways along the ceiling, then fall
+  const sparks = 4 + Math.round(s * 8);
+  for (let i = 0; i < sparks; i++) {
+    const side = i % 2 === 0 ? -1 : 1;
+    const hot = i % 3 !== 0;
+    const c = hot ? "#fde047" : "#ffffff";
+    const el = add({ width: px(3), height: px(3), background: c, boxShadow: `0 0 ${px(6)} ${c}` });
+    const skid = side * (8 + Math.random() * (14 + s * 30)) * k;
+    const drop = (22 + Math.random() * (20 + s * 40)) * k;
+    el.animate(
+      [
+        { transform: "translate(0,0) scale(1.4)", opacity: 1 },
+        { transform: `translate(${skid}px, ${2 + Math.random() * 3}px) scale(1)`, opacity: 1, offset: 0.35 },
+        { transform: `translate(${skid * 1.25}px, ${drop}px) scale(0.6)`, opacity: 0 },
+      ],
+      { duration: 380 + Math.random() * 320, easing: "cubic-bezier(.3,0,.9,.6)" },
+    ).onfinish = () => el.remove();
+  }
+  // grit / dust drifting down from the ceiling
+  const grit = 2 + Math.round(s * 5);
+  for (let i = 0; i < grit; i++) {
+    const sz = 2 + Math.random() * 2.5;
+    const el = add({
+      width: px(sz),
+      height: px(sz),
+      marginLeft: px((Math.random() - 0.5) * 40),
+      background: "rgba(190,200,220,0.85)",
+    });
+    el.animate(
+      [
+        { transform: "translate(0,0)", opacity: 0 },
+        { transform: "translate(0, 4px)", opacity: 0.9, offset: 0.15 },
+        { transform: `translate(${px((Math.random() - 0.5) * 16)}, ${px(40 + Math.random() * 50)})`, opacity: 0 },
+      ],
+      { duration: 700 + Math.random() * 600, delay: 40 + Math.random() * 160, easing: "cubic-bezier(.5,0,.9,.7)", fill: "backwards" },
+    ).onfinish = () => el.remove();
+  }
+  // the block takes the hit: a tiny jolt up and a flash along its edges
+  block?.animate(
+    [
+      { transform: "translateY(0)", filter: "brightness(1)" },
+      { transform: `translateY(-${1 + s * 2}px)`, filter: `brightness(${1.3 + s * 0.5})`, offset: 0.3 },
+      { transform: "translateY(0)", filter: "brightness(1)" },
+    ],
+    { duration: 170, easing: "ease-out" },
+  );
+  if (s > 0.55) shake(arena, 2 + s * 3);
+}

@@ -1,4 +1,4 @@
-import { before, feel, newFeel } from "~/game/feel";
+import { before, feel, newFeel, spriteTransform } from "~/game/feel";
 // app/routes/lesson-play.tsx — /lesson/:code/play : a student's run in a lesson. Everyone in the class gets the
 // same map and the same four tasks; a door opens only with an accepted solution. The teacher watches the table.
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -240,7 +240,7 @@ function LessonPlayScreen() {
         playerDom.current.style.left = `${p.x}%`;
         playerDom.current.style.bottom = `${p.y}%`;
       }
-      if (spriteDom.current) spriteDom.current.style.transform = `scaleX(${p.facingLeft ? -1 : 1})`;
+      if (spriteDom.current) spriteDom.current.style.transform = spriteTransform(p);
       skinRef.current?.setAnim(!p.isGrounded ? (p.vy > 0 ? "jump" : "fall") : Math.abs(p.vx) > 0.08 ? "walk" : "idle");
       tPrev = t;
       id = requestAnimationFrame(loop);
@@ -313,7 +313,7 @@ function LessonPlayScreen() {
             className="absolute z-20 pointer-events-none"
             style={{ left: `${map.start.x}%`, bottom: `${map.start.y}%`, width: `${CHAR_W}%`, height: `${CHAR_H}%` }}
           >
-            <div ref={spriteDom} className="relative w-full h-full">
+            <div ref={spriteDom} className="relative w-full h-full origin-bottom">
               <AnimatedSkin ref={skinRef} id={skin} className="w-full h-full" fillBox />
             </div>
           </div>

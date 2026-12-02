@@ -1,6 +1,6 @@
 // app/routes/practice.tsx
 // Solo practice: run any arena map offline. Doors open instantly with E (no challenge, no rating).
-import { before, feel, newFeel } from "~/game/feel";
+import { before, feel, newFeel, spriteTransform } from "~/game/feel";
 import { useEffect, useRef, useState } from "react";
 import { ClientOnly } from "~/lib/currentUser";
 import ScreenLoading from "~/components/ScreenLoading";
@@ -236,8 +236,7 @@ function PracticeScreen() {
         playerDom.current.style.bottom = `${p.y}%`;
       }
       if (spriteDom.current) {
-        const squash = p.bounced < 8 ? ` scaleY(${1.25 - p.bounced * 0.03})` : "";
-        spriteDom.current.style.transform = `scaleX(${p.facingLeft ? -1 : 1})${squash}`;
+        spriteDom.current.style.transform = spriteTransform(p);
       }
       skinRef.current?.setAnim(!p.isGrounded ? (p.vy > 0 ? "jump" : "fall") : Math.abs(p.vx) > 0.08 ? "walk" : "idle");
       tPrev = t;
@@ -362,7 +361,7 @@ function PracticeScreen() {
             className="absolute z-20 pointer-events-none"
             style={{ left: `${map.start.x}%`, bottom: `${map.start.y}%`, width: `${CHAR_W}%`, height: `${CHAR_H}%` }}
           >
-            <div ref={spriteDom} className="relative w-full h-full">
+            <div ref={spriteDom} className="relative w-full h-full origin-bottom">
               <AnimatedSkin ref={skinRef} id={skin} className="w-full h-full" fillBox />
             </div>
           </div>

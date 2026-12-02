@@ -1,4 +1,4 @@
-import { before, feel, newFeel } from "~/game/feel";
+import { before, feel, newFeel, spriteTransform } from "~/game/feel";
 // app/routes/game.tsx
 // Real-time duel: physics run in the browser, but doors, timers, finish and rating are decided by the server.
 import { useServerLabel } from "~/lib/serverRegion";
@@ -635,8 +635,7 @@ function GameScreen() {
           playerDomRef.current.style.bottom = `${p.y}%`;
         }
         if (playerSpriteRef.current) {
-          const squash = p.bounced < 8 ? ` scaleY(${1.25 - p.bounced * 0.03})` : "";
-          playerSpriteRef.current.style.transform = `scaleX(${p.facingLeft ? -1 : 1})${squash}`;
+          playerSpriteRef.current.style.transform = spriteTransform(p);
         }
         let myAnim: AnimId = typing
           ? "think"
@@ -877,7 +876,7 @@ function GameScreen() {
                 {localPlayerName}
               </div>
               {myBubble && <Bubble text={t(`ph_${myBubble.p}`)} tone="neon" />}
-              <div ref={playerSpriteRef} className="relative w-full h-full">
+              <div ref={playerSpriteRef} className="relative w-full h-full origin-bottom">
                 <AnimatedSkin ref={mySkinRef} id={mySkin} className="w-full h-full" fillBox />
               </div>
             </div>

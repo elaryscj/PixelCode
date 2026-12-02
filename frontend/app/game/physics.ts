@@ -25,6 +25,11 @@ export const PLATFORM_DEPTH = 0.8;
 /** how much narrower than the sprite the collision box is, at the head and at the sides */
 export const HEAD_INSET = 1.6;
 export const SIDE_INSET = 1.2;
+/**
+ * Corner correction (as in Celeste / Mario): when only the edge of the head clips a ceiling, the player is
+ * slid sideways past it instead of being stopped, so jumping up through a gap never snags on its rim.
+ */
+export const CORNER_NUDGE = 2.2;
 export const DOOR_W = 6.5;
 export const DOOR_H = 10;
 export const BARRIER_H = 18; // taller than a jump, so a locked door cannot be hopped over
@@ -46,6 +51,7 @@ export interface PlayerState {
   riding: number; // index of the platform stood on last frame, -1 = none
   surface: PlatformDef | null;
   bounced: number; // frames since the last bounce-pad launch (for a tiny squash effect)
+  bumped: number; // frames since the head last hit a ceiling (cosmetic squash)
 }
 
 export function createPlayer(map: MapDef): PlayerState {
@@ -62,6 +68,7 @@ export function createPlayer(map: MapDef): PlayerState {
     riding: -1,
     surface: null,
     bounced: 99,
+    bumped: 99,
   };
 }
 
@@ -89,6 +96,11 @@ export interface StepResult {
   hitHazard: boolean;
   /** jumped into the underside of a solid block this frame (for a bump sound) */
   bumpedHead: boolean;
+  /** how hard (upward speed at impact, 0..~1.3) and which platform index was hit; -1 when none */
+  bumpSpeed: number;
+  bumpBlock: number;
+  /** -1 / +1 when a corner correction slid the player past a ceiling edge this frame, else 0 */
+  nudged: number;
   nearDoor: number | null;
   atExit: boolean;
 }
@@ -180,9 +192,13 @@ export function stepPlayer(
   }
 
   let bumpedHead = false;
+  let bumpSpeed = 0;
+  let bumpBlock = -1;
+  let nudged = 0;
   // 4a. Fixed blocks are solid: bump your head on the underside, stop at the sides. The collision box
   // is a little narrower than the sprite (like most platformers), so tight gaps don't snag.
-  for (const plat of plats) {
+  for (let i = 0; i < plats.length; i++) {
+    const plat = plats[i];
     if (!isSolidBlock(plat)) continue;
     const top = plat.y;
     const bot = blockBottom(plat);
@@ -202,11 +218,23 @@ export function stepPlayer(
       }
       continue;
     }
-    const headX = p.x + CHAR_W - HEAD_INSET > l && p.x + HEAD_INSET < r;
-    if (headX && p.vy > 0 && prevY + CHAR_H <= bot + 0.6 && p.y + CHAR_H > bot) {
+    if (hitsCeiling(p.x, p.y, prevY, p.vy, plat)) {
+      // only a corner clipped the rim: slide out sideways and keep the jump going
+      const slideLeft = -(p.x + CHAR_W - HEAD_INSET - l) - 0.02;
+      const slideRight = r - (p.x + HEAD_INSET) + 0.02;
+      const nudge = -slideLeft <= slideRight ? slideLeft : slideRight;
+      const nx = p.x + nudge;
+      if (Math.abs(nudge) <= CORNER_NUDGE && nx >= 1 && nx <= 100 - CHAR_W - 1 && !plats.some((o) => isSolidBlock(o) && hitsCeiling(nx, p.y, prevY, p.vy, o))) {
+        p.x = nx;
+        nudged = Math.sign(nudge);
+        continue;
+      }
+      bumpSpeed = p.vy;
+      bumpBlock = i;
       p.y = bot - CHAR_H;
       p.vy = 0;
       bumpedHead = true;
+      p.bumped = 0;
     }
   }
 
@@ -243,6 +271,7 @@ export function stepPlayer(
 
   // 5. Special surfaces
   p.bounced += dt;
+  if (!bumpedHead) p.bumped += dt;
   if (standingOn?.kind === "bounce") {
     p.vy = standingOn.power ?? 1.25;
     p.isGrounded = false;
@@ -313,10 +342,22 @@ export function stepPlayer(
   const atExit =
     unlocked.length >= DOORS && p.x + CHAR_W >= ex.x && p.x <= ex.x + ex.w && p.y >= ex.y - 0.5 && p.y <= ex.y + ex.h;
 
-  return { hitHazard, bumpedHead, nearDoor, atExit };
+  return { hitHazard, bumpedHead, bumpSpeed, bumpBlock, nudged, nearDoor, atExit };
 }
 
 const EPS = 0.01;
+
+/** Moving up, the head (narrowed by HEAD_INSET) crossed the underside of a solid block this frame. */
+function hitsCeiling(x: number, y: number, prevY: number, vy: number, plat: PlatformDef): boolean {
+  const bot = blockBottom(plat);
+  return (
+    vy > 0 &&
+    x + CHAR_W - HEAD_INSET > plat.x &&
+    x + HEAD_INSET < plat.x + plat.w &&
+    prevY + CHAR_H <= bot + 0.6 &&
+    y + CHAR_H > bot
+  );
+}
 
 /** Fixed, always-there platforms are solid blocks; lifts, blinking and crumbling ones are one-way. */
 export function isSolidBlock(p: PlatformDef): boolean {

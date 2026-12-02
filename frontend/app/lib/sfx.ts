@@ -167,9 +167,16 @@ export const sfx = {
     tone(120, 0.08 + strength * 0.06, { type: "sine", to: 60, vol: 0.2 + strength * 0.25 });
   },
   /** head hits a ceiling */
-  bump() {
-    tone(210, 0.07, { type: "square", to: 150, vol: 0.18 });
-    noise(0.05, { vol: 0.2, lowpass: 2200 });
+  bump(strength = 0.6) {
+    const s = Math.max(0.2, Math.min(1, strength));
+    const d = 0.97 + Math.random() * 0.06; // never exactly the same twice
+    // body: a dull thud with a fast pitch drop
+    tone(150 * d, 0.09 + s * 0.05, { type: "sine", to: 55, vol: 0.22 + s * 0.2 });
+    noise(0.05 + s * 0.03, { vol: 0.16 + s * 0.16, lowpass: 900 + s * 700 });
+    // steel: inharmonic partials ringing briefly, like a hollow metal plate
+    tone(820 * d, 0.16 + s * 0.12, { type: "triangle", vol: 0.05 + s * 0.06 });
+    tone(1347 * d, 0.11 + s * 0.08, { type: "triangle", vol: 0.035 + s * 0.045 });
+    tone(2213 * d, 0.07, { type: "sine", vol: 0.025 + s * 0.03 });
   },
   /** a door sliding open: hiss of steam + clank */
   doorHiss() {
