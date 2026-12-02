@@ -37,6 +37,8 @@ final class SourcePolicy {
     /** java.lang is mostly dangerous, so only these classes are allowed there. */
     private static final Set<String> LANG_TYPES = Set.of(
             "Object", "String", "StringBuilder", "StringBuffer", "CharSequence", "Math", "StrictMath",
+            // StringBuilder's length(), setLength(), charAt() ... are declared on this package-private parent
+            "AbstractStringBuilder",
             "Integer", "Long", "Short", "Byte", "Double", "Float", "Boolean", "Character", "Number",
             "Comparable", "Iterable", "Cloneable", "AutoCloseable", "Enum", "Record", "Void",
             "Override", "Deprecated", "SuppressWarnings", "FunctionalInterface", "SafeVarargs",

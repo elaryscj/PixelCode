@@ -208,5 +208,545 @@
   "description": "编写方法 `solve(nums, k)`：把数组向右旋转 k 步（最后一个元素移到最前面，重复 k 次）。",
   "inputDescription": "数组 `nums`（可以为空）和整数 `k`（0 <= k <= 1000000）。",
   "outputDescription": "旋转后的数组。"
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "编写方法 `solve(n)`，如果 n 能被 3 整除则返回 true，否则返回 false。",
+  "inputDescription": "整数 `n`（-10000 <= n <= 10000）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // LAST DIGIT": {
+  "description": "编写方法 `solve(n)`，忽略符号，返回 n 的最后一位数字。",
+  "inputDescription": "整数 `n`（-100000 <= n <= 100000）。",
+  "outputDescription": "0 到 9 的一位数字。"
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "编写方法 `solve(n)`，忽略符号，返回 n 有几位数字。0 有一位数字。",
+  "inputDescription": "整数 `n`（-1000000 <= n <= 1000000）。",
+  "outputDescription": "数字的位数。"
+ },
+ "GATE // SIGN READER": {
+  "description": "编写方法 `solve(n)`，根据 n 返回 \"positive\"、\"negative\" 或 \"zero\"。",
+  "inputDescription": "整数 `n`。",
+  "outputDescription": "positive、negative、zero 中的一个单词。"
+ },
+ "GATE // MAX OF THREE": {
+  "description": "编写方法 `solve(a, b, c)`，返回三个数中最大的一个。",
+  "inputDescription": "三个整数 `a`、`b`、`c`。",
+  "outputDescription": "最大值。"
+ },
+ "GATE // RANGE SUM": {
+  "description": "编写方法 `solve(n)`，返回 1 + 2 + ... + n。",
+  "inputDescription": "整数 `n`（0 <= n <= 10000）。",
+  "outputDescription": "总和（n = 0 时为 0）。"
+ },
+ "GATE // SQUARE SUM": {
+  "description": "编写方法 `solve(n)`，返回 1*1 + 2*2 + ... + n*n。",
+  "inputDescription": "整数 `n`（0 <= n <= 1000）。",
+  "outputDescription": "平方和。"
+ },
+ "GATE // POWER CELL": {
+  "description": "编写方法 `solve(a, b)`，返回 a 的 b 次方。",
+  "inputDescription": "整数 `a`（-10 <= a <= 10）和 `b`（0 <= b <= 9）。",
+  "outputDescription": "a 的 b 次方（任何数的 0 次方都是 1）。"
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "编写方法 `solve(n, lo, hi)`，把 n 限制在区间 [lo, hi] 内：n 更小时返回 lo，更大时返回 hi，否则返回 n。",
+  "inputDescription": "整数 `n`、`lo`、`hi`，且 lo <= hi。",
+  "outputDescription": "限制后的值。"
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "编写方法 `solve(year)`，如果是闰年则返回 true。闰年能被 4 整除，但能被 100 整除且不能被 400 整除的年份除外。",
+  "inputDescription": "整数 `year`（1 <= year <= 9999）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "编写方法 `solve(seconds)`，把时长格式化为 \"M:SS\"：整分钟数、冒号、两位秒数。",
+  "inputDescription": "整数 `seconds`（0 <= seconds <= 100000）。",
+  "outputDescription": "类似 \"2:05\" 的字符串。"
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "编写方法 `solve(nums)`，返回所有数的乘积。空数组的乘积为 1。",
+  "inputDescription": "整数数组 `nums`（数值较小，结果在 int 范围内）。",
+  "outputDescription": "乘积。"
+ },
+ "GATE // TARGET COUNT": {
+  "description": "编写方法 `solve(nums, k)`，返回 k 在 nums 中出现的次数。",
+  "inputDescription": "数组 `nums`（可能为空）和整数 `k`。",
+  "outputDescription": "出现次数。"
+ },
+ "GATE // FIRST TRACE": {
+  "description": "编写方法 `solve(nums, k)`，返回 k 在 nums 中第一次出现的下标，不存在则返回 -1。",
+  "inputDescription": "数组 `nums`（可能为空）和整数 `k`。",
+  "outputDescription": "下标或 -1。"
+ },
+ "GATE // ZERO DETECT": {
+  "description": "编写方法 `solve(nums)`，如果数组中有 0 则返回 true。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "编写方法 `solve(nums)`，返回最大数与最小数之差。",
+  "inputDescription": "非空整数数组 `nums`。",
+  "outputDescription": "max - min。"
+ },
+ "GATE // EVEN FILTER": {
+  "description": "编写方法 `solve(nums)`，按原顺序只返回偶数。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "偶数组成的数组。"
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "编写方法 `solve(nums)`，只返回正数的和。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "大于 0 的数之和。"
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "编写方法 `solve(nums)`，返回一个每个数都翻倍的新数组。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "翻倍后的数组。"
+ },
+ "GATE // BOOKENDS": {
+  "description": "编写方法 `solve(nums)`，返回由 nums 的第一个和最后一个元素组成的数组。",
+  "inputDescription": "非空整数数组 `nums`。",
+  "outputDescription": "数组 [第一个, 最后一个]。"
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "编写方法 `solve(nums)`，如果数组中所有数都相等则返回 true。空数组也算相等。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "编写方法 `solve(nums, k)`，返回严格大于 k 的数有多少个。",
+  "inputDescription": "数组 `nums`（可能为空）和整数 `k`。",
+  "outputDescription": "个数。"
+ },
+ "GATE // PEAK INDEX": {
+  "description": "编写方法 `solve(nums)`，返回最大数的下标。如果它出现多次，返回第一个下标。",
+  "inputDescription": "非空整数数组 `nums`。",
+  "outputDescription": "下标。"
+ },
+ "GATE // CHAR COUNT": {
+  "description": "编写方法 `solve(s, c)`，返回单字符字符串 c 在 s 中出现的次数。",
+  "inputDescription": "字符串 `s`（可能为空）和单字符字符串 `c`。",
+  "outputDescription": "出现次数。"
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "编写方法 `solve(s, prefix)`，如果 s 以 prefix 开头则返回 true。",
+  "inputDescription": "字符串 `s` 和 `prefix`（都可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ECHO LOOP": {
+  "description": "编写方法 `solve(s, n)`，返回把 s 重复 n 次的字符串。",
+  "inputDescription": "字符串 `s` 和整数 `n`（0 <= n <= 20）。",
+  "outputDescription": "重复后的字符串。"
+ },
+ "GATE // SPACE PURGE": {
+  "description": "编写方法 `solve(s)`，删除 s 中的所有空格。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "不含空格的字符串。"
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "编写方法 `solve(s)`，统计不是元音（不区分大小写的 a、e、i、o、u）的英文字母。数字、空格和符号不计入。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "辅音字母的个数。"
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "编写方法 `solve(s)`，统计 s 中数字字符 0-9 的个数。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "数字的个数。"
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "编写方法 `solve(s)`，统计 s 中大写字母 A-Z 的个数。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "大写字母的个数。"
+ },
+ "GATE // WORD LINK": {
+  "description": "编写方法 `solve(words)`，用连字符把单词连成一个字符串。",
+  "inputDescription": "字符串数组 `words`（可能为空）。",
+  "outputDescription": "连接后的字符串（没有单词时为空）。"
+ },
+ "GATE // LONG WORD": {
+  "description": "编写方法 `solve(words)`，返回最长单词的长度，没有单词时返回 0。",
+  "inputDescription": "字符串数组 `words`（可能为空）。",
+  "outputDescription": "最大长度。"
+ },
+ "GATE // INITIALS": {
+  "description": "编写方法 `solve(text)`，以大写形式返回每个单词的首字母。单词之间用一个空格分隔。",
+  "inputDescription": "由一个或多个单词组成的字符串 `text`。",
+  "outputDescription": "首字母，例如 \"NGC\"。"
+ },
+ "GATE // CORE CHAR": {
+  "description": "编写方法 `solve(s)`，返回 s 的中间字符，长度为偶数时返回中间两个字符。",
+  "inputDescription": "非空字符串 `s`。",
+  "outputDescription": "一个或两个字符。"
+ },
+ "GATE // END SWAP": {
+  "description": "编写方法 `solve(s)`，交换 s 的第一个和最后一个字符。长度小于 2 的字符串保持不变。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "首尾交换后的字符串。"
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "编写方法 `solve(s)`，把每个字符重复两次：\"abc\" 变成 \"aabbcc\"。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "每个字符都重复两次的字符串。"
+ },
+ "GATE // ODD SUM": {
+  "description": "编写方法 `solve(nums)`，返回奇数的和。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "奇数之和。"
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "编写方法 `solve(n, k)`，统计 1 到 n 中能被 k 整除的数。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000）和 `k`（1 <= k <= 1000）。",
+  "outputDescription": "个数。"
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "编写方法 `solve(n)`，返回 n 各位数字的乘积。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000000）。",
+  "outputDescription": "所有数字的乘积。"
+ },
+ "GATE // COIN STACK": {
+  "description": "编写方法 `solve(n)`，返回凑出 n 所需面值 5 和 1 的硬币的最少数量。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000）。",
+  "outputDescription": "硬币数量。"
+ },
+ "GATE // CLOCK FACE": {
+  "description": "编写方法 `solve(h)`，把 24 小时制（0-23）的钟点转换为 12 小时制（1-12）。",
+  "inputDescription": "整数 `h`（0 <= h <= 23）。",
+  "outputDescription": "1 到 12 的钟点。"
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "编写方法 `solve(score)`，90 及以上返回 \"A\"，80-89 返回 \"B\"，70-79 返回 \"C\"，60-69 返回 \"D\"，低于 60 返回 \"F\"。",
+  "inputDescription": "整数 `score`（0 <= score <= 100）。",
+  "outputDescription": "字母等级。"
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "编写方法 `solve(a, b, c)`，如果边 a、b、c 能组成三角形则返回 true。每条边都必须小于另外两边之和。",
+  "inputDescription": "三个正整数 `a`、`b`、`c`（不超过 10000）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "编写方法 `solve(a, b)`，如果两个数组长度相同且相同的数按相同顺序排列则返回 true。",
+  "inputDescription": "两个整数数组 `a` 和 `b`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ZERO TAIL": {
+  "description": "编写方法 `solve(n)`，返回 n 末尾有几个 0。",
+  "inputDescription": "正整数 `n`（1 <= n <= 1000000000）。",
+  "outputDescription": "末尾 0 的个数。"
+ },
+ "GATE // MERGE LINE": {
+  "description": "编写方法 `solve(a, b)`，把两个有序数组合并成一个有序数组。",
+  "inputDescription": "两个按升序排列的数组 `a` 和 `b`（可能为空）。",
+  "outputDescription": "包含所有数的一个有序数组。"
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "编写方法 `solve(nums)`，把所有 0 移到末尾，同时保持其他数的顺序。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "重新排列后的数组。"
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "编写方法 `solve(nums)`，返回前缀和：第 i 个元素是 nums[0] + ... + nums[i]。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "前缀和数组。"
+ },
+ "GATE // BINARY PROBE": {
+  "description": "编写方法 `solve(nums, target)`，返回 target 在无重复有序数组中的下标，不存在则返回 -1。试试二分查找。",
+  "inputDescription": "由不同整数组成的有序数组 `nums`（可能为空）和整数 `target`。",
+  "outputDescription": "下标或 -1。"
+ },
+ "GATE // INSERT SLOT": {
+  "description": "编写方法 `solve(nums, target)`，返回 target 在有序数组中的下标，或为保持有序应插入的位置。",
+  "inputDescription": "由不同整数组成的有序数组 `nums`（可能为空）和整数 `target`。",
+  "outputDescription": "0 到数组长度之间的下标。"
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "编写方法 `solve(nums, k)`，统计满足 nums[i] + nums[j] == k 的位置对 i < j。",
+  "inputDescription": "数组 `nums`（长度不超过 1000）和整数 `k`。",
+  "outputDescription": "数对的数量。"
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "编写方法 `solve(s)`，返回 s 中第一个只出现一次的字符的下标，没有则返回 -1。",
+  "inputDescription": "由小写字母组成的字符串 `s`（可能为空）。",
+  "outputDescription": "下标或 -1。"
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "编写方法 `solve(a, b)`，如果通过一致地替换字母可以把 a 变成 b 则返回 true。每个字母总是被替换成同一个字母，且两个不同的字母不会被替换成同一个字母。",
+  "inputDescription": "两个由小写字母组成的字符串 `a` 和 `b`。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "编写方法 `solve(pattern, words)`，如果单词符合模式则返回 true。每个字母代表一个单词，不同的字母代表不同的单词。",
+  "inputDescription": "由小写字母组成的字符串 `pattern` 和字符串数组 `words`。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "编写方法 `solve(s)`，反转 s 中元音（不区分大小写的 a、e、i、o、u）的顺序，其他字符保持原位。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "元音反转后的字符串。"
+ },
+ "GATE // WORD REVERSE": {
+  "description": "编写方法 `solve(text)`，反转单词的顺序。单词之间用一个空格分隔。",
+  "inputDescription": "由一个或多个单词组成的字符串 `text`。",
+  "outputDescription": "倒序排列、用一个空格分隔的单词。"
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "编写方法 `solve(nums)`，返回数组中不同值的个数。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "不同值的个数。"
+ },
+ "GATE // OVERLAP": {
+  "description": "编写方法 `solve(a, b)`，按升序返回同时出现在两个数组中的数，每个只出现一次。",
+  "inputDescription": "两个整数数组 `a` 和 `b`（可能为空）。",
+  "outputDescription": "无重复的有序数组。"
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "编写方法 `solve(a, b)`，按升序返回恰好只出现在其中一个数组中的数，每个只出现一次。",
+  "inputDescription": "两个整数数组 `a` 和 `b`（可能为空）。",
+  "outputDescription": "无重复的有序数组。"
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "编写方法 `solve(a, b)`，如果 b 可以通过旋转 a 得到则返回 true。旋转是把 a 开头的若干字符移到末尾。",
+  "inputDescription": "两个字符串 `a` 和 `b`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "编写方法 `solve(nums)`，如果数组严格上升到唯一的峰顶，然后严格下降，则返回 true。峰顶不能是第一个或最后一个元素。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ONE WAY": {
+  "description": "编写方法 `solve(nums)`，如果数组从不下降或从不上升则返回 true。允许相邻元素相等。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // GRID TOTAL": {
+  "description": "编写方法 `solve(grid)`，返回网格中所有数的和。",
+  "inputDescription": "网格 `grid`（各行长度可以不同，有些行可能为空）。",
+  "outputDescription": "总和。"
+ },
+ "GATE // ROW PEAKS": {
+  "description": "编写方法 `solve(grid)`，返回每一行中最大的数。",
+  "inputDescription": "各行都非空的网格 `grid`。",
+  "outputDescription": "每行最大值组成的数组。"
+ },
+ "GATE // TRANSPOSE": {
+  "description": "编写方法 `solve(grid)`，返回网格的转置：行变成列。",
+  "inputDescription": "至少一行一列的矩形网格 `grid`。",
+  "outputDescription": "转置后的网格。"
+ },
+ "GATE // BORDER SUM": {
+  "description": "编写方法 `solve(grid)`，返回网格最外圈边框上的数之和（每个格子只算一次）。",
+  "inputDescription": "至少一行一列的矩形网格 `grid`。",
+  "outputDescription": "边框格子之和。"
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "编写方法 `solve(grid)`，统计网格中的负数。",
+  "inputDescription": "网格 `grid`（行可能为空）。",
+  "outputDescription": "负数的个数。"
+ },
+ "GATE // STACK MACHINE": {
+  "description": "编写方法 `solve(ops)`，执行栈命令。\"push X\" 把数 X 放到栈顶，\"pop\" 移除栈顶（栈为空时什么也不做）。按从栈底到栈顶的顺序返回栈。",
+  "inputDescription": "命令数组 `ops`（可能为空）。",
+  "outputDescription": "剩下的数，从栈底开始。"
+ },
+ "GATE // QUEUE LINE": {
+  "description": "编写方法 `solve(ops)`，执行队列命令。\"enq X\" 把数 X 加到队尾，\"deq\" 移除队首（队列为空时什么也不做）。按从队首到队尾的顺序返回队列。",
+  "inputDescription": "命令数组 `ops`（可能为空）。",
+  "outputDescription": "剩下的数，从队首开始。"
+ },
+ "GATE // BACKSPACE": {
+  "description": "编写方法 `solve(s)`，在 '#' 是退格键的键盘上输入 s。'#' 会删除前一个字符（如果有）。返回最终文本。",
+  "inputDescription": "由字母和 '#' 组成的字符串 `s`（可能为空）。",
+  "outputDescription": "输入后的文本。"
+ },
+ "GATE // PLUS MINUS": {
+  "description": "编写方法 `solve(expr)`，计算由 + 和 - 连接的非负整数组成的表达式（无空格、无括号）。",
+  "inputDescription": "类似 \"12+3-4\" 的字符串 `expr`。",
+  "outputDescription": "表达式的值。"
+ },
+ "GATE // HAPPY CORE": {
+  "description": "编写方法 `solve(n)`，如果 n 是快乐数则返回 true。把这个数反复替换为各位数字平方之和，最终会得到 1。",
+  "inputDescription": "正整数 `n`（1 <= n <= 100000）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // POWER OF TWO": {
+  "description": "编写方法 `solve(n)`，如果 n 是 2 的幂（1、2、4、8、...）则返回 true。",
+  "inputDescription": "整数 `n`。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "编写方法 `solve(n)`，统计到达 1 所需的步数。如果 n 是偶数就除以 2，否则替换为 3n + 1。",
+  "inputDescription": "正整数 `n`（1 <= n <= 10000）。",
+  "outputDescription": "步数。"
+ },
+ "GATE // PERFECT FORM": {
+  "description": "编写方法 `solve(n)`，如果 n 是完全数则返回 true。完全数是小于它本身的因数之和等于它的数（如 6 = 1 + 2 + 3）。",
+  "inputDescription": "正整数 `n`（1 <= n <= 100000）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "编写方法 `solve(a, b)`，返回 a 和 b 的最小公倍数：能被两者整除的最小正数。",
+  "inputDescription": "正整数 `a` 和 `b`（1 <= a, b <= 10000）。",
+  "outputDescription": "最小公倍数。"
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "编写方法 `solve(n)`，返回 n 的正因数个数。",
+  "inputDescription": "正整数 `n`（1 <= n <= 1000000）。",
+  "outputDescription": "因数个数。"
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "编写方法 `solve(n, base)`，用数字 0-9 和大写字母 A-F 把 n 写成给定进制。",
+  "inputDescription": "整数 `n`（0 <= n <= 1000000）和 `base`（2 <= base <= 16）。",
+  "outputDescription": "该进制下的数。"
+ },
+ "GATE // BIT DECODER": {
+  "description": "编写方法 `solve(bits)`，把二进制字符串转换为十进制值。",
+  "inputDescription": "由 0 和 1 组成的字符串 `bits`（1 到 30 个字符）。",
+  "outputDescription": "十进制值。"
+ },
+ "GATE // BIT COUNTER": {
+  "description": "编写方法 `solve(n)`，返回 n 的二进制表示中 1 的个数。",
+  "inputDescription": "整数 `n`（0 <= n <= 2000000000）。",
+  "outputDescription": "1 的位数。"
+ },
+ "GATE // PASCAL ROW": {
+  "description": "编写方法 `solve(k)`，返回杨辉三角（帕斯卡三角形）的第 k 行。第 0 行是 [1]，第 1 行是 [1, 1]，第 2 行是 [1, 2, 1]。",
+  "inputDescription": "整数 `k`（0 <= k <= 30）。",
+  "outputDescription": "第 k 行的数组。"
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "编写方法 `solve(n)`，返回每次走 1 级或 2 级时爬上 n 级台阶的方法数。",
+  "inputDescription": "整数 `n`（0 <= n <= 40）。",
+  "outputDescription": "方法数（0 级台阶为 1 种）。"
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "编写方法 `solve(prices)`，返回某天买入、之后某天卖出的最大利润，无法盈利时返回 0。",
+  "inputDescription": "非负整数数组 `prices`（可能为空）。",
+  "outputDescription": "最大利润。"
+ },
+ "GATE // RISING RUN": {
+  "description": "编写方法 `solve(nums)`，返回相邻数严格递增的最长连续段的长度。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "最长递增段的长度（空数组为 0）。"
+ },
+ "GATE // PARITY SORT": {
+  "description": "编写方法 `solve(nums)`，先放所有偶数，再放所有奇数。每组内部保持原来的顺序。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "重新排列后的数组。"
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "编写方法 `solve(nums, k)`，返回第 k 大的数（k = 1 是最大的）。相等的数分别计数。",
+  "inputDescription": "数组 `nums` 和整数 `k`（1 <= k <= 长度）。",
+  "outputDescription": "第 k 大的值。"
+ },
+ "GATE // BALANCE POINT": {
+  "description": "编写方法 `solve(nums)`，返回第一个左侧之和等于右侧之和的下标，没有则返回 -1。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "下标或 -1。"
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "编写方法 `solve(s)`，如果 s 包含英文字母表中的每个字母至少一次（不区分大小写）则返回 true。",
+  "inputDescription": "字符串 `s`（可能为空）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "编写方法 `solve(n)`，如果 n 等于其各位数字的位数次方之和则返回 true。例如 153 = 1^3 + 5^3 + 3^3。",
+  "inputDescription": "非负整数 `n`（0 <= n <= 100000000）。",
+  "outputDescription": "布尔值 true 或 false。"
+ },
+ "GATE // SPIRAL READ": {
+  "description": "编写方法 `solve(grid)`，按螺旋顺序返回网格中的所有数。沿顶行向右，沿右边向下，沿底行向左，沿左边向上，依次向内。",
+  "inputDescription": "至少一行一列的矩形网格 `grid`。",
+  "outputDescription": "螺旋顺序的数。"
+ },
+ "GATE // ROTOR TURN": {
+  "description": "编写方法 `solve(grid)`，返回顺时针旋转 90 度后的方形网格。",
+  "inputDescription": "方形网格 `grid`（1 <= 边长 <= 50）。",
+  "outputDescription": "旋转后的网格。"
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "编写方法 `solve(grid)`，统计岛屿数量。岛屿是上下左右相连的 1 组成的区域，0 是水。",
+  "inputDescription": "由 0 和 1 组成的矩形网格 `grid`（最大 50 x 50）。",
+  "outputDescription": "岛屿数量。"
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "编写方法 `solve(words)`，返回所有单词共有的最长前缀，没有则返回空字符串。",
+  "inputDescription": "字符串数组 `words`（至少一个单词）。",
+  "outputDescription": "公共前缀。"
+ },
+ "GATE // MIRROR CORE": {
+  "description": "编写方法 `solve(s)`，返回 s 中正反读都一样的最长子串。如果有多个长度相同，返回最先开始的那个。",
+  "inputDescription": "由小写字母组成的字符串 `s`（长度不超过 1000，可能为空）。",
+  "outputDescription": "最长回文子串。"
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "编写方法 `solve(a, b)`，返回把 a 变成 b 所需的单字符插入、删除或替换的最少次数。",
+  "inputDescription": "两个字符串 `a` 和 `b`（长度不超过 500，可能为空）。",
+  "outputDescription": "编辑距离。"
+ },
+ "GATE // COMMON THREAD": {
+  "description": "编写方法 `solve(a, b)`，返回最长公共子序列的长度。即在两个字符串中以相同顺序出现、但不一定相邻的字符。",
+  "inputDescription": "两个字符串 `a` 和 `b`（长度不超过 1000，可能为空）。",
+  "outputDescription": "最长公共子序列的长度。"
+ },
+ "GATE // COIN VAULT": {
+  "description": "编写方法 `solve(coins, amount)`，返回凑出金额 amount 所需的最少硬币数，无法凑出时返回 -1。每种面值都可以使用任意次。",
+  "inputDescription": "正面值数组 `coins` 和整数 `amount`（0 <= amount <= 10000）。",
+  "outputDescription": "最少硬币数或 -1。"
+ },
+ "GATE // VAULT RAID": {
+  "description": "编写方法 `solve(nums)`，返回在不取相邻两个数的前提下，能从数组中取得的最大和。",
+  "inputDescription": "非负整数数组 `nums`（可能为空）。",
+  "outputDescription": "可能的最大和。"
+ },
+ "GATE // RANGE FUSION": {
+  "description": "编写方法 `solve(ranges)`，合并重叠的区间 [start, end]（相接的也合并），并按起点排序返回。",
+  "inputDescription": "区间数组 `ranges`，每个为 [start, end]，且 start <= end（至少一个区间）。",
+  "outputDescription": "合并后的区间。"
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "编写方法 `solve(nums, k)`，返回出现次数最多的 k 个数，次数最多的在前。次数相同的数按从小到大排列。",
+  "inputDescription": "数组 `nums` 和整数 `k`（1 <= k <= 不同值的个数）。",
+  "outputDescription": "由 k 个数组成的数组。"
+ },
+ "GATE // NEXT ORDER": {
+  "description": "编写方法 `solve(nums)`，返回这些数按字典序的下一个排列。如果 nums 已是最后一个排列，则返回第一个（升序）。",
+  "inputDescription": "整数数组 `nums`（可能为空）。",
+  "outputDescription": "下一个排列。"
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "编写方法 `solve(grid)`，返回只向右或向下移动、从左上角格子到右下角格子的路径的最小和。",
+  "inputDescription": "由非负整数组成的矩形网格 `grid`（至少一个格子）。",
+  "outputDescription": "路径的最小和。"
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "编写方法 `solve(grid)`，统计只向右或向下移动、从左上角格子到右下角格子的路径数。值为 1 的格子是墙，0 可以通过。",
+  "inputDescription": "由 0 和 1 组成的矩形网格 `grid`（最大 15 x 15）。",
+  "outputDescription": "路径数量。"
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "字母被编码为数字：A = 1，B = 2，...，Z = 26。编写方法 `solve(s)`，返回数字字符串 s 可以被解码回字母的方法数。",
+  "inputDescription": "由数字组成的非空字符串 `s`（长度不超过 30）。",
+  "outputDescription": "解码方法数（没有则为 0）。"
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "编写方法 `solve(tokens)`，计算逆波兰表示法的表达式。数被压入栈，+、-、* 或 / 取最近的两个值。除法向零截断。",
+  "inputDescription": "构成合法表达式的字符串数组 `tokens`。",
+  "outputDescription": "表达式的值。"
+ },
+ "GATE // WARM FRONT": {
+  "description": "编写方法 `solve(temps)`，对每一天返回需要等待几天才能遇到更高的气温，如果不会出现则返回 0。",
+  "inputDescription": "每日气温数组 `temps`（可能为空）。",
+  "outputDescription": "等待天数的数组。"
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "编写方法 `solve(nums)`，返回数组中任意位置、任意顺序出现的连续整数（如 4、5、6、7）的最长长度。",
+  "inputDescription": "整数数组 `nums`（可能为空，可能有重复）。",
+  "outputDescription": "最长连续序列的长度。"
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "编写方法 `solve(s, words)`，如果 s 可以被切分成全部都在单词列表中的片段则返回 true。单词可以重复使用。",
+  "inputDescription": "字符串 `s` 和非空字符串数组 `words`。",
+  "outputDescription": "布尔值 true 或 false。"
  }
 }

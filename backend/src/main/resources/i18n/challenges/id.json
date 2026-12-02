@@ -208,5 +208,545 @@
   "description": "Tulis metode `solve(nums, k)` yang memutar array sejauh k langkah ke kanan (elemen terakhir pindah ke depan, k kali).",
   "inputDescription": "Array `nums` (boleh kosong) dan bilangan bulat `k` (0 <= k <= 1000000).",
   "outputDescription": "Array yang sudah diputar."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Tulis method `solve(n)` yang mengembalikan true jika n habis dibagi 3, jika tidak false.",
+  "inputDescription": "Bilangan bulat `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Tulis method `solve(n)` yang mengembalikan digit terakhir n, tanpa memperhatikan tanda.",
+  "inputDescription": "Bilangan bulat `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Satu digit dari 0 sampai 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Tulis method `solve(n)` yang mengembalikan banyaknya digit n, tanpa memperhatikan tanda. Nol punya satu digit.",
+  "inputDescription": "Bilangan bulat `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "Banyaknya digit."
+ },
+ "GATE // SIGN READER": {
+  "description": "Tulis method `solve(n)` yang mengembalikan \"positive\", \"negative\" atau \"zero\" sesuai n.",
+  "inputDescription": "Bilangan bulat `n`.",
+  "outputDescription": "Salah satu kata positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Tulis method `solve(a, b, c)` yang mengembalikan bilangan terbesar dari ketiganya.",
+  "inputDescription": "Tiga bilangan bulat `a`, `b`, `c`.",
+  "outputDescription": "Nilai terbesar."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Tulis method `solve(n)` yang mengembalikan 1 + 2 + ... + n.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 10000).",
+  "outputDescription": "Jumlahnya (0 jika n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Tulis method `solve(n)` yang mengembalikan 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 1000).",
+  "outputDescription": "Jumlah kuadrat."
+ },
+ "GATE // POWER CELL": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan a pangkat b.",
+  "inputDescription": "Bilangan bulat `a` (-10 <= a <= 10) dan `b` (0 <= b <= 9).",
+  "outputDescription": "a pangkat b (bilangan apa pun pangkat 0 adalah 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Tulis method `solve(n, lo, hi)` yang membatasi n ke rentang [lo, hi]: lo jika n lebih kecil, hi jika n lebih besar, selain itu n.",
+  "inputDescription": "Bilangan bulat `n`, `lo`, `hi` dengan lo <= hi.",
+  "outputDescription": "Nilai yang dibatasi."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Tulis method `solve(year)` yang mengembalikan true untuk tahun kabisat: habis dibagi 4, kecuali tahun yang habis dibagi 100 tetapi tidak habis dibagi 400.",
+  "inputDescription": "Bilangan bulat `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Tulis method `solve(seconds)` yang memformat durasi sebagai \"M:SS\": menit penuh, titik dua, lalu detik dalam dua digit.",
+  "inputDescription": "Bilangan bulat `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "String seperti \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan hasil kali semua bilangan. Hasil kali array kosong adalah 1.",
+  "inputDescription": "Array bilangan bulat `nums` (nilai kecil, hasilnya muat dalam int).",
+  "outputDescription": "Hasil kalinya."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Tulis method `solve(nums, k)` yang mengembalikan berapa kali k muncul di nums.",
+  "inputDescription": "Array `nums` (boleh kosong) dan bilangan bulat `k`.",
+  "outputDescription": "Jumlah kemunculan."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Tulis method `solve(nums, k)` yang mengembalikan indeks kemunculan pertama k di nums, atau -1 jika tidak ada.",
+  "inputDescription": "Array `nums` (boleh kosong) dan bilangan bulat `k`.",
+  "outputDescription": "Indeks atau -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan true jika array berisi nol.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan selisih antara bilangan terbesar dan terkecil.",
+  "inputDescription": "Array bilangan bulat `nums` yang tidak kosong.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan hanya bilangan genap, dalam urutan aslinya.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Array bilangan genap."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan jumlah bilangan positif saja.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Jumlah bilangan yang lebih besar dari 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan array baru di mana setiap bilangan dikali dua.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Array nilai yang dikali dua."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan array berisi elemen pertama dan terakhir dari nums.",
+  "inputDescription": "Array bilangan bulat `nums` yang tidak kosong.",
+  "outputDescription": "Array [pertama, terakhir]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan true jika semua bilangan dalam array sama. Array kosong dianggap sama.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Tulis method `solve(nums, k)` yang mengembalikan berapa banyak bilangan yang benar-benar lebih besar dari k.",
+  "inputDescription": "Array `nums` (boleh kosong) dan bilangan bulat `k`.",
+  "outputDescription": "Jumlahnya."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan indeks bilangan terbesar. Jika muncul beberapa kali, kembalikan indeks pertama.",
+  "inputDescription": "Array bilangan bulat `nums` yang tidak kosong.",
+  "outputDescription": "Sebuah indeks."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Tulis method `solve(s, c)` yang mengembalikan berapa kali string satu huruf c muncul di s.",
+  "inputDescription": "String `s` (boleh kosong) dan string satu karakter `c`.",
+  "outputDescription": "Jumlah kemunculan."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Tulis method `solve(s, prefix)` yang mengembalikan true jika s diawali prefix.",
+  "inputDescription": "String `s` dan `prefix` (keduanya boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Tulis method `solve(s, n)` yang mengembalikan s diulang n kali.",
+  "inputDescription": "String `s` dan bilangan bulat `n` (0 <= n <= 20).",
+  "outputDescription": "String yang diulang."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Tulis method `solve(s)` yang menghapus semua spasi dari s.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "String tanpa spasi."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Tulis method `solve(s)` yang menghitung huruf yang bukan vokal (a, e, i, o, u huruf besar atau kecil). Digit, spasi, dan simbol tidak dihitung.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "Jumlah konsonan."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Tulis method `solve(s)` yang menghitung karakter digit 0-9 di s.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "Jumlah digit."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Tulis method `solve(s)` yang menghitung huruf besar A-Z di s.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "Jumlah huruf besar."
+ },
+ "GATE // WORD LINK": {
+  "description": "Tulis method `solve(words)` yang menggabungkan kata-kata menjadi satu string dengan tanda hubung di antaranya.",
+  "inputDescription": "Array string `words` (boleh kosong).",
+  "outputDescription": "String gabungan (kosong jika tidak ada kata)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Tulis method `solve(words)` yang mengembalikan panjang kata terpanjang, atau 0 jika tidak ada kata.",
+  "inputDescription": "Array string `words` (boleh kosong).",
+  "outputDescription": "Panjang terbesar."
+ },
+ "GATE // INITIALS": {
+  "description": "Tulis method `solve(text)` yang mengembalikan huruf pertama setiap kata dalam huruf besar. Kata dipisahkan satu spasi.",
+  "inputDescription": "String `text` berisi satu kata atau lebih.",
+  "outputDescription": "Inisialnya, misalnya \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Tulis method `solve(s)` yang mengembalikan karakter tengah s, atau dua karakter tengah jika panjangnya genap.",
+  "inputDescription": "String `s` yang tidak kosong.",
+  "outputDescription": "Satu atau dua karakter."
+ },
+ "GATE // END SWAP": {
+  "description": "Tulis method `solve(s)` yang menukar karakter pertama dan terakhir s. String yang lebih pendek dari 2 tidak berubah.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "String dengan ujung yang ditukar."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Tulis method `solve(s)` yang menggandakan setiap karakter: \"abc\" menjadi \"aabbcc\".",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "String dengan setiap karakter digandakan."
+ },
+ "GATE // ODD SUM": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan jumlah bilangan ganjil.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Jumlah bilangan ganjil."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Tulis method `solve(n, k)` yang menghitung bilangan dari 1 sampai n yang habis dibagi k.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 100000) dan `k` (1 <= k <= 1000).",
+  "outputDescription": "Jumlahnya."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Tulis method `solve(n)` yang mengembalikan hasil kali digit-digit n.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 100000000).",
+  "outputDescription": "Hasil kali semua digit."
+ },
+ "GATE // COIN STACK": {
+  "description": "Tulis method `solve(n)` yang mengembalikan jumlah koin bernilai 5 dan 1 paling sedikit yang totalnya n.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 100000).",
+  "outputDescription": "Jumlah koin."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Tulis method `solve(h)` yang mengubah jam dari format 24 jam (0-23) ke format 12 jam (1-12).",
+  "inputDescription": "Bilangan bulat `h` (0 <= h <= 23).",
+  "outputDescription": "Jam dari 1 sampai 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Tulis method `solve(score)` yang mengembalikan \"A\" untuk 90 ke atas, \"B\" untuk 80-89, \"C\" untuk 70-79, \"D\" untuk 60-69 dan \"F\" di bawah 60.",
+  "inputDescription": "Bilangan bulat `score` (0 <= score <= 100).",
+  "outputDescription": "Nilai huruf."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Tulis method `solve(a, b, c)` yang mengembalikan true jika sisi a, b, dan c dapat membentuk segitiga: setiap sisi lebih pendek dari jumlah dua sisi lainnya.",
+  "inputDescription": "Tiga bilangan bulat positif `a`, `b`, `c` (sampai 10000).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan true jika kedua array punya panjang sama dan bilangan yang sama dalam urutan yang sama.",
+  "inputDescription": "Dua array bilangan bulat `a` dan `b` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Tulis method `solve(n)` yang mengembalikan berapa banyak nol di akhir n.",
+  "inputDescription": "Bilangan bulat positif `n` (1 <= n <= 1000000000).",
+  "outputDescription": "Jumlah nol di akhir."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Tulis method `solve(a, b)` yang menggabungkan dua array terurut menjadi satu array terurut.",
+  "inputDescription": "Dua array `a` dan `b`, masing-masing terurut naik (boleh kosong).",
+  "outputDescription": "Satu array terurut berisi semua bilangan."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Tulis method `solve(nums)` yang memindahkan semua nol ke akhir, dengan tetap menjaga urutan bilangan lainnya.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Array yang sudah disusun ulang."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan jumlah berjalan: elemen i adalah nums[0] + ... + nums[i].",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Array jumlah berjalan."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Tulis method `solve(nums, target)` yang mengembalikan indeks target di array terurut tanpa duplikat, atau -1. Coba binary search.",
+  "inputDescription": "Array terurut `nums` berisi bilangan bulat berbeda (boleh kosong) dan bilangan bulat `target`.",
+  "outputDescription": "Indeks atau -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Tulis method `solve(nums, target)` yang mengembalikan indeks target di array terurut, atau posisi di mana target harus disisipkan agar tetap terurut.",
+  "inputDescription": "Array terurut `nums` berisi bilangan bulat berbeda (boleh kosong) dan bilangan bulat `target`.",
+  "outputDescription": "Indeks dari 0 sampai panjang array."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Tulis method `solve(nums, k)` yang menghitung pasangan posisi i < j dengan nums[i] + nums[j] == k.",
+  "inputDescription": "Array `nums` (panjang sampai 1000) dan bilangan bulat `k`.",
+  "outputDescription": "Jumlah pasangan."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Tulis method `solve(s)` yang mengembalikan indeks karakter pertama yang hanya muncul sekali di s, atau -1.",
+  "inputDescription": "String `s` berisi huruf kecil (boleh kosong).",
+  "outputDescription": "Indeks atau -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan true jika a dapat diubah menjadi b dengan mengganti huruf secara konsisten: setiap huruf selalu diganti huruf yang sama, dan dua huruf berbeda tidak diganti huruf yang sama.",
+  "inputDescription": "Dua string `a` dan `b` berisi huruf kecil.",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Tulis method `solve(pattern, words)` yang mengembalikan true jika kata-kata mengikuti pola: setiap huruf mewakili satu kata, dan huruf berbeda mewakili kata berbeda.",
+  "inputDescription": "String `pattern` berisi huruf kecil dan array string `words`.",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Tulis method `solve(s)` yang membalik urutan vokal (a, e, i, o, u huruf besar atau kecil) di s dan membiarkan karakter lain di tempatnya.",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "String dengan vokal terbalik."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Tulis method `solve(text)` yang membalik urutan kata. Kata dipisahkan satu spasi.",
+  "inputDescription": "String `text` berisi satu kata atau lebih.",
+  "outputDescription": "Kata-kata dalam urutan terbalik, dipisahkan satu spasi."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan berapa banyak nilai berbeda dalam array.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Jumlah nilai berbeda."
+ },
+ "GATE // OVERLAP": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan bilangan yang ada di kedua array, masing-masing sekali, terurut naik.",
+  "inputDescription": "Dua array bilangan bulat `a` dan `b` (boleh kosong).",
+  "outputDescription": "Array terurut tanpa duplikat."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan bilangan yang ada di tepat satu dari kedua array, masing-masing sekali, terurut naik.",
+  "inputDescription": "Dua array bilangan bulat `a` dan `b` (boleh kosong).",
+  "outputDescription": "Array terurut tanpa duplikat."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan true jika b bisa didapat dengan memutar a: memindahkan beberapa karakter dari awal a ke akhirnya.",
+  "inputDescription": "Dua string `a` dan `b` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan true jika array naik secara ketat ke satu puncak lalu turun secara ketat. Puncak tidak boleh elemen pertama atau terakhir.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan true jika array tidak pernah turun, atau tidak pernah naik (tetangga yang sama diperbolehkan).",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan jumlah semua bilangan di grid.",
+  "inputDescription": "Grid `grid` (baris boleh berbeda panjang, sebagian boleh kosong).",
+  "outputDescription": "Totalnya."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan bilangan terbesar di setiap baris.",
+  "inputDescription": "Grid `grid` dengan baris yang tidak kosong.",
+  "outputDescription": "Array berisi maksimum setiap baris."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan transpose grid: baris menjadi kolom.",
+  "inputDescription": "Grid persegi panjang `grid` dengan minimal satu baris dan satu kolom.",
+  "outputDescription": "Grid hasil transpose."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan jumlah bilangan di tepi luar grid (setiap sel dihitung sekali).",
+  "inputDescription": "Grid persegi panjang `grid` dengan minimal satu baris dan satu kolom.",
+  "outputDescription": "Jumlah sel tepi."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Tulis method `solve(grid)` yang menghitung bilangan negatif di grid.",
+  "inputDescription": "Grid `grid` (baris boleh kosong).",
+  "outputDescription": "Jumlah nilai negatif."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Tulis method `solve(ops)` yang menjalankan perintah stack: \"push X\" menaruh bilangan X di atas, \"pop\" mengambil yang paling atas (tidak terjadi apa-apa jika stack kosong). Kembalikan stack dari bawah ke atas.",
+  "inputDescription": "Array perintah `ops` (boleh kosong).",
+  "outputDescription": "Bilangan yang tersisa, mulai dari bawah."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Tulis method `solve(ops)` yang menjalankan perintah antrean: \"enq X\" menambah bilangan X di belakang, \"deq\" mengeluarkan yang paling depan (tidak terjadi apa-apa jika antrean kosong). Kembalikan antrean dari depan ke belakang.",
+  "inputDescription": "Array perintah `ops` (boleh kosong).",
+  "outputDescription": "Bilangan yang tersisa, mulai dari depan."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Tulis method `solve(s)` yang mengetik s di keyboard di mana '#' adalah backspace: menghapus karakter sebelumnya, jika ada. Kembalikan teks akhirnya.",
+  "inputDescription": "String `s` berisi huruf dan '#' (boleh kosong).",
+  "outputDescription": "Teks yang diketik."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Tulis method `solve(expr)` yang menghitung ekspresi dari bilangan bulat tidak negatif yang dihubungkan + dan - (tanpa spasi, tanpa kurung).",
+  "inputDescription": "String `expr` seperti \"12+3-4\".",
+  "outputDescription": "Nilai ekspresinya."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Tulis method `solve(n)` yang mengembalikan true jika n adalah bilangan bahagia: mengganti bilangan berulang kali dengan jumlah kuadrat digitnya akhirnya mencapai 1.",
+  "inputDescription": "Bilangan bulat positif `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Tulis method `solve(n)` yang mengembalikan true jika n adalah pangkat dua (1, 2, 4, 8, ...).",
+  "inputDescription": "Bilangan bulat `n`.",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Tulis method `solve(n)` yang menghitung langkah sampai mencapai 1: jika n genap bagi dengan 2, jika tidak ganti dengan 3n + 1.",
+  "inputDescription": "Bilangan bulat positif `n` (1 <= n <= 10000).",
+  "outputDescription": "Jumlah langkah."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Tulis method `solve(n)` yang mengembalikan true jika n adalah bilangan sempurna: jumlah pembaginya yang lebih kecil dari n sama dengan n (seperti 6 = 1 + 2 + 3).",
+  "inputDescription": "Bilangan bulat positif `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan kelipatan persekutuan terkecil dari a dan b: bilangan positif terkecil yang habis dibagi keduanya.",
+  "inputDescription": "Bilangan bulat positif `a` dan `b` (1 <= a, b <= 10000).",
+  "outputDescription": "Kelipatan persekutuan terkecil."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Tulis method `solve(n)` yang mengembalikan banyaknya pembagi positif n.",
+  "inputDescription": "Bilangan bulat positif `n` (1 <= n <= 1000000).",
+  "outputDescription": "Banyaknya pembagi."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Tulis method `solve(n, base)` yang menulis n dalam basis yang diberikan, memakai digit 0-9 dan huruf besar A-F.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 1000000) dan `base` (2 <= base <= 16).",
+  "outputDescription": "Bilangan yang ditulis dalam basis itu."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Tulis method `solve(bits)` yang mengubah string biner menjadi nilai desimalnya.",
+  "inputDescription": "String `bits` berisi 0 dan 1 (1 sampai 30 karakter).",
+  "outputDescription": "Nilai desimalnya."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Tulis method `solve(n)` yang mengembalikan berapa banyak bit 1 dalam bentuk biner n.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 2000000000).",
+  "outputDescription": "Jumlah bit 1."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Tulis method `solve(k)` yang mengembalikan baris k segitiga Pascal (baris 0 adalah [1], baris 1 adalah [1, 1], baris 2 adalah [1, 2, 1]).",
+  "inputDescription": "Bilangan bulat `k` (0 <= k <= 30).",
+  "outputDescription": "Array baris k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Tulis method `solve(n)` yang mengembalikan berapa cara untuk menaiki n anak tangga dengan langkah 1 atau 2 sekaligus.",
+  "inputDescription": "Bilangan bulat `n` (0 <= n <= 40).",
+  "outputDescription": "Banyaknya cara (1 cara untuk 0 anak tangga)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Tulis method `solve(prices)` yang mengembalikan keuntungan terbaik dari membeli pada satu hari dan menjual pada hari berikutnya, atau 0 jika tidak mungkin untung.",
+  "inputDescription": "Array `prices` berisi bilangan bulat tidak negatif (boleh kosong).",
+  "outputDescription": "Keuntungan maksimum."
+ },
+ "GATE // RISING RUN": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan panjang deretan bilangan bertetangga terpanjang yang naik secara ketat.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Panjang deretan naik terpanjang (0 untuk array kosong)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Tulis method `solve(nums)` yang menaruh semua bilangan genap lebih dulu lalu semua bilangan ganjil, dengan tetap menjaga urutan asli di dalam setiap kelompok.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Array yang sudah disusun ulang."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Tulis method `solve(nums, k)` yang mengembalikan bilangan terbesar ke-k (k = 1 adalah yang terbesar). Bilangan yang sama dihitung terpisah.",
+  "inputDescription": "Array `nums` dan bilangan bulat `k` (1 <= k <= panjang).",
+  "outputDescription": "Nilai terbesar ke-k."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan indeks pertama di mana jumlah bilangan di kirinya sama dengan jumlah bilangan di kanannya, atau -1.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Indeks atau -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Tulis method `solve(s)` yang mengembalikan true jika s berisi setiap huruf alfabet Inggris minimal sekali (huruf besar atau kecil).",
+  "inputDescription": "String `s` (boleh kosong).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Tulis method `solve(n)` yang mengembalikan true jika n sama dengan jumlah digit-digitnya yang masing-masing dipangkatkan banyaknya digit (seperti 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Bilangan bulat tidak negatif `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean true atau false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan semua bilangan grid dalam urutan spiral: sepanjang baris atas, turun di sisi kanan, kembali sepanjang baris bawah, naik di sisi kiri, dan seterusnya ke dalam.",
+  "inputDescription": "Grid persegi panjang `grid` dengan minimal satu baris dan satu kolom.",
+  "outputDescription": "Bilangan dalam urutan spiral."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan grid persegi yang diputar 90 derajat searah jarum jam.",
+  "inputDescription": "Grid persegi `grid` (1 <= ukuran <= 50).",
+  "outputDescription": "Grid yang sudah diputar."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Tulis method `solve(grid)` yang menghitung pulau: kelompok angka 1 yang terhubung ke atas, bawah, kiri, atau kanan. 0 adalah air.",
+  "inputDescription": "Grid persegi panjang `grid` berisi 0 dan 1 (sampai 50 x 50).",
+  "outputDescription": "Jumlah pulau."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Tulis method `solve(words)` yang mengembalikan awalan terpanjang yang dimiliki semua kata, atau string kosong.",
+  "inputDescription": "Array string `words` (minimal satu kata).",
+  "outputDescription": "Awalan bersama."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Tulis method `solve(s)` yang mengembalikan substring terpanjang dari s yang dibaca sama dari belakang. Jika ada beberapa dengan panjang sama, kembalikan yang mulai paling awal.",
+  "inputDescription": "String `s` berisi huruf kecil (panjang sampai 1000, boleh kosong).",
+  "outputDescription": "Substring palindrom terpanjang."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan jumlah terkecil penyisipan, penghapusan, atau penggantian satu karakter yang mengubah a menjadi b.",
+  "inputDescription": "Dua string `a` dan `b` (panjang sampai 500, boleh kosong).",
+  "outputDescription": "Jarak edit."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Tulis method `solve(a, b)` yang mengembalikan panjang subsequence bersama terpanjang: karakter yang muncul di kedua string dalam urutan yang sama, tidak harus bersebelahan.",
+  "inputDescription": "Dua string `a` dan `b` (panjang sampai 1000, boleh kosong).",
+  "outputDescription": "Panjang subsequence bersama terpanjang."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Tulis method `solve(coins, amount)` yang mengembalikan jumlah koin paling sedikit untuk membentuk nilai amount (setiap nilai koin boleh dipakai berapa kali pun), atau -1 jika tidak mungkin.",
+  "inputDescription": "Array `coins` berisi nilai positif dan bilangan bulat `amount` (0 <= amount <= 10000).",
+  "outputDescription": "Jumlah koin paling sedikit, atau -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan jumlah terbesar yang bisa diambil dari array tanpa mengambil dua bilangan bertetangga.",
+  "inputDescription": "Array bilangan bulat tidak negatif `nums` (boleh kosong).",
+  "outputDescription": "Jumlah terbesar yang mungkin."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Tulis method `solve(ranges)` yang menggabungkan rentang [start, end] yang tumpang tindih (yang bersentuhan juga digabung) dan mengembalikannya terurut berdasarkan awal.",
+  "inputDescription": "Array rentang `ranges`, masing-masing [start, end] dengan start <= end (minimal satu rentang).",
+  "outputDescription": "Rentang yang sudah digabung."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Tulis method `solve(nums, k)` yang mengembalikan k bilangan yang paling sering muncul, yang paling sering lebih dulu. Bilangan dengan frekuensi sama diurutkan dari terkecil ke terbesar.",
+  "inputDescription": "Array `nums` dan bilangan bulat `k` (1 <= k <= banyaknya nilai berbeda).",
+  "outputDescription": "Array berisi k bilangan."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan susunan berikutnya dari bilangan-bilangan dalam urutan leksikografis. Jika nums sudah susunan terakhir, kembalikan yang pertama (terurut naik).",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong).",
+  "outputDescription": "Susunan berikutnya."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Tulis method `solve(grid)` yang mengembalikan jumlah terkecil dari jalur dari sel kiri atas ke sel kanan bawah, hanya bergerak ke kanan atau ke bawah.",
+  "inputDescription": "Grid persegi panjang `grid` berisi bilangan bulat tidak negatif (minimal satu sel).",
+  "outputDescription": "Jumlah jalur terkecil."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Tulis method `solve(grid)` yang menghitung jalur dari sel kiri atas ke sel kanan bawah dengan hanya bergerak ke kanan atau ke bawah. Sel bernilai 1 adalah dinding; 0 kosong.",
+  "inputDescription": "Grid persegi panjang `grid` berisi 0 dan 1 (sampai 15 x 15).",
+  "outputDescription": "Jumlah jalur."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Huruf dikodekan sebagai angka: A = 1, B = 2, ..., Z = 26. Tulis method `solve(s)` yang mengembalikan berapa cara string digit s dapat didekode kembali menjadi huruf.",
+  "inputDescription": "String digit `s` yang tidak kosong (panjang sampai 30).",
+  "outputDescription": "Jumlah cara dekode (0 jika tidak ada)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Tulis method `solve(tokens)` yang menghitung ekspresi dalam notasi Polandia terbalik: bilangan dimasukkan ke stack, dan +, -, * atau / mengambil dua nilai terakhir. Pembagian dibulatkan ke arah nol.",
+  "inputDescription": "Array string `tokens` yang membentuk ekspresi yang valid.",
+  "outputDescription": "Nilai ekspresinya."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Tulis method `solve(temps)` yang mengembalikan, untuk setiap hari, berapa hari harus menunggu suhu yang lebih hangat, atau 0 jika tidak pernah datang.",
+  "inputDescription": "Array suhu harian `temps` (boleh kosong).",
+  "outputDescription": "Array waktu tunggu."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Tulis method `solve(nums)` yang mengembalikan panjang deretan terpanjang bilangan bulat berurutan (seperti 4, 5, 6, 7) yang ada di mana saja dalam array, dalam urutan apa pun.",
+  "inputDescription": "Array bilangan bulat `nums` (boleh kosong, boleh berulang).",
+  "outputDescription": "Panjang rantai terpanjang."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Tulis method `solve(s, words)` yang mengembalikan true jika s dapat dipotong menjadi bagian-bagian yang semuanya ada di daftar kata (kata boleh dipakai ulang).",
+  "inputDescription": "String `s` dan array string tidak kosong `words`.",
+  "outputDescription": "Boolean true atau false."
  }
 }

@@ -208,5 +208,545 @@
   "description": "Escribe un método `solve(nums, k)` que rote el array k pasos a la derecha (el último elemento pasa al principio, k veces).",
   "inputDescription": "Un array `nums` (puede estar vacío) y un entero `k` (0 <= k <= 1000000).",
   "outputDescription": "El array rotado."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Escribe un método `solve(n)` que devuelva true si n es divisible entre 3, si no false.",
+  "inputDescription": "Un entero `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Escribe un método `solve(n)` que devuelva el último dígito de n, sin tener en cuenta el signo.",
+  "inputDescription": "Un entero `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Un dígito de 0 a 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Escribe un método `solve(n)` que devuelva cuántos dígitos tiene n, sin tener en cuenta el signo. El cero tiene un dígito.",
+  "inputDescription": "Un entero `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "La cantidad de dígitos."
+ },
+ "GATE // SIGN READER": {
+  "description": "Escribe un método `solve(n)` que devuelva \"positive\", \"negative\" o \"zero\" según n.",
+  "inputDescription": "Un entero `n`.",
+  "outputDescription": "Una de las palabras positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Escribe un método `solve(a, b, c)` que devuelva el mayor de los tres números.",
+  "inputDescription": "Tres enteros `a`, `b`, `c`.",
+  "outputDescription": "El valor mayor."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Escribe un método `solve(n)` que devuelva 1 + 2 + ... + n.",
+  "inputDescription": "Un entero `n` (0 <= n <= 10000).",
+  "outputDescription": "La suma (0 cuando n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Escribe un método `solve(n)` que devuelva 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "Un entero `n` (0 <= n <= 1000).",
+  "outputDescription": "La suma de los cuadrados."
+ },
+ "GATE // POWER CELL": {
+  "description": "Escribe un método `solve(a, b)` que devuelva a elevado a b.",
+  "inputDescription": "Enteros `a` (-10 <= a <= 10) y `b` (0 <= b <= 9).",
+  "outputDescription": "a elevado a b (cualquier número elevado a 0 es 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Escribe un método `solve(n, lo, hi)` que limite n al rango [lo, hi]: lo si n es menor, hi si n es mayor, si no n.",
+  "inputDescription": "Enteros `n`, `lo`, `hi` con lo <= hi.",
+  "outputDescription": "El valor limitado."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Escribe un método `solve(year)` que devuelva true para un año bisiesto: divisible entre 4, excepto los divisibles entre 100 que no lo son entre 400.",
+  "inputDescription": "Un entero `year` (1 <= year <= 9999).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Escribe un método `solve(seconds)` que dé formato \"M:SS\" a una duración: minutos enteros, dos puntos y los segundos con dos dígitos.",
+  "inputDescription": "Un entero `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "Una cadena como \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Escribe un método `solve(nums)` que devuelva el producto de todos los números. El producto de un arreglo vacío es 1.",
+  "inputDescription": "Un arreglo de enteros `nums` (valores pequeños, el resultado cabe en un int).",
+  "outputDescription": "El producto."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Escribe un método `solve(nums, k)` que devuelva cuántas veces aparece k en nums.",
+  "inputDescription": "Un arreglo `nums` (puede estar vacío) y un entero `k`.",
+  "outputDescription": "El número de apariciones."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Escribe un método `solve(nums, k)` que devuelva el índice de la primera aparición de k en nums, o -1 si no está.",
+  "inputDescription": "Un arreglo `nums` (puede estar vacío) y un entero `k`.",
+  "outputDescription": "Un índice o -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Escribe un método `solve(nums)` que devuelva true si el arreglo contiene un cero.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Escribe un método `solve(nums)` que devuelva la diferencia entre el número mayor y el menor.",
+  "inputDescription": "Un arreglo no vacío de enteros `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Escribe un método `solve(nums)` que devuelva solo los números pares, en su orden original.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "El arreglo de números pares."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Escribe un método `solve(nums)` que devuelva la suma solo de los números positivos.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "La suma de los números mayores que 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Escribe un método `solve(nums)` que devuelva un arreglo nuevo con cada número duplicado.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "El arreglo de valores duplicados."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Escribe un método `solve(nums)` que devuelva un arreglo con el primer y el último elemento de nums.",
+  "inputDescription": "Un arreglo no vacío de enteros `nums`.",
+  "outputDescription": "Un arreglo [primero, último]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Escribe un método `solve(nums)` que devuelva true si todos los números del arreglo son iguales. Un arreglo vacío cuenta como igual.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Escribe un método `solve(nums, k)` que devuelva cuántos números son estrictamente mayores que k.",
+  "inputDescription": "Un arreglo `nums` (puede estar vacío) y un entero `k`.",
+  "outputDescription": "La cantidad."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Escribe un método `solve(nums)` que devuelva el índice del número mayor. Si aparece varias veces, devuelve el primer índice.",
+  "inputDescription": "Un arreglo no vacío de enteros `nums`.",
+  "outputDescription": "Un índice."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Escribe un método `solve(s, c)` que devuelva cuántas veces aparece en s la cadena de una letra c.",
+  "inputDescription": "Una cadena `s` (puede estar vacía) y una cadena de un carácter `c`.",
+  "outputDescription": "El número de apariciones."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Escribe un método `solve(s, prefix)` que devuelva true si s empieza con prefix.",
+  "inputDescription": "Cadenas `s` y `prefix` (cualquiera puede estar vacía).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Escribe un método `solve(s, n)` que devuelva s repetida n veces.",
+  "inputDescription": "Una cadena `s` y un entero `n` (0 <= n <= 20).",
+  "outputDescription": "La cadena repetida."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Escribe un método `solve(s)` que elimine todos los espacios de s.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cadena sin espacios."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Escribe un método `solve(s)` que cuente las letras que no son vocales (a, e, i, o, u en mayúscula o minúscula). Dígitos, espacios y símbolos no cuentan.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cantidad de consonantes."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Escribe un método `solve(s)` que cuente los caracteres de dígito 0-9 en s.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cantidad de dígitos."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Escribe un método `solve(s)` que cuente las letras mayúsculas A-Z en s.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cantidad de mayúsculas."
+ },
+ "GATE // WORD LINK": {
+  "description": "Escribe un método `solve(words)` que una las palabras en una sola cadena con un guion entre ellas.",
+  "inputDescription": "Un arreglo de cadenas `words` (puede estar vacío).",
+  "outputDescription": "La cadena unida (vacía si no hay palabras)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Escribe un método `solve(words)` que devuelva la longitud de la palabra más larga, o 0 si no hay ninguna.",
+  "inputDescription": "Un arreglo de cadenas `words` (puede estar vacío).",
+  "outputDescription": "La mayor longitud."
+ },
+ "GATE // INITIALS": {
+  "description": "Escribe un método `solve(text)` que devuelva la primera letra de cada palabra en mayúscula. Las palabras están separadas por un solo espacio.",
+  "inputDescription": "Una cadena `text` de una o más palabras.",
+  "outputDescription": "Las iniciales, por ejemplo \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Escribe un método `solve(s)` que devuelva el carácter central de s, o los dos centrales si la longitud es par.",
+  "inputDescription": "Una cadena no vacía `s`.",
+  "outputDescription": "Uno o dos caracteres."
+ },
+ "GATE // END SWAP": {
+  "description": "Escribe un método `solve(s)` que intercambie el primer y el último carácter de s. Las cadenas de menos de 2 caracteres no cambian.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cadena con los extremos intercambiados."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Escribe un método `solve(s)` que duplique cada carácter: \"abc\" se convierte en \"aabbcc\".",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cadena con cada carácter duplicado."
+ },
+ "GATE // ODD SUM": {
+  "description": "Escribe un método `solve(nums)` que devuelva la suma de los números impares.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "La suma de los impares."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Escribe un método `solve(n, k)` que cuente los números de 1 a n divisibles entre k.",
+  "inputDescription": "Enteros `n` (0 <= n <= 100000) y `k` (1 <= k <= 1000).",
+  "outputDescription": "La cantidad."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Escribe un método `solve(n)` que devuelva el producto de los dígitos de n.",
+  "inputDescription": "Un entero `n` (0 <= n <= 100000000).",
+  "outputDescription": "El producto de todos los dígitos."
+ },
+ "GATE // COIN STACK": {
+  "description": "Escribe un método `solve(n)` que devuelva el menor número de monedas de 5 y de 1 que suman n.",
+  "inputDescription": "Un entero `n` (0 <= n <= 100000).",
+  "outputDescription": "El número de monedas."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Escribe un método `solve(h)` que convierta una hora del reloj de 24 horas (0-23) al de 12 horas (1-12).",
+  "inputDescription": "Un entero `h` (0 <= h <= 23).",
+  "outputDescription": "La hora de 1 a 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Escribe un método `solve(score)` que devuelva \"A\" para 90 o más, \"B\" para 80-89, \"C\" para 70-79, \"D\" para 60-69 y \"F\" por debajo de 60.",
+  "inputDescription": "Un entero `score` (0 <= score <= 100).",
+  "outputDescription": "Una calificación en letra."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Escribe un método `solve(a, b, c)` que devuelva true si los lados a, b y c pueden formar un triángulo: cada lado es menor que la suma de los otros dos.",
+  "inputDescription": "Tres enteros positivos `a`, `b`, `c` (hasta 10000).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Escribe un método `solve(a, b)` que devuelva true si ambos arreglos tienen la misma longitud y los mismos números en el mismo orden.",
+  "inputDescription": "Dos arreglos de enteros `a` y `b` (pueden estar vacíos).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Escribe un método `solve(n)` que devuelva con cuántos ceros termina n.",
+  "inputDescription": "Un entero positivo `n` (1 <= n <= 1000000000).",
+  "outputDescription": "La cantidad de ceros finales."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Escribe un método `solve(a, b)` que combine dos arreglos ordenados en un solo arreglo ordenado.",
+  "inputDescription": "Dos arreglos `a` y `b`, ordenados de menor a mayor (pueden estar vacíos).",
+  "outputDescription": "Un arreglo ordenado con todos los números."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Escribe un método `solve(nums)` que mueva todos los ceros al final, manteniendo el orden de los demás números.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "El arreglo reorganizado."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Escribe un método `solve(nums)` que devuelva las sumas acumuladas: el elemento i es nums[0] + ... + nums[i].",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "El arreglo de sumas acumuladas."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Escribe un método `solve(nums, target)` que devuelva el índice de target en un arreglo ordenado sin repetidos, o -1. Prueba la búsqueda binaria.",
+  "inputDescription": "Un arreglo ordenado `nums` de enteros distintos (puede estar vacío) y un entero `target`.",
+  "outputDescription": "Un índice o -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Escribe un método `solve(nums, target)` que devuelva el índice de target en un arreglo ordenado, o donde habría que insertarlo para que siga ordenado.",
+  "inputDescription": "Un arreglo ordenado `nums` de enteros distintos (puede estar vacío) y un entero `target`.",
+  "outputDescription": "Un índice de 0 a la longitud del arreglo."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Escribe un método `solve(nums, k)` que cuente los pares de posiciones i < j con nums[i] + nums[j] == k.",
+  "inputDescription": "Un arreglo `nums` (longitud hasta 1000) y un entero `k`.",
+  "outputDescription": "La cantidad de pares."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Escribe un método `solve(s)` que devuelva el índice del primer carácter que aparece una sola vez en s, o -1.",
+  "inputDescription": "Una cadena `s` de letras minúsculas (puede estar vacía).",
+  "outputDescription": "Un índice o -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Escribe un método `solve(a, b)` que devuelva true si a puede convertirse en b reemplazando letras de forma coherente: cada letra se reemplaza siempre por la misma y dos letras distintas nunca por la misma.",
+  "inputDescription": "Dos cadenas `a` y `b` de letras minúsculas.",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Escribe un método `solve(pattern, words)` que devuelva true si las palabras siguen el patrón: cada letra representa una palabra y letras distintas representan palabras distintas.",
+  "inputDescription": "Una cadena `pattern` de letras minúsculas y un arreglo de cadenas `words`.",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Escribe un método `solve(s)` que invierta el orden de las vocales (a, e, i, o, u en mayúscula o minúscula) de s y deje los demás caracteres en su lugar.",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "La cadena con las vocales invertidas."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Escribe un método `solve(text)` que invierta el orden de las palabras. Las palabras están separadas por un solo espacio.",
+  "inputDescription": "Una cadena `text` de una o más palabras.",
+  "outputDescription": "Las palabras en orden inverso, separadas por un solo espacio."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Escribe un método `solve(nums)` que devuelva cuántos valores distintos contiene el arreglo.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "La cantidad de valores distintos."
+ },
+ "GATE // OVERLAP": {
+  "description": "Escribe un método `solve(a, b)` que devuelva los números presentes en ambos arreglos, cada uno una sola vez, de menor a mayor.",
+  "inputDescription": "Dos arreglos de enteros `a` y `b` (pueden estar vacíos).",
+  "outputDescription": "Un arreglo ordenado sin repetidos."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Escribe un método `solve(a, b)` que devuelva los números que están en exactamente uno de los dos arreglos, cada uno una sola vez, de menor a mayor.",
+  "inputDescription": "Dos arreglos de enteros `a` y `b` (pueden estar vacíos).",
+  "outputDescription": "Un arreglo ordenado sin repetidos."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Escribe un método `solve(a, b)` que devuelva true si b se obtiene rotando a: moviendo algunos caracteres del inicio de a a su final.",
+  "inputDescription": "Dos cadenas `a` y `b` (pueden estar vacías).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Escribe un método `solve(nums)` que devuelva true si el arreglo sube estrictamente hasta una sola cima y luego baja estrictamente. La cima no puede ser el primer ni el último elemento.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Escribe un método `solve(nums)` que devuelva true si el arreglo nunca baja, o nunca sube (se permiten vecinos iguales).",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Escribe un método `solve(grid)` que devuelva la suma de todos los números de la cuadrícula.",
+  "inputDescription": "Una cuadrícula `grid` (las filas pueden tener distinta longitud y algunas estar vacías).",
+  "outputDescription": "El total."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Escribe un método `solve(grid)` que devuelva el número mayor de cada fila.",
+  "inputDescription": "Una cuadrícula `grid` con filas no vacías.",
+  "outputDescription": "Un arreglo con el máximo de cada fila."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Escribe un método `solve(grid)` que devuelva la transpuesta de la cuadrícula: las filas pasan a ser columnas.",
+  "inputDescription": "Una cuadrícula rectangular `grid` con al menos una fila y una columna.",
+  "outputDescription": "La cuadrícula transpuesta."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Escribe un método `solve(grid)` que devuelva la suma de los números del borde exterior de la cuadrícula (cada celda se cuenta una vez).",
+  "inputDescription": "Una cuadrícula rectangular `grid` con al menos una fila y una columna.",
+  "outputDescription": "La suma de las celdas del borde."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Escribe un método `solve(grid)` que cuente los números negativos de la cuadrícula.",
+  "inputDescription": "Una cuadrícula `grid` (las filas pueden estar vacías).",
+  "outputDescription": "La cantidad de valores negativos."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Escribe un método `solve(ops)` que ejecute comandos de pila: \"push X\" pone el número X encima, \"pop\" quita el de arriba (si la pila está vacía no pasa nada). Devuelve la pila de abajo hacia arriba.",
+  "inputDescription": "Un arreglo de comandos `ops` (puede estar vacío).",
+  "outputDescription": "Los números restantes, empezando por el de abajo."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Escribe un método `solve(ops)` que ejecute comandos de cola: \"enq X\" añade el número X al final, \"deq\" quita el primero (si la cola está vacía no pasa nada). Devuelve la cola del principio al final.",
+  "inputDescription": "Un arreglo de comandos `ops` (puede estar vacío).",
+  "outputDescription": "Los números restantes, empezando por el primero."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Escribe un método `solve(s)` que escriba s en un teclado donde '#' es la tecla de retroceso: borra el carácter anterior, si lo hay. Devuelve el texto final.",
+  "inputDescription": "Una cadena `s` de letras y '#' (puede estar vacía).",
+  "outputDescription": "El texto escrito."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Escribe un método `solve(expr)` que evalúe una expresión de números enteros no negativos unidos por + y - (sin espacios ni paréntesis).",
+  "inputDescription": "Una cadena `expr` como \"12+3-4\".",
+  "outputDescription": "El valor de la expresión."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Escribe un método `solve(n)` que devuelva true si n es un número feliz: al reemplazar el número una y otra vez por la suma de los cuadrados de sus dígitos, se llega a 1.",
+  "inputDescription": "Un entero positivo `n` (1 <= n <= 100000).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Escribe un método `solve(n)` que devuelva true si n es una potencia de dos (1, 2, 4, 8, ...).",
+  "inputDescription": "Un entero `n`.",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Escribe un método `solve(n)` que cuente los pasos hasta llegar a 1: si n es par, divídelo entre 2; si no, reemplázalo por 3n + 1.",
+  "inputDescription": "Un entero positivo `n` (1 <= n <= 10000).",
+  "outputDescription": "La cantidad de pasos."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Escribe un método `solve(n)` que devuelva true si n es un número perfecto: la suma de sus divisores menores que n es igual a n (como 6 = 1 + 2 + 3).",
+  "inputDescription": "Un entero positivo `n` (1 <= n <= 100000).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Escribe un método `solve(a, b)` que devuelva el mínimo común múltiplo de a y b: el menor número positivo divisible entre ambos.",
+  "inputDescription": "Enteros positivos `a` y `b` (1 <= a, b <= 10000).",
+  "outputDescription": "El mínimo común múltiplo."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Escribe un método `solve(n)` que devuelva cuántos divisores positivos tiene n.",
+  "inputDescription": "Un entero positivo `n` (1 <= n <= 1000000).",
+  "outputDescription": "La cantidad de divisores."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Escribe un método `solve(n, base)` que escriba n en la base dada, usando los dígitos 0-9 y las letras mayúsculas A-F.",
+  "inputDescription": "Enteros `n` (0 <= n <= 1000000) y `base` (2 <= base <= 16).",
+  "outputDescription": "El número escrito en esa base."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Escribe un método `solve(bits)` que convierta una cadena binaria a su valor decimal.",
+  "inputDescription": "Una cadena `bits` de 0 y 1 (de 1 a 30 caracteres).",
+  "outputDescription": "El valor decimal."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Escribe un método `solve(n)` que devuelva cuántos bits 1 tiene la forma binaria de n.",
+  "inputDescription": "Un entero `n` (0 <= n <= 2000000000).",
+  "outputDescription": "La cantidad de bits 1."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Escribe un método `solve(k)` que devuelva la fila k del triángulo de Pascal (la fila 0 es [1], la fila 1 es [1, 1], la fila 2 es [1, 2, 1]).",
+  "inputDescription": "Un entero `k` (0 <= k <= 30).",
+  "outputDescription": "El arreglo de la fila k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Escribe un método `solve(n)` que devuelva de cuántas maneras se pueden subir n escalones dando pasos de 1 o 2.",
+  "inputDescription": "Un entero `n` (0 <= n <= 40).",
+  "outputDescription": "La cantidad de maneras (1 para 0 escalones)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Escribe un método `solve(prices)` que devuelva la mejor ganancia de comprar un día y vender un día posterior, o 0 si no es posible ganar.",
+  "inputDescription": "Un arreglo `prices` de enteros no negativos (puede estar vacío).",
+  "outputDescription": "La ganancia máxima."
+ },
+ "GATE // RISING RUN": {
+  "description": "Escribe un método `solve(nums)` que devuelva la longitud del tramo más largo de números vecinos que crecen estrictamente.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "La longitud del tramo creciente más largo (0 para un arreglo vacío)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Escribe un método `solve(nums)` que ponga primero todos los números pares y después todos los impares, manteniendo el orden original dentro de cada grupo.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "El arreglo reorganizado."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Escribe un método `solve(nums, k)` que devuelva el k-ésimo número más grande (k = 1 es el mayor). Los números iguales cuentan por separado.",
+  "inputDescription": "Un arreglo `nums` y un entero `k` (1 <= k <= longitud).",
+  "outputDescription": "El k-ésimo valor más grande."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Escribe un método `solve(nums)` que devuelva el primer índice donde la suma de los números a su izquierda es igual a la suma de los de su derecha, o -1.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "Un índice o -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Escribe un método `solve(s)` que devuelva true si s contiene todas las letras del alfabeto inglés al menos una vez (en mayúscula o minúscula).",
+  "inputDescription": "Una cadena `s` (puede estar vacía).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Escribe un método `solve(n)` que devuelva true si n es igual a la suma de sus dígitos elevados cada uno a la cantidad de dígitos (como 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Un entero no negativo `n` (0 <= n <= 100000000).",
+  "outputDescription": "Booleano true o false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Escribe un método `solve(grid)` que devuelva todos los números de la cuadrícula en espiral: por la fila superior, bajando por el lado derecho, de vuelta por la fila inferior, subiendo por el lado izquierdo y así hacia dentro.",
+  "inputDescription": "Una cuadrícula rectangular `grid` con al menos una fila y una columna.",
+  "outputDescription": "Los números en orden de espiral."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Escribe un método `solve(grid)` que devuelva la cuadrícula cuadrada girada 90 grados en el sentido de las agujas del reloj.",
+  "inputDescription": "Una cuadrícula cuadrada `grid` (1 <= tamaño <= 50).",
+  "outputDescription": "La cuadrícula girada."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Escribe un método `solve(grid)` que cuente las islas: grupos de 1 conectados arriba, abajo, a la izquierda o a la derecha. El 0 es agua.",
+  "inputDescription": "Una cuadrícula rectangular `grid` de 0 y 1 (hasta 50 x 50).",
+  "outputDescription": "La cantidad de islas."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Escribe un método `solve(words)` que devuelva el prefijo más largo que comparten todas las palabras, o una cadena vacía.",
+  "inputDescription": "Un arreglo de cadenas `words` (al menos una palabra).",
+  "outputDescription": "El prefijo común."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Escribe un método `solve(s)` que devuelva la subcadena más larga de s que se lee igual al revés. Si hay varias de la misma longitud, devuelve la que empieza antes.",
+  "inputDescription": "Una cadena `s` de letras minúsculas (longitud hasta 1000, puede estar vacía).",
+  "outputDescription": "La subcadena palíndroma más larga."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Escribe un método `solve(a, b)` que devuelva el menor número de inserciones, eliminaciones o reemplazos de un carácter que convierten a en b.",
+  "inputDescription": "Dos cadenas `a` y `b` (longitud hasta 500, pueden estar vacías).",
+  "outputDescription": "La distancia de edición."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Escribe un método `solve(a, b)` que devuelva la longitud de la subsecuencia común más larga: caracteres que aparecen en ambas cadenas en el mismo orden, no necesariamente juntos.",
+  "inputDescription": "Dos cadenas `a` y `b` (longitud hasta 1000, pueden estar vacías).",
+  "outputDescription": "La longitud de la subsecuencia común más larga."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Escribe un método `solve(coins, amount)` que devuelva el menor número de monedas para formar la cantidad (cada valor puede usarse cualquier número de veces), o -1 si es imposible.",
+  "inputDescription": "Un arreglo `coins` de valores positivos y un entero `amount` (0 <= amount <= 10000).",
+  "outputDescription": "El menor número de monedas, o -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Escribe un método `solve(nums)` que devuelva la mayor suma que se puede tomar del arreglo sin tomar dos números vecinos.",
+  "inputDescription": "Un arreglo de enteros no negativos `nums` (puede estar vacío).",
+  "outputDescription": "La mayor suma posible."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Escribe un método `solve(ranges)` que combine los rangos [start, end] que se solapan (los que se tocan también se combinan) y los devuelva ordenados por inicio.",
+  "inputDescription": "Un arreglo de rangos `ranges`, cada uno [start, end] con start <= end (al menos un rango).",
+  "outputDescription": "Los rangos combinados."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Escribe un método `solve(nums, k)` que devuelva los k números más frecuentes, el más frecuente primero. Los números con la misma frecuencia van de menor a mayor.",
+  "inputDescription": "Un arreglo `nums` y un entero `k` (1 <= k <= cantidad de valores distintos).",
+  "outputDescription": "Un arreglo de k números."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Escribe un método `solve(nums)` que devuelva la siguiente ordenación de los números en orden lexicográfico. Si nums ya es la última, devuelve la primera (de menor a mayor).",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío).",
+  "outputDescription": "La siguiente ordenación."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Escribe un método `solve(grid)` que devuelva la menor suma de un camino desde la celda superior izquierda hasta la inferior derecha, moviéndose solo a la derecha o hacia abajo.",
+  "inputDescription": "Una cuadrícula rectangular `grid` de enteros no negativos (al menos una celda).",
+  "outputDescription": "La menor suma del camino."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Escribe un método `solve(grid)` que cuente los caminos desde la celda superior izquierda hasta la inferior derecha moviéndose solo a la derecha o hacia abajo. Las celdas con 1 son muros; el 0 está libre.",
+  "inputDescription": "Una cuadrícula rectangular `grid` de 0 y 1 (hasta 15 x 15).",
+  "outputDescription": "La cantidad de caminos."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Las letras se codifican como números: A = 1, B = 2, ..., Z = 26. Escribe un método `solve(s)` que devuelva de cuántas maneras se puede decodificar la cadena de dígitos s de vuelta a letras.",
+  "inputDescription": "Una cadena no vacía `s` de dígitos (longitud hasta 30).",
+  "outputDescription": "La cantidad de decodificaciones (0 si no hay ninguna)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Escribe un método `solve(tokens)` que evalúe una expresión en notación polaca inversa: los números se apilan y +, -, * o / toman los dos últimos valores. La división trunca hacia cero.",
+  "inputDescription": "Un arreglo de cadenas `tokens` que forma una expresión válida.",
+  "outputDescription": "El valor de la expresión."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Escribe un método `solve(temps)` que devuelva, para cada día, cuántos días hay que esperar a una temperatura más cálida, o 0 si nunca llega.",
+  "inputDescription": "Un arreglo de temperaturas diarias `temps` (puede estar vacío).",
+  "outputDescription": "Un arreglo de tiempos de espera."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Escribe un método `solve(nums)` que devuelva la longitud de la cadena más larga de números enteros consecutivos (como 4, 5, 6, 7) presentes en cualquier parte del arreglo, en cualquier orden.",
+  "inputDescription": "Un arreglo de enteros `nums` (puede estar vacío y tener repetidos).",
+  "outputDescription": "La longitud de la cadena más larga."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Escribe un método `solve(s, words)` que devuelva true si s se puede dividir en partes que estén todas en la lista de palabras (las palabras se pueden reutilizar).",
+  "inputDescription": "Una cadena `s` y un arreglo de cadenas no vacías `words`.",
+  "outputDescription": "Booleano true o false."
  }
 }
