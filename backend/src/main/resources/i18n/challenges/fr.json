@@ -208,5 +208,545 @@
   "description": "Écris une méthode `solve(nums, k)` qui fait tourner le tableau de k pas vers la droite (le dernier élément passe en tête, k fois).",
   "inputDescription": "Un tableau `nums` (peut être vide) et un entier `k` (0 <= k <= 1000000).",
   "outputDescription": "Le tableau tourné."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie true si n est divisible par 3, sinon false.",
+  "inputDescription": "Un entier `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le dernier chiffre de n, sans tenir compte du signe.",
+  "inputDescription": "Un entier `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Un chiffre de 0 à 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le nombre de chiffres de n, sans tenir compte du signe. Zéro a un chiffre.",
+  "inputDescription": "Un entier `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "Le nombre de chiffres."
+ },
+ "GATE // SIGN READER": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie \"positive\", \"negative\" ou \"zero\" selon n.",
+  "inputDescription": "Un entier `n`.",
+  "outputDescription": "L'un des mots positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Écrivez une méthode `solve(a, b, c)` qui renvoie le plus grand des trois nombres.",
+  "inputDescription": "Trois entiers `a`, `b`, `c`.",
+  "outputDescription": "La plus grande valeur."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie 1 + 2 + ... + n.",
+  "inputDescription": "Un entier `n` (0 <= n <= 10000).",
+  "outputDescription": "La somme (0 quand n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "Un entier `n` (0 <= n <= 1000).",
+  "outputDescription": "La somme des carrés."
+ },
+ "GATE // POWER CELL": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie a puissance b.",
+  "inputDescription": "Des entiers `a` (-10 <= a <= 10) et `b` (0 <= b <= 9).",
+  "outputDescription": "a puissance b (tout nombre puissance 0 vaut 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Écrivez une méthode `solve(n, lo, hi)` qui limite n à l'intervalle [lo, hi] : lo si n est plus petit, hi si n est plus grand, sinon n.",
+  "inputDescription": "Des entiers `n`, `lo`, `hi` avec lo <= hi.",
+  "outputDescription": "La valeur limitée."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Écrivez une méthode `solve(year)` qui renvoie true pour une année bissextile : divisible par 4, sauf les années divisibles par 100 mais pas par 400.",
+  "inputDescription": "Un entier `year` (1 <= year <= 9999).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Écrivez une méthode `solve(seconds)` qui formate une durée en \"M:SS\" : les minutes entières, deux-points, puis les secondes sur deux chiffres.",
+  "inputDescription": "Un entier `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "Une chaîne comme \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie le produit de tous les nombres. Le produit d'un tableau vide vaut 1.",
+  "inputDescription": "Un tableau d'entiers `nums` (petites valeurs, le résultat tient dans un int).",
+  "outputDescription": "Le produit."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui renvoie le nombre de fois où k apparaît dans nums.",
+  "inputDescription": "Un tableau `nums` (peut être vide) et un entier `k`.",
+  "outputDescription": "Le nombre d'occurrences."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui renvoie l'indice de la première occurrence de k dans nums, ou -1 s'il n'y est pas.",
+  "inputDescription": "Un tableau `nums` (peut être vide) et un entier `k`.",
+  "outputDescription": "Un indice ou -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie true si le tableau contient un zéro.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la différence entre le plus grand et le plus petit nombre.",
+  "inputDescription": "Un tableau non vide d'entiers `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie uniquement les nombres pairs, dans leur ordre d'origine.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le tableau des nombres pairs."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la somme des nombres positifs uniquement.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "La somme des nombres supérieurs à 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie un nouveau tableau où chaque nombre est doublé.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le tableau des valeurs doublées."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie un tableau avec le premier et le dernier élément de nums.",
+  "inputDescription": "Un tableau non vide d'entiers `nums`.",
+  "outputDescription": "Un tableau [premier, dernier]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie true si tous les nombres du tableau sont égaux. Un tableau vide compte comme égal.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui renvoie combien de nombres sont strictement supérieurs à k.",
+  "inputDescription": "Un tableau `nums` (peut être vide) et un entier `k`.",
+  "outputDescription": "Le nombre."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie l'indice du plus grand nombre. S'il apparaît plusieurs fois, renvoyez le premier indice.",
+  "inputDescription": "Un tableau non vide d'entiers `nums`.",
+  "outputDescription": "Un indice."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Écrivez une méthode `solve(s, c)` qui renvoie le nombre de fois où la chaîne d'une lettre c apparaît dans s.",
+  "inputDescription": "Une chaîne `s` (peut être vide) et une chaîne d'un caractère `c`.",
+  "outputDescription": "Le nombre d'occurrences."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Écrivez une méthode `solve(s, prefix)` qui renvoie true si s commence par prefix.",
+  "inputDescription": "Des chaînes `s` et `prefix` (chacune peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Écrivez une méthode `solve(s, n)` qui renvoie s répétée n fois.",
+  "inputDescription": "Une chaîne `s` et un entier `n` (0 <= n <= 20).",
+  "outputDescription": "La chaîne répétée."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Écrivez une méthode `solve(s)` qui supprime tous les espaces de s.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "La chaîne sans espaces."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Écrivez une méthode `solve(s)` qui compte les lettres qui ne sont pas des voyelles (a, e, i, o, u en majuscule ou minuscule). Les chiffres, espaces et symboles ne comptent pas.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "Le nombre de consonnes."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Écrivez une méthode `solve(s)` qui compte les caractères chiffres 0-9 dans s.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "Le nombre de chiffres."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Écrivez une méthode `solve(s)` qui compte les lettres majuscules A-Z dans s.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "Le nombre de majuscules."
+ },
+ "GATE // WORD LINK": {
+  "description": "Écrivez une méthode `solve(words)` qui relie les mots en une seule chaîne avec un tiret entre eux.",
+  "inputDescription": "Un tableau de chaînes `words` (peut être vide).",
+  "outputDescription": "La chaîne reliée (vide sans mots)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Écrivez une méthode `solve(words)` qui renvoie la longueur du mot le plus long, ou 0 s'il n'y en a aucun.",
+  "inputDescription": "Un tableau de chaînes `words` (peut être vide).",
+  "outputDescription": "La plus grande longueur."
+ },
+ "GATE // INITIALS": {
+  "description": "Écrivez une méthode `solve(text)` qui renvoie la première lettre de chaque mot, en majuscule. Les mots sont séparés par des espaces simples.",
+  "inputDescription": "Une chaîne `text` d'un ou plusieurs mots.",
+  "outputDescription": "Les initiales, par exemple \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Écrivez une méthode `solve(s)` qui renvoie le caractère du milieu de s, ou les deux du milieu si la longueur est paire.",
+  "inputDescription": "Une chaîne non vide `s`.",
+  "outputDescription": "Un ou deux caractères."
+ },
+ "GATE // END SWAP": {
+  "description": "Écrivez une méthode `solve(s)` qui échange le premier et le dernier caractère de s. Les chaînes de moins de 2 caractères restent identiques.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "La chaîne avec ses extrémités échangées."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Écrivez une méthode `solve(s)` qui double chaque caractère : \"abc\" devient \"aabbcc\".",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "La chaîne avec chaque caractère doublé."
+ },
+ "GATE // ODD SUM": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la somme des nombres impairs.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "La somme des nombres impairs."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Écrivez une méthode `solve(n, k)` qui compte les nombres de 1 à n divisibles par k.",
+  "inputDescription": "Des entiers `n` (0 <= n <= 100000) et `k` (1 <= k <= 1000).",
+  "outputDescription": "Le nombre."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le produit des chiffres de n.",
+  "inputDescription": "Un entier `n` (0 <= n <= 100000000).",
+  "outputDescription": "Le produit de tous les chiffres."
+ },
+ "GATE // COIN STACK": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le plus petit nombre de pièces de 5 et de 1 dont la somme vaut n.",
+  "inputDescription": "Un entier `n` (0 <= n <= 100000).",
+  "outputDescription": "Le nombre de pièces."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Écrivez une méthode `solve(h)` qui convertit une heure du format 24 heures (0-23) au format 12 heures (1-12).",
+  "inputDescription": "Un entier `h` (0 <= h <= 23).",
+  "outputDescription": "L'heure de 1 à 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Écrivez une méthode `solve(score)` qui renvoie \"A\" pour 90 et plus, \"B\" pour 80-89, \"C\" pour 70-79, \"D\" pour 60-69 et \"F\" en dessous de 60.",
+  "inputDescription": "Un entier `score` (0 <= score <= 100).",
+  "outputDescription": "Une note en lettre."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Écrivez une méthode `solve(a, b, c)` qui renvoie true si les côtés a, b et c peuvent former un triangle : chaque côté est plus court que la somme des deux autres.",
+  "inputDescription": "Trois entiers positifs `a`, `b`, `c` (jusqu'à 10000).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie true si les deux tableaux ont la même longueur et les mêmes nombres dans le même ordre.",
+  "inputDescription": "Deux tableaux d'entiers `a` et `b` (peuvent être vides).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le nombre de zéros par lesquels n se termine.",
+  "inputDescription": "Un entier positif `n` (1 <= n <= 1000000000).",
+  "outputDescription": "Le nombre de zéros finaux."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Écrivez une méthode `solve(a, b)` qui fusionne deux tableaux triés en un seul tableau trié.",
+  "inputDescription": "Deux tableaux `a` et `b`, triés par ordre croissant (peuvent être vides).",
+  "outputDescription": "Un tableau trié avec tous les nombres."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Écrivez une méthode `solve(nums)` qui déplace tous les zéros à la fin en gardant l'ordre des autres nombres.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le tableau réorganisé."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie les sommes cumulées : l'élément i vaut nums[0] + ... + nums[i].",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le tableau des sommes cumulées."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Écrivez une méthode `solve(nums, target)` qui renvoie l'indice de target dans un tableau trié sans doublons, ou -1. Essayez la recherche dichotomique.",
+  "inputDescription": "Un tableau trié `nums` d'entiers distincts (peut être vide) et un entier `target`.",
+  "outputDescription": "Un indice ou -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Écrivez une méthode `solve(nums, target)` qui renvoie l'indice de target dans un tableau trié, ou la position où l'insérer pour qu'il reste trié.",
+  "inputDescription": "Un tableau trié `nums` d'entiers distincts (peut être vide) et un entier `target`.",
+  "outputDescription": "Un indice de 0 à la longueur du tableau."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui compte les paires de positions i < j telles que nums[i] + nums[j] == k.",
+  "inputDescription": "Un tableau `nums` (longueur jusqu'à 1000) et un entier `k`.",
+  "outputDescription": "Le nombre de paires."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Écrivez une méthode `solve(s)` qui renvoie l'indice du premier caractère qui n'apparaît qu'une fois dans s, ou -1.",
+  "inputDescription": "Une chaîne `s` de lettres minuscules (peut être vide).",
+  "outputDescription": "Un indice ou -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie true si a peut devenir b en remplaçant les lettres de façon cohérente : chaque lettre est toujours remplacée par la même, et deux lettres différentes jamais par la même.",
+  "inputDescription": "Deux chaînes `a` et `b` de lettres minuscules.",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Écrivez une méthode `solve(pattern, words)` qui renvoie true si les mots suivent le motif : chaque lettre représente un mot, et des lettres différentes représentent des mots différents.",
+  "inputDescription": "Une chaîne `pattern` de lettres minuscules et un tableau de chaînes `words`.",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Écrivez une méthode `solve(s)` qui inverse l'ordre des voyelles (a, e, i, o, u en majuscule ou minuscule) de s et laisse les autres caractères en place.",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "La chaîne avec ses voyelles inversées."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Écrivez une méthode `solve(text)` qui inverse l'ordre des mots. Les mots sont séparés par des espaces simples.",
+  "inputDescription": "Une chaîne `text` d'un ou plusieurs mots.",
+  "outputDescription": "Les mots dans l'ordre inverse, séparés par des espaces simples."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie le nombre de valeurs différentes du tableau.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le nombre de valeurs distinctes."
+ },
+ "GATE // OVERLAP": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie les nombres présents dans les deux tableaux, chacun une seule fois, par ordre croissant.",
+  "inputDescription": "Deux tableaux d'entiers `a` et `b` (peuvent être vides).",
+  "outputDescription": "Un tableau trié sans doublons."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie les nombres présents dans exactement un des deux tableaux, chacun une seule fois, par ordre croissant.",
+  "inputDescription": "Deux tableaux d'entiers `a` et `b` (peuvent être vides).",
+  "outputDescription": "Un tableau trié sans doublons."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie true si b s'obtient par rotation de a : quelques caractères du début de a passent à la fin.",
+  "inputDescription": "Deux chaînes `a` et `b` (peuvent être vides).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie true si le tableau monte strictement jusqu'à un seul sommet puis descend strictement. Le sommet ne peut pas être le premier ni le dernier élément.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie true si le tableau ne descend jamais, ou ne monte jamais (des voisins égaux sont permis).",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie la somme de tous les nombres de la grille.",
+  "inputDescription": "Une grille `grid` (les lignes peuvent avoir des longueurs différentes, certaines être vides).",
+  "outputDescription": "Le total."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie le plus grand nombre de chaque ligne.",
+  "inputDescription": "Une grille `grid` aux lignes non vides.",
+  "outputDescription": "Un tableau du maximum de chaque ligne."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie la transposée de la grille : les lignes deviennent des colonnes.",
+  "inputDescription": "Une grille rectangulaire `grid` d'au moins une ligne et une colonne.",
+  "outputDescription": "La grille transposée."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie la somme des nombres de la bordure extérieure de la grille (chaque case comptée une fois).",
+  "inputDescription": "Une grille rectangulaire `grid` d'au moins une ligne et une colonne.",
+  "outputDescription": "La somme des cases de la bordure."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Écrivez une méthode `solve(grid)` qui compte les nombres négatifs de la grille.",
+  "inputDescription": "Une grille `grid` (les lignes peuvent être vides).",
+  "outputDescription": "Le nombre de valeurs négatives."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Écrivez une méthode `solve(ops)` qui exécute des commandes de pile : \"push X\" pose le nombre X au sommet, \"pop\" retire le sommet (rien ne se passe si la pile est vide). Renvoyez la pile du bas vers le haut.",
+  "inputDescription": "Un tableau de commandes `ops` (peut être vide).",
+  "outputDescription": "Les nombres restants, du bas vers le haut."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Écrivez une méthode `solve(ops)` qui exécute des commandes de file : \"enq X\" ajoute le nombre X à la fin, \"deq\" retire le premier (rien ne se passe si la file est vide). Renvoyez la file du début à la fin.",
+  "inputDescription": "Un tableau de commandes `ops` (peut être vide).",
+  "outputDescription": "Les nombres restants, le premier d'abord."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Écrivez une méthode `solve(s)` qui tape s sur un clavier où '#' est la touche retour arrière : elle efface le caractère précédent s'il existe. Renvoyez le texte final.",
+  "inputDescription": "Une chaîne `s` de lettres et de '#' (peut être vide).",
+  "outputDescription": "Le texte tapé."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Écrivez une méthode `solve(expr)` qui évalue une expression de nombres entiers positifs ou nuls reliés par + et - (sans espaces ni parenthèses).",
+  "inputDescription": "Une chaîne `expr` comme \"12+3-4\".",
+  "outputDescription": "La valeur de l'expression."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie true si n est un nombre heureux : en remplaçant encore et encore le nombre par la somme des carrés de ses chiffres, on finit par obtenir 1.",
+  "inputDescription": "Un entier positif `n` (1 <= n <= 100000).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie true si n est une puissance de deux (1, 2, 4, 8, ...).",
+  "inputDescription": "Un entier `n`.",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Écrivez une méthode `solve(n)` qui compte les étapes pour atteindre 1 : si n est pair, divisez-le par 2, sinon remplacez-le par 3n + 1.",
+  "inputDescription": "Un entier positif `n` (1 <= n <= 10000).",
+  "outputDescription": "Le nombre d'étapes."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie true si n est un nombre parfait : la somme de ses diviseurs inférieurs à n vaut n (comme 6 = 1 + 2 + 3).",
+  "inputDescription": "Un entier positif `n` (1 <= n <= 100000).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie le plus petit commun multiple de a et b : le plus petit nombre positif divisible par les deux.",
+  "inputDescription": "Des entiers positifs `a` et `b` (1 <= a, b <= 10000).",
+  "outputDescription": "Le plus petit commun multiple."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le nombre de diviseurs positifs de n.",
+  "inputDescription": "Un entier positif `n` (1 <= n <= 1000000).",
+  "outputDescription": "Le nombre de diviseurs."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Écrivez une méthode `solve(n, base)` qui écrit n dans la base donnée, avec les chiffres 0-9 et les lettres majuscules A-F.",
+  "inputDescription": "Des entiers `n` (0 <= n <= 1000000) et `base` (2 <= base <= 16).",
+  "outputDescription": "Le nombre écrit dans cette base."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Écrivez une méthode `solve(bits)` qui convertit une chaîne binaire en sa valeur décimale.",
+  "inputDescription": "Une chaîne `bits` de 0 et de 1 (1 à 30 caractères).",
+  "outputDescription": "La valeur décimale."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie le nombre de bits à 1 dans l'écriture binaire de n.",
+  "inputDescription": "Un entier `n` (0 <= n <= 2000000000).",
+  "outputDescription": "Le nombre de bits à 1."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Écrivez une méthode `solve(k)` qui renvoie la ligne k du triangle de Pascal (la ligne 0 est [1], la ligne 1 est [1, 1], la ligne 2 est [1, 2, 1]).",
+  "inputDescription": "Un entier `k` (0 <= k <= 30).",
+  "outputDescription": "Le tableau de la ligne k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie de combien de façons on peut monter n marches en faisant des pas de 1 ou 2.",
+  "inputDescription": "Un entier `n` (0 <= n <= 40).",
+  "outputDescription": "Le nombre de façons (1 pour 0 marche)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Écrivez une méthode `solve(prices)` qui renvoie le meilleur gain en achetant un jour et en vendant un jour suivant, ou 0 si aucun gain n'est possible.",
+  "inputDescription": "Un tableau `prices` d'entiers positifs ou nuls (peut être vide).",
+  "outputDescription": "Le gain maximal."
+ },
+ "GATE // RISING RUN": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la longueur de la plus longue suite de nombres voisins strictement croissants.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "La longueur de la plus longue suite croissante (0 pour un tableau vide)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Écrivez une méthode `solve(nums)` qui place d'abord tous les nombres pairs puis tous les impairs, en gardant l'ordre d'origine dans chaque groupe.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Le tableau réorganisé."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui renvoie le k-ième plus grand nombre (k = 1 est le plus grand). Les nombres égaux comptent séparément.",
+  "inputDescription": "Un tableau `nums` et un entier `k` (1 <= k <= longueur).",
+  "outputDescription": "La k-ième plus grande valeur."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie le premier indice où la somme des nombres à sa gauche est égale à la somme de ceux à sa droite, ou -1.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "Un indice ou -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Écrivez une méthode `solve(s)` qui renvoie true si s contient chaque lettre de l'alphabet anglais au moins une fois (en majuscule ou minuscule).",
+  "inputDescription": "Une chaîne `s` (peut être vide).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Écrivez une méthode `solve(n)` qui renvoie true si n est égal à la somme de ses chiffres élevés chacun à la puissance du nombre de chiffres (comme 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Un entier positif ou nul `n` (0 <= n <= 100000000).",
+  "outputDescription": "Booléen true ou false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie tous les nombres de la grille en spirale : le long de la ligne du haut, en descendant le côté droit, en revenant par la ligne du bas, en remontant le côté gauche, et ainsi de suite vers l'intérieur.",
+  "inputDescription": "Une grille rectangulaire `grid` d'au moins une ligne et une colonne.",
+  "outputDescription": "Les nombres dans l'ordre de la spirale."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie la grille carrée tournée de 90 degrés dans le sens des aiguilles d'une montre.",
+  "inputDescription": "Une grille carrée `grid` (1 <= taille <= 50).",
+  "outputDescription": "La grille tournée."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Écrivez une méthode `solve(grid)` qui compte les îles : des groupes de 1 reliés en haut, en bas, à gauche ou à droite. 0 est de l'eau.",
+  "inputDescription": "Une grille rectangulaire `grid` de 0 et de 1 (jusqu'à 50 x 50).",
+  "outputDescription": "Le nombre d'îles."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Écrivez une méthode `solve(words)` qui renvoie le plus long préfixe commun à tous les mots, ou une chaîne vide.",
+  "inputDescription": "Un tableau de chaînes `words` (au moins un mot).",
+  "outputDescription": "Le préfixe commun."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Écrivez une méthode `solve(s)` qui renvoie la plus longue sous-chaîne de s qui se lit de la même façon à l'envers. S'il y en a plusieurs de même longueur, renvoyez celle qui commence en premier.",
+  "inputDescription": "Une chaîne `s` de lettres minuscules (longueur jusqu'à 1000, peut être vide).",
+  "outputDescription": "La plus longue sous-chaîne palindrome."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie le plus petit nombre d'insertions, suppressions ou remplacements d'un caractère qui transforment a en b.",
+  "inputDescription": "Deux chaînes `a` et `b` (longueur jusqu'à 500, peuvent être vides).",
+  "outputDescription": "La distance d'édition."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Écrivez une méthode `solve(a, b)` qui renvoie la longueur de la plus longue sous-séquence commune : des caractères présents dans les deux chaînes dans le même ordre, pas forcément côte à côte.",
+  "inputDescription": "Deux chaînes `a` et `b` (longueur jusqu'à 1000, peuvent être vides).",
+  "outputDescription": "La longueur de la plus longue sous-séquence commune."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Écrivez une méthode `solve(coins, amount)` qui renvoie le plus petit nombre de pièces pour former le montant (chaque valeur peut servir autant de fois que voulu), ou -1 si c'est impossible.",
+  "inputDescription": "Un tableau `coins` de valeurs positives et un entier `amount` (0 <= amount <= 10000).",
+  "outputDescription": "Le plus petit nombre de pièces, ou -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la plus grande somme qu'on peut prendre dans le tableau sans prendre deux nombres voisins.",
+  "inputDescription": "Un tableau d'entiers positifs ou nuls `nums` (peut être vide).",
+  "outputDescription": "La plus grande somme possible."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Écrivez une méthode `solve(ranges)` qui fusionne les intervalles [start, end] qui se chevauchent (ceux qui se touchent aussi) et les renvoie triés par début.",
+  "inputDescription": "Un tableau d'intervalles `ranges`, chacun [start, end] avec start <= end (au moins un intervalle).",
+  "outputDescription": "Les intervalles fusionnés."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Écrivez une méthode `solve(nums, k)` qui renvoie les k nombres les plus fréquents, le plus fréquent d'abord. Les nombres de même fréquence vont du plus petit au plus grand.",
+  "inputDescription": "Un tableau `nums` et un entier `k` (1 <= k <= nombre de valeurs distinctes).",
+  "outputDescription": "Un tableau de k nombres."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie l'arrangement suivant des nombres dans l'ordre lexicographique. Si nums est déjà le dernier, renvoyez le premier (trié par ordre croissant).",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide).",
+  "outputDescription": "L'arrangement suivant."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Écrivez une méthode `solve(grid)` qui renvoie la plus petite somme d'un chemin de la case en haut à gauche à celle en bas à droite, en allant seulement à droite ou en bas.",
+  "inputDescription": "Une grille rectangulaire `grid` d'entiers positifs ou nuls (au moins une case).",
+  "outputDescription": "La plus petite somme de chemin."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Écrivez une méthode `solve(grid)` qui compte les chemins de la case en haut à gauche à celle en bas à droite en allant seulement à droite ou en bas. Les cases à 1 sont des murs ; 0 est libre.",
+  "inputDescription": "Une grille rectangulaire `grid` de 0 et de 1 (jusqu'à 15 x 15).",
+  "outputDescription": "Le nombre de chemins."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Les lettres sont codées par des nombres : A = 1, B = 2, ..., Z = 26. Écrivez une méthode `solve(s)` qui renvoie de combien de façons la chaîne de chiffres s peut être décodée en lettres.",
+  "inputDescription": "Une chaîne non vide `s` de chiffres (longueur jusqu'à 30).",
+  "outputDescription": "Le nombre de décodages (0 s'il n'y en a aucun)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Écrivez une méthode `solve(tokens)` qui évalue une expression en notation polonaise inverse : les nombres sont empilés, et +, -, * ou / prennent les deux dernières valeurs. La division tronque vers zéro.",
+  "inputDescription": "Un tableau de chaînes `tokens` formant une expression valide.",
+  "outputDescription": "La valeur de l'expression."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Écrivez une méthode `solve(temps)` qui renvoie, pour chaque jour, combien de jours il faut attendre une température plus chaude, ou 0 si elle n'arrive jamais.",
+  "inputDescription": "Un tableau de températures journalières `temps` (peut être vide).",
+  "outputDescription": "Un tableau de temps d'attente."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Écrivez une méthode `solve(nums)` qui renvoie la longueur de la plus longue suite d'entiers consécutifs (comme 4, 5, 6, 7) présents n'importe où dans le tableau, dans n'importe quel ordre.",
+  "inputDescription": "Un tableau d'entiers `nums` (peut être vide, avec des répétitions).",
+  "outputDescription": "La longueur de la plus longue chaîne."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Écrivez une méthode `solve(s, words)` qui renvoie true si s peut être découpée en morceaux qui figurent tous dans la liste de mots (les mots peuvent être réutilisés).",
+  "inputDescription": "Une chaîne `s` et un tableau de chaînes non vides `words`.",
+  "outputDescription": "Booléen true ou false."
  }
 }

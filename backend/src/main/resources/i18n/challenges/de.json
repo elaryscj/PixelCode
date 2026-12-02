@@ -208,5 +208,545 @@
   "description": "Schreib eine Methode `solve(nums, k)`, die das Array um k Schritte nach rechts rotiert (das letzte Element wandert nach vorn, k-mal).",
   "inputDescription": "Ein Array `nums` (kann leer sein) und eine ganze Zahl `k` (0 <= k <= 1000000).",
   "outputDescription": "Das rotierte Array."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Schreibe eine Methode `solve(n)`, die true zurückgibt, wenn n durch 3 teilbar ist, sonst false.",
+  "inputDescription": "Eine Ganzzahl `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Schreibe eine Methode `solve(n)`, die die letzte Ziffer von n ohne Vorzeichen zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Eine Ziffer von 0 bis 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Schreibe eine Methode `solve(n)`, die zurückgibt, wie viele Ziffern n ohne Vorzeichen hat. Null hat eine Ziffer.",
+  "inputDescription": "Eine Ganzzahl `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "Die Anzahl der Ziffern."
+ },
+ "GATE // SIGN READER": {
+  "description": "Schreibe eine Methode `solve(n)`, die je nach n \"positive\", \"negative\" oder \"zero\" zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `n`.",
+  "outputDescription": "Eines der Wörter positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Schreibe eine Methode `solve(a, b, c)`, die die größte der drei Zahlen zurückgibt.",
+  "inputDescription": "Drei Ganzzahlen `a`, `b`, `c`.",
+  "outputDescription": "Der größte Wert."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Schreibe eine Methode `solve(n)`, die 1 + 2 + ... + n zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 10000).",
+  "outputDescription": "Die Summe (0 für n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Schreibe eine Methode `solve(n)`, die 1*1 + 2*2 + ... + n*n zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 1000).",
+  "outputDescription": "Die Summe der Quadrate."
+ },
+ "GATE // POWER CELL": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die a hoch b zurückgibt.",
+  "inputDescription": "Ganzzahlen `a` (-10 <= a <= 10) und `b` (0 <= b <= 9).",
+  "outputDescription": "a hoch b (alles hoch 0 ist 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Schreibe eine Methode `solve(n, lo, hi)`, die n auf den Bereich [lo, hi] begrenzt: lo, wenn n kleiner ist, hi, wenn n größer ist, sonst n.",
+  "inputDescription": "Ganzzahlen `n`, `lo`, `hi` mit lo <= hi.",
+  "outputDescription": "Der begrenzte Wert."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Schreibe eine Methode `solve(year)`, die für ein Schaltjahr true zurückgibt: durch 4 teilbar, außer Jahre, die durch 100, aber nicht durch 400 teilbar sind.",
+  "inputDescription": "Eine Ganzzahl `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Schreibe eine Methode `solve(seconds)`, die eine Dauer als \"M:SS\" formatiert: ganze Minuten, ein Doppelpunkt, dann die Sekunden zweistellig.",
+  "inputDescription": "Eine Ganzzahl `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "Ein String wie \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die das Produkt aller Zahlen zurückgibt. Das Produkt eines leeren Arrays ist 1.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kleine Werte, das Ergebnis passt in int).",
+  "outputDescription": "Das Produkt."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die zurückgibt, wie oft k in nums vorkommt.",
+  "inputDescription": "Ein Array `nums` (kann leer sein) und eine Ganzzahl `k`.",
+  "outputDescription": "Die Anzahl der Vorkommen."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die den Index des ersten Vorkommens von k in nums zurückgibt, oder -1, wenn es fehlt.",
+  "inputDescription": "Ein Array `nums` (kann leer sein) und eine Ganzzahl `k`.",
+  "outputDescription": "Ein Index oder -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die true zurückgibt, wenn das Array eine Null enthält.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die Differenz zwischen der größten und der kleinsten Zahl zurückgibt.",
+  "inputDescription": "Ein nicht leeres Array von Ganzzahlen `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Schreibe eine Methode `solve(nums)`, die nur die geraden Zahlen in ihrer ursprünglichen Reihenfolge zurückgibt.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Das Array der geraden Zahlen."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Schreibe eine Methode `solve(nums)`, die nur die Summe der positiven Zahlen zurückgibt.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die Summe der Zahlen größer als 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Schreibe eine Methode `solve(nums)`, die ein neues Array zurückgibt, in dem jede Zahl verdoppelt ist.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Das Array der verdoppelten Werte."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Schreibe eine Methode `solve(nums)`, die ein Array mit dem ersten und dem letzten Element von nums zurückgibt.",
+  "inputDescription": "Ein nicht leeres Array von Ganzzahlen `nums`.",
+  "outputDescription": "Ein Array [erstes, letztes]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Schreibe eine Methode `solve(nums)`, die true zurückgibt, wenn alle Zahlen im Array gleich sind. Ein leeres Array zählt als gleich.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die zurückgibt, wie viele Zahlen echt größer als k sind.",
+  "inputDescription": "Ein Array `nums` (kann leer sein) und eine Ganzzahl `k`.",
+  "outputDescription": "Die Anzahl."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Schreibe eine Methode `solve(nums)`, die den Index der größten Zahl zurückgibt. Kommt sie mehrfach vor, gib den ersten Index zurück.",
+  "inputDescription": "Ein nicht leeres Array von Ganzzahlen `nums`.",
+  "outputDescription": "Ein Index."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Schreibe eine Methode `solve(s, c)`, die zurückgibt, wie oft der einbuchstabige String c in s vorkommt.",
+  "inputDescription": "Ein String `s` (kann leer sein) und ein String `c` aus einem Zeichen.",
+  "outputDescription": "Die Anzahl der Vorkommen."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Schreibe eine Methode `solve(s, prefix)`, die true zurückgibt, wenn s mit prefix beginnt.",
+  "inputDescription": "Strings `s` und `prefix` (jeder kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Schreibe eine Methode `solve(s, n)`, die s n-mal wiederholt zurückgibt.",
+  "inputDescription": "Ein String `s` und eine Ganzzahl `n` (0 <= n <= 20).",
+  "outputDescription": "Der wiederholte String."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Schreibe eine Methode `solve(s)`, die jedes Leerzeichen aus s entfernt.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Der String ohne Leerzeichen."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Schreibe eine Methode `solve(s)`, die die Buchstaben zählt, die keine Vokale sind (a, e, i, o, u in beliebiger Schreibweise). Ziffern, Leerzeichen und Symbole zählen nicht.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Die Anzahl der Konsonanten."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Schreibe eine Methode `solve(s)`, die die Ziffernzeichen 0-9 in s zählt.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Die Anzahl der Ziffern."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Schreibe eine Methode `solve(s)`, die die Großbuchstaben A-Z in s zählt.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Die Anzahl der Großbuchstaben."
+ },
+ "GATE // WORD LINK": {
+  "description": "Schreibe eine Methode `solve(words)`, die die Wörter mit einem Bindestrich dazwischen zu einem String verbindet.",
+  "inputDescription": "Ein Array von Strings `words` (kann leer sein).",
+  "outputDescription": "Der verbundene String (leer ohne Wörter)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Schreibe eine Methode `solve(words)`, die die Länge des längsten Wortes zurückgibt, oder 0, wenn es keine gibt.",
+  "inputDescription": "Ein Array von Strings `words` (kann leer sein).",
+  "outputDescription": "Die größte Länge."
+ },
+ "GATE // INITIALS": {
+  "description": "Schreibe eine Methode `solve(text)`, die den ersten Buchstaben jedes Wortes in Großschreibung zurückgibt. Wörter sind durch einzelne Leerzeichen getrennt.",
+  "inputDescription": "Ein String `text` aus einem oder mehreren Wörtern.",
+  "outputDescription": "Die Initialen, z. B. \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Schreibe eine Methode `solve(s)`, die das mittlere Zeichen von s zurückgibt, oder die mittleren zwei Zeichen bei gerader Länge.",
+  "inputDescription": "Ein nicht leerer String `s`.",
+  "outputDescription": "Ein oder zwei Zeichen."
+ },
+ "GATE // END SWAP": {
+  "description": "Schreibe eine Methode `solve(s)`, die das erste und das letzte Zeichen von s vertauscht. Strings kürzer als 2 bleiben gleich.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Der String mit vertauschten Enden."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Schreibe eine Methode `solve(s)`, die jedes Zeichen verdoppelt: aus \"abc\" wird \"aabbcc\".",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Der String mit verdoppelten Zeichen."
+ },
+ "GATE // ODD SUM": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die Summe der ungeraden Zahlen zurückgibt.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die Summe der ungeraden Zahlen."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Schreibe eine Methode `solve(n, k)`, die die Zahlen von 1 bis n zählt, die durch k teilbar sind.",
+  "inputDescription": "Ganzzahlen `n` (0 <= n <= 100000) und `k` (1 <= k <= 1000).",
+  "outputDescription": "Die Anzahl."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Schreibe eine Methode `solve(n)`, die das Produkt der Ziffern von n zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 100000000).",
+  "outputDescription": "Das Produkt aller Ziffern."
+ },
+ "GATE // COIN STACK": {
+  "description": "Schreibe eine Methode `solve(n)`, die die kleinste Anzahl von Münzen zu 5 und 1 zurückgibt, die zusammen n ergeben.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 100000).",
+  "outputDescription": "Die Anzahl der Münzen."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Schreibe eine Methode `solve(h)`, die eine Stunde von der 24-Stunden-Uhr (0-23) in die 12-Stunden-Uhr (1-12) umrechnet.",
+  "inputDescription": "Eine Ganzzahl `h` (0 <= h <= 23).",
+  "outputDescription": "Die Stunde von 1 bis 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Schreibe eine Methode `solve(score)`, die \"A\" für 90 und mehr, \"B\" für 80-89, \"C\" für 70-79, \"D\" für 60-69 und \"F\" unter 60 zurückgibt.",
+  "inputDescription": "Eine Ganzzahl `score` (0 <= score <= 100).",
+  "outputDescription": "Eine Buchstabennote."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Schreibe eine Methode `solve(a, b, c)`, die true zurückgibt, wenn die Seiten a, b und c ein Dreieck bilden können: jede Seite ist kürzer als die Summe der beiden anderen.",
+  "inputDescription": "Drei positive Ganzzahlen `a`, `b`, `c` (bis 10000).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die true zurückgibt, wenn beide Arrays gleich lang sind und dieselben Zahlen in derselben Reihenfolge enthalten.",
+  "inputDescription": "Zwei Arrays von Ganzzahlen `a` und `b` (können leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Schreibe eine Methode `solve(n)`, die zurückgibt, auf wie viele Nullen n endet.",
+  "inputDescription": "Eine positive Ganzzahl `n` (1 <= n <= 1000000000).",
+  "outputDescription": "Die Anzahl der Nullen am Ende."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die zwei sortierte Arrays zu einem sortierten Array zusammenführt.",
+  "inputDescription": "Zwei aufsteigend sortierte Arrays `a` und `b` (können leer sein).",
+  "outputDescription": "Ein sortiertes Array mit allen Zahlen."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die alle Nullen ans Ende verschiebt und die Reihenfolge der anderen Zahlen beibehält.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Das umgeordnete Array."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die laufenden Summen zurückgibt: Element i ist nums[0] + ... + nums[i].",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Das Array der laufenden Summen."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Schreibe eine Methode `solve(nums, target)`, die den Index von target in einem sortierten Array ohne Duplikate zurückgibt, oder -1. Probiere die binäre Suche.",
+  "inputDescription": "Ein sortiertes Array `nums` aus verschiedenen Ganzzahlen (kann leer sein) und eine Ganzzahl `target`.",
+  "outputDescription": "Ein Index oder -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Schreibe eine Methode `solve(nums, target)`, die den Index von target in einem sortierten Array zurückgibt, oder die Stelle, an der es eingefügt werden müsste, damit das Array sortiert bleibt.",
+  "inputDescription": "Ein sortiertes Array `nums` aus verschiedenen Ganzzahlen (kann leer sein) und eine Ganzzahl `target`.",
+  "outputDescription": "Ein Index von 0 bis zur Array-Länge."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die die Positionspaare i < j mit nums[i] + nums[j] == k zählt.",
+  "inputDescription": "Ein Array `nums` (Länge bis 1000) und eine Ganzzahl `k`.",
+  "outputDescription": "Die Anzahl der Paare."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Schreibe eine Methode `solve(s)`, die den Index des ersten Zeichens zurückgibt, das in s nur einmal vorkommt, oder -1.",
+  "inputDescription": "Ein String `s` aus Kleinbuchstaben (kann leer sein).",
+  "outputDescription": "Ein Index oder -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die true zurückgibt, wenn a durch einheitliches Ersetzen von Buchstaben in b verwandelt werden kann: jeder Buchstabe wird immer durch denselben ersetzt, und keine zwei Buchstaben durch denselben.",
+  "inputDescription": "Zwei Strings `a` und `b` aus Kleinbuchstaben.",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Schreibe eine Methode `solve(pattern, words)`, die true zurückgibt, wenn die Wörter dem Muster folgen: jeder Buchstabe steht für ein Wort, und verschiedene Buchstaben stehen für verschiedene Wörter.",
+  "inputDescription": "Ein String `pattern` aus Kleinbuchstaben und ein Array von Strings `words`.",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Schreibe eine Methode `solve(s)`, die die Reihenfolge der Vokale (a, e, i, o, u in beliebiger Schreibweise) in s umkehrt und alle anderen Zeichen an ihrem Platz lässt.",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Der String mit umgekehrten Vokalen."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Schreibe eine Methode `solve(text)`, die die Reihenfolge der Wörter umkehrt. Wörter sind durch einzelne Leerzeichen getrennt.",
+  "inputDescription": "Ein String `text` aus einem oder mehreren Wörtern.",
+  "outputDescription": "Die Wörter in umgekehrter Reihenfolge, durch einzelne Leerzeichen getrennt."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die zurückgibt, wie viele verschiedene Werte das Array enthält.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die Anzahl verschiedener Werte."
+ },
+ "GATE // OVERLAP": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die die Zahlen zurückgibt, die in beiden Arrays vorkommen, jede nur einmal und aufsteigend sortiert.",
+  "inputDescription": "Zwei Arrays von Ganzzahlen `a` und `b` (können leer sein).",
+  "outputDescription": "Ein sortiertes Array ohne Duplikate."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die die Zahlen zurückgibt, die in genau einem der beiden Arrays vorkommen, jede nur einmal und aufsteigend sortiert.",
+  "inputDescription": "Zwei Arrays von Ganzzahlen `a` und `b` (können leer sein).",
+  "outputDescription": "Ein sortiertes Array ohne Duplikate."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die true zurückgibt, wenn b durch Rotieren von a entsteht: einige Zeichen werden vom Anfang von a ans Ende verschoben.",
+  "inputDescription": "Zwei Strings `a` und `b` (können leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Schreibe eine Methode `solve(nums)`, die true zurückgibt, wenn das Array streng bis zu einem einzigen Gipfel steigt und dann streng fällt. Der Gipfel darf nicht das erste oder letzte Element sein.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Schreibe eine Methode `solve(nums)`, die true zurückgibt, wenn das Array nie fällt oder nie steigt (gleiche Nachbarn sind erlaubt).",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die Summe aller Zahlen im Gitter zurückgibt.",
+  "inputDescription": "Ein Gitter `grid` (Zeilen können verschieden lang, manche leer sein).",
+  "outputDescription": "Die Gesamtsumme."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die größte Zahl jeder Zeile zurückgibt.",
+  "inputDescription": "Ein Gitter `grid` mit nicht leeren Zeilen.",
+  "outputDescription": "Ein Array mit dem Maximum jeder Zeile."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Schreibe eine Methode `solve(grid)`, die das transponierte Gitter zurückgibt: Zeilen werden zu Spalten.",
+  "inputDescription": "Ein rechteckiges Gitter `grid` mit mindestens einer Zeile und einer Spalte.",
+  "outputDescription": "Das transponierte Gitter."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die Summe der Zahlen am äußeren Rand des Gitters zurückgibt (jede Zelle einmal gezählt).",
+  "inputDescription": "Ein rechteckiges Gitter `grid` mit mindestens einer Zeile und einer Spalte.",
+  "outputDescription": "Die Summe der Randzellen."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die negativen Zahlen im Gitter zählt.",
+  "inputDescription": "Ein Gitter `grid` (Zeilen können leer sein).",
+  "outputDescription": "Die Anzahl negativer Werte."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Schreibe eine Methode `solve(ops)`, die Stack-Befehle ausführt: \"push X\" legt die Zahl X oben auf, \"pop\" entfernt die oberste (bei leerem Stack passiert nichts). Gib den Stack von unten nach oben zurück.",
+  "inputDescription": "Ein Array von Befehlen `ops` (kann leer sein).",
+  "outputDescription": "Die verbleibenden Zahlen, unterste zuerst."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Schreibe eine Methode `solve(ops)`, die Warteschlangen-Befehle ausführt: \"enq X\" fügt die Zahl X hinten an, \"deq\" entfernt die vorderste (bei leerer Warteschlange passiert nichts). Gib die Warteschlange von vorne nach hinten zurück.",
+  "inputDescription": "Ein Array von Befehlen `ops` (kann leer sein).",
+  "outputDescription": "Die verbleibenden Zahlen, vorderste zuerst."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Schreibe eine Methode `solve(s)`, die s auf einer Tastatur tippt, auf der '#' die Rücktaste ist: sie löscht das vorherige Zeichen, falls vorhanden. Gib den Endtext zurück.",
+  "inputDescription": "Ein String `s` aus Buchstaben und '#' (kann leer sein).",
+  "outputDescription": "Der getippte Text."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Schreibe eine Methode `solve(expr)`, die einen Ausdruck aus nicht negativen ganzen Zahlen auswertet, die mit + und - verbunden sind (ohne Leerzeichen, ohne Klammern).",
+  "inputDescription": "Ein String `expr` wie \"12+3-4\".",
+  "outputDescription": "Der Wert des Ausdrucks."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Schreibe eine Methode `solve(n)`, die true zurückgibt, wenn n eine fröhliche Zahl ist: ersetzt man die Zahl immer wieder durch die Summe der Quadrate ihrer Ziffern, erreicht man schließlich 1.",
+  "inputDescription": "Eine positive Ganzzahl `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Schreibe eine Methode `solve(n)`, die true zurückgibt, wenn n eine Zweierpotenz ist (1, 2, 4, 8, ...).",
+  "inputDescription": "Eine Ganzzahl `n`.",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Schreibe eine Methode `solve(n)`, die die Schritte bis 1 zählt: ist n gerade, teile es durch 2, sonst ersetze es durch 3n + 1.",
+  "inputDescription": "Eine positive Ganzzahl `n` (1 <= n <= 10000).",
+  "outputDescription": "Die Anzahl der Schritte."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Schreibe eine Methode `solve(n)`, die true zurückgibt, wenn n eine vollkommene Zahl ist: die Summe ihrer Teiler kleiner als n ist gleich n (wie 6 = 1 + 2 + 3).",
+  "inputDescription": "Eine positive Ganzzahl `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die das kleinste gemeinsame Vielfache von a und b zurückgibt: die kleinste positive Zahl, die durch beide teilbar ist.",
+  "inputDescription": "Positive Ganzzahlen `a` und `b` (1 <= a, b <= 10000).",
+  "outputDescription": "Das kleinste gemeinsame Vielfache."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Schreibe eine Methode `solve(n)`, die zurückgibt, wie viele positive Teiler n hat.",
+  "inputDescription": "Eine positive Ganzzahl `n` (1 <= n <= 1000000).",
+  "outputDescription": "Die Anzahl der Teiler."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Schreibe eine Methode `solve(n, base)`, die n in der angegebenen Basis schreibt, mit den Ziffern 0-9 und den Großbuchstaben A-F.",
+  "inputDescription": "Ganzzahlen `n` (0 <= n <= 1000000) und `base` (2 <= base <= 16).",
+  "outputDescription": "Die Zahl in dieser Basis."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Schreibe eine Methode `solve(bits)`, die einen Binärstring in seinen Dezimalwert umwandelt.",
+  "inputDescription": "Ein String `bits` aus 0 und 1 (1 bis 30 Zeichen).",
+  "outputDescription": "Der Dezimalwert."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Schreibe eine Methode `solve(n)`, die zurückgibt, wie viele 1-Bits die Binärdarstellung von n hat.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 2000000000).",
+  "outputDescription": "Die Anzahl der 1-Bits."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Schreibe eine Methode `solve(k)`, die Zeile k des Pascalschen Dreiecks zurückgibt (Zeile 0 ist [1], Zeile 1 ist [1, 1], Zeile 2 ist [1, 2, 1]).",
+  "inputDescription": "Eine Ganzzahl `k` (0 <= k <= 30).",
+  "outputDescription": "Das Array der Zeile k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Schreibe eine Methode `solve(n)`, die zurückgibt, auf wie viele Arten man n Stufen mit 1 oder 2 Stufen pro Schritt hochsteigen kann.",
+  "inputDescription": "Eine Ganzzahl `n` (0 <= n <= 40).",
+  "outputDescription": "Die Anzahl der Arten (1 Art für 0 Stufen)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Schreibe eine Methode `solve(prices)`, die den besten Gewinn aus Kauf an einem Tag und Verkauf an einem späteren Tag zurückgibt, oder 0, wenn kein Gewinn möglich ist.",
+  "inputDescription": "Ein Array `prices` aus nicht negativen Ganzzahlen (kann leer sein).",
+  "outputDescription": "Der größte Gewinn."
+ },
+ "GATE // RISING RUN": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die Länge der längsten Folge benachbarter, streng steigender Zahlen zurückgibt.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die Länge der längsten steigenden Folge (0 für ein leeres Array)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die zuerst alle geraden und dann alle ungeraden Zahlen anordnet und innerhalb jeder Gruppe die ursprüngliche Reihenfolge beibehält.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Das umgeordnete Array."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die die k-größte Zahl zurückgibt (k = 1 ist die größte). Gleiche Zahlen zählen einzeln.",
+  "inputDescription": "Ein Array `nums` und eine Ganzzahl `k` (1 <= k <= Länge).",
+  "outputDescription": "Der k-größte Wert."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Schreibe eine Methode `solve(nums)`, die den ersten Index zurückgibt, an dem die Summe links davon gleich der Summe rechts davon ist, oder -1.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Ein Index oder -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Schreibe eine Methode `solve(s)`, die true zurückgibt, wenn s jeden Buchstaben des englischen Alphabets mindestens einmal enthält (beliebige Schreibweise).",
+  "inputDescription": "Ein String `s` (kann leer sein).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Schreibe eine Methode `solve(n)`, die true zurückgibt, wenn n gleich der Summe seiner Ziffern ist, jede hoch der Anzahl der Ziffern (wie 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Eine nicht negative Ganzzahl `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean true oder false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Schreibe eine Methode `solve(grid)`, die alle Zahlen des Gitters in Spiralreihenfolge zurückgibt: die obere Zeile entlang, die rechte Seite hinunter, die untere Zeile zurück, die linke Seite hinauf und so weiter nach innen.",
+  "inputDescription": "Ein rechteckiges Gitter `grid` mit mindestens einer Zeile und einer Spalte.",
+  "outputDescription": "Die Zahlen in Spiralreihenfolge."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Schreibe eine Methode `solve(grid)`, die das quadratische Gitter um 90 Grad im Uhrzeigersinn gedreht zurückgibt.",
+  "inputDescription": "Ein quadratisches Gitter `grid` (1 <= Größe <= 50).",
+  "outputDescription": "Das gedrehte Gitter."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die Inseln zählt: Gruppen von 1en, die oben, unten, links oder rechts verbunden sind. 0 ist Wasser.",
+  "inputDescription": "Ein rechteckiges Gitter `grid` aus 0 und 1 (bis 50 x 50).",
+  "outputDescription": "Die Anzahl der Inseln."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Schreibe eine Methode `solve(words)`, die das längste Präfix zurückgibt, das alle Wörter teilen, oder einen leeren String.",
+  "inputDescription": "Ein Array von Strings `words` (mindestens ein Wort).",
+  "outputDescription": "Das gemeinsame Präfix."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Schreibe eine Methode `solve(s)`, die den längsten Teilstring von s zurückgibt, der rückwärts gleich gelesen wird. Gibt es mehrere gleich lange, gib den zuerst beginnenden zurück.",
+  "inputDescription": "Ein String `s` aus Kleinbuchstaben (Länge bis 1000, kann leer sein).",
+  "outputDescription": "Der längste palindromische Teilstring."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die die kleinste Anzahl von Einfüge-, Lösch- oder Ersetzungsoperationen einzelner Zeichen zurückgibt, die a in b verwandeln.",
+  "inputDescription": "Zwei Strings `a` und `b` (Länge bis 500, können leer sein).",
+  "outputDescription": "Die Editierdistanz."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Schreibe eine Methode `solve(a, b)`, die die Länge der längsten gemeinsamen Teilfolge zurückgibt: Zeichen, die in beiden Strings in derselben Reihenfolge vorkommen, nicht unbedingt nebeneinander.",
+  "inputDescription": "Zwei Strings `a` und `b` (Länge bis 1000, können leer sein).",
+  "outputDescription": "Die Länge der längsten gemeinsamen Teilfolge."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Schreibe eine Methode `solve(coins, amount)`, die die wenigsten Münzen für den Betrag zurückgibt (jeder Münzwert beliebig oft), oder -1, wenn es unmöglich ist.",
+  "inputDescription": "Ein Array `coins` positiver Werte und eine Ganzzahl `amount` (0 <= amount <= 10000).",
+  "outputDescription": "Die wenigsten Münzen oder -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die größte Summe zurückgibt, die man aus dem Array nehmen kann, ohne zwei benachbarte Zahlen zu nehmen.",
+  "inputDescription": "Ein Array nicht negativer Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die größtmögliche Summe."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Schreibe eine Methode `solve(ranges)`, die überlappende Bereiche [start, end] zusammenführt (sich berührende auch) und sie nach Start sortiert zurückgibt.",
+  "inputDescription": "Ein Array von Bereichen `ranges`, jeder [start, end] mit start <= end (mindestens ein Bereich).",
+  "outputDescription": "Die zusammengeführten Bereiche."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Schreibe eine Methode `solve(nums, k)`, die die k häufigsten Zahlen zurückgibt, die häufigste zuerst. Zahlen mit gleicher Häufigkeit gehen von der kleinsten zur größten.",
+  "inputDescription": "Ein Array `nums` und eine Ganzzahl `k` (1 <= k <= Anzahl verschiedener Werte).",
+  "outputDescription": "Ein Array aus k Zahlen."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die nächste Anordnung der Zahlen in lexikografischer Reihenfolge zurückgibt. Ist nums bereits die letzte, gib die erste zurück (aufsteigend sortiert).",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein).",
+  "outputDescription": "Die nächste Anordnung."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die kleinste Summe eines Weges von der linken oberen zur rechten unteren Zelle zurückgibt, wobei man nur nach rechts oder unten geht.",
+  "inputDescription": "Ein rechteckiges Gitter `grid` aus nicht negativen Ganzzahlen (mindestens eine Zelle).",
+  "outputDescription": "Die kleinste Wegsumme."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Schreibe eine Methode `solve(grid)`, die die Wege von der linken oberen zur rechten unteren Zelle zählt, wobei man nur nach rechts oder unten geht. Zellen mit 1 sind Wände, 0 ist frei.",
+  "inputDescription": "Ein rechteckiges Gitter `grid` aus 0 und 1 (bis 15 x 15).",
+  "outputDescription": "Die Anzahl der Wege."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Buchstaben werden als Zahlen kodiert: A = 1, B = 2, ..., Z = 26. Schreibe eine Methode `solve(s)`, die zurückgibt, auf wie viele Arten der Ziffernstring s zurück in Buchstaben dekodiert werden kann.",
+  "inputDescription": "Ein nicht leerer String `s` aus Ziffern (Länge bis 30).",
+  "outputDescription": "Die Anzahl der Dekodierungen (0, wenn keine)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Schreibe eine Methode `solve(tokens)`, die einen Ausdruck in umgekehrter polnischer Notation auswertet: Zahlen werden gestapelt, und +, -, * oder / nehmen die zwei letzten Werte. Division schneidet Richtung null ab.",
+  "inputDescription": "Ein Array von Strings `tokens`, das einen gültigen Ausdruck bildet.",
+  "outputDescription": "Der Wert des Ausdrucks."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Schreibe eine Methode `solve(temps)`, die für jeden Tag zurückgibt, wie viele Tage man auf eine wärmere Temperatur warten muss, oder 0, wenn sie nie kommt.",
+  "inputDescription": "Ein Array von Tagestemperaturen `temps` (kann leer sein).",
+  "outputDescription": "Ein Array von Wartezeiten."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Schreibe eine Methode `solve(nums)`, die die Länge der längsten Folge aufeinanderfolgender ganzer Zahlen (wie 4, 5, 6, 7) zurückgibt, die irgendwo im Array in beliebiger Reihenfolge vorkommen.",
+  "inputDescription": "Ein Array von Ganzzahlen `nums` (kann leer sein, Werte können sich wiederholen).",
+  "outputDescription": "Die Länge der längsten Kette."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Schreibe eine Methode `solve(s, words)`, die true zurückgibt, wenn s in Stücke zerlegt werden kann, die alle in der Wortliste stehen (Wörter dürfen mehrfach verwendet werden).",
+  "inputDescription": "Ein String `s` und ein Array nicht leerer Strings `words`.",
+  "outputDescription": "Boolean true oder false."
  }
 }

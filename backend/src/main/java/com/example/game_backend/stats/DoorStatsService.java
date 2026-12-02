@@ -48,6 +48,18 @@ public class DoorStatsService {
         this.users = users;
     }
 
+    /** Challenges this player met in their latest `limit` doors (saved or still queued). */
+    public java.util.Set<Long> recentChallenges(long userId, int limit) {
+        java.util.Set<Long> ids = new java.util.HashSet<>();
+        for (DoorResult r : pending) {
+            if (r.getUserId() != null && r.getUserId() == userId) {
+                ids.add(r.getChallengeId());
+            }
+        }
+        ids.addAll(results.recentChallengeIds(userId, org.springframework.data.domain.PageRequest.of(0, limit)));
+        return ids;
+    }
+
     public void enqueue(DoorResult r) {
         pending.add(r);
     }

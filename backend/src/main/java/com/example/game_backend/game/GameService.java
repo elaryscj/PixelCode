@@ -131,7 +131,10 @@ public class GameService {
 
     private static final List<String> EASIER_FIRST = List.of("HARD", "MEDIUM", "EASY");
 
-    private List<Challenge> pickChallenges(int averageRating) {
+    /** A player is not given a challenge from their latest RECENT_DOORS doors while fresh ones are left (~10 matches). */
+    static final int RECENT_DOORS = 40;
+
+    List<Challenge> pickChallenges(int averageRating, java.util.Set<Long> recent) {
         Map<String, List<Challenge>> byLevel = new HashMap<>();
         for (Challenge c : challenges.findByPublishedTrue()) {
             byLevel.computeIfAbsent(c.getDifficulty(), k -> new ArrayList<>()).add(c);
@@ -140,6 +143,8 @@ public class GameService {
             throw new ApiException(503, "No challenges are published yet");
         }
         byLevel.values().forEach(Collections::shuffle);
+        // challenges the players met recently go to the back of each pool: used only when nothing fresh is left
+        byLevel.values().forEach(pool -> pool.sort(java.util.Comparator.comparing((Challenge c) -> recent.contains(c.getId()))));
         List<Challenge> picked = new ArrayList<>();
         for (String wanted : doorDifficulties(averageRating)) {
             Challenge c = null;
@@ -177,7 +182,17 @@ public class GameService {
         }
         int average = room.getPlayers().isEmpty() ? 1500 : sum / room.getPlayers().size();
         List<GameSession.Snap> snaps = new ArrayList<>();
-        for (Challenge c : pickChallenges(average)) {
+        java.util.Set<Long> recent = new java.util.HashSet<>();
+        for (Player p : room.getPlayers()) {
+            try {
+                if (!users.findById(p.getUserId()).map(User::isBot).orElse(true)) {
+                    recent.addAll(doorStats.recentChallenges(p.getUserId(), RECENT_DOORS));
+                }
+            } catch (RuntimeException e) {
+                log.warn("Recent challenges of user {} unavailable: {}", p.getUserId(), e.getMessage());
+            }
+        }
+        for (Challenge c : pickChallenges(average, recent)) {
             snaps.add(new GameSession.Snap(c.getId(), c.getTitle(), c.getDescription(), c.getInputDescription(),
                     c.getOutputDescription(), c.getFunctionName(), c.getStarterCode(), c.getExamples(), c.getTestsJson(),
                     c.getDifficulty()));

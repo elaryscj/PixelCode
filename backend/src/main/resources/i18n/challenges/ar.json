@@ -208,5 +208,545 @@
   "description": "اكتب دالة `solve(nums, k)` تدوّر المصفوفة k خطوات إلى اليمين (ينتقل العنصر الأخير إلى البداية، k مرات).",
   "inputDescription": "مصفوفة `nums` (قد تكون فارغة) وعدد صحيح `k` (0 <= k <= 1000000).",
   "outputDescription": "المصفوفة بعد التدوير."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "اكتب دالة `solve(n)` تُرجع true إذا كان n يقبل القسمة على 3، وإلا false.",
+  "inputDescription": "عدد صحيح `n` (-10000 <= n <= 10000).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "اكتب دالة `solve(n)` تُرجع آخر رقم في n مع تجاهل الإشارة.",
+  "inputDescription": "عدد صحيح `n` (-100000 <= n <= 100000).",
+  "outputDescription": "رقم من 0 إلى 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "اكتب دالة `solve(n)` تُرجع عدد أرقام n مع تجاهل الإشارة. الصفر له رقم واحد.",
+  "inputDescription": "عدد صحيح `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "عدد الأرقام."
+ },
+ "GATE // SIGN READER": {
+  "description": "اكتب دالة `solve(n)` تُرجع \"positive\" أو \"negative\" أو \"zero\" حسب n.",
+  "inputDescription": "عدد صحيح `n`.",
+  "outputDescription": "إحدى الكلمات positive أو negative أو zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "اكتب دالة `solve(a, b, c)` تُرجع أكبر الأعداد الثلاثة.",
+  "inputDescription": "ثلاثة أعداد صحيحة `a` و`b` و`c`.",
+  "outputDescription": "القيمة الكبرى."
+ },
+ "GATE // RANGE SUM": {
+  "description": "اكتب دالة `solve(n)` تُرجع 1 + 2 + ... + n.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 10000).",
+  "outputDescription": "المجموع (0 عندما n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "اكتب دالة `solve(n)` تُرجع 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 1000).",
+  "outputDescription": "مجموع المربعات."
+ },
+ "GATE // POWER CELL": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع a مرفوعًا للقوة b.",
+  "inputDescription": "عددان صحيحان `a` (-10 <= a <= 10) و`b` (0 <= b <= 9).",
+  "outputDescription": "a أُس b (أي عدد أُس 0 يساوي 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "اكتب دالة `solve(n, lo, hi)` تحصر n في المجال [lo, hi]: تُرجع lo إذا كان n أصغر، وhi إذا كان أكبر، وإلا n.",
+  "inputDescription": "أعداد صحيحة `n` و`lo` و`hi` حيث lo <= hi.",
+  "outputDescription": "القيمة المحصورة."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "اكتب دالة `solve(year)` تُرجع true للسنة الكبيسة. السنة الكبيسة تقبل القسمة على 4، باستثناء السنوات التي تقبل القسمة على 100 ولا تقبلها على 400.",
+  "inputDescription": "عدد صحيح `year` (1 <= year <= 9999).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "اكتب دالة `solve(seconds)` تكتب المدة بصيغة \"M:SS\": الدقائق الكاملة ثم نقطتان ثم الثواني برقمين.",
+  "inputDescription": "عدد صحيح `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "سلسلة مثل \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "اكتب دالة `solve(nums)` تُرجع حاصل ضرب كل الأعداد. حاصل ضرب المصفوفة الفارغة يساوي 1.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قيم صغيرة، والنتيجة تتسع في int).",
+  "outputDescription": "حاصل الضرب."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "اكتب دالة `solve(nums, k)` تُرجع عدد مرات ظهور k في nums.",
+  "inputDescription": "مصفوفة `nums` (قد تكون فارغة) وعدد صحيح `k`.",
+  "outputDescription": "عدد مرات الظهور."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "اكتب دالة `solve(nums, k)` تُرجع فهرس أول ظهور لـ k في nums، أو -1 إن لم يوجد.",
+  "inputDescription": "مصفوفة `nums` (قد تكون فارغة) وعدد صحيح `k`.",
+  "outputDescription": "فهرس أو -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "اكتب دالة `solve(nums)` تُرجع true إذا كانت المصفوفة تحتوي على صفر.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "اكتب دالة `solve(nums)` تُرجع الفرق بين أكبر عدد وأصغر عدد.",
+  "inputDescription": "مصفوفة غير فارغة من الأعداد الصحيحة `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "اكتب دالة `solve(nums)` تُرجع الأعداد الزوجية فقط بترتيبها الأصلي.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "مصفوفة الأعداد الزوجية."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "اكتب دالة `solve(nums)` تُرجع مجموع الأعداد الموجبة فقط.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "مجموع الأعداد الأكبر من 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "اكتب دالة `solve(nums)` تُرجع مصفوفة جديدة يتضاعف فيها كل عدد.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "مصفوفة القيم المضاعفة."
+ },
+ "GATE // BOOKENDS": {
+  "description": "اكتب دالة `solve(nums)` تُرجع مصفوفة فيها العنصر الأول والأخير من nums.",
+  "inputDescription": "مصفوفة غير فارغة من الأعداد الصحيحة `nums`.",
+  "outputDescription": "مصفوفة [الأول, الأخير]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "اكتب دالة `solve(nums)` تُرجع true إذا كانت كل أعداد المصفوفة متساوية. المصفوفة الفارغة تُعد متساوية.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "اكتب دالة `solve(nums, k)` تُرجع عدد الأعداد الأكبر تمامًا من k.",
+  "inputDescription": "مصفوفة `nums` (قد تكون فارغة) وعدد صحيح `k`.",
+  "outputDescription": "العدد."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "اكتب دالة `solve(nums)` تُرجع فهرس أكبر عدد. إذا ظهر أكثر من مرة، أرجع الفهرس الأول.",
+  "inputDescription": "مصفوفة غير فارغة من الأعداد الصحيحة `nums`.",
+  "outputDescription": "فهرس."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "اكتب دالة `solve(s, c)` تُرجع عدد مرات ظهور السلسلة ذات الحرف الواحد c في s.",
+  "inputDescription": "سلسلة `s` (قد تكون فارغة) وسلسلة من حرف واحد `c`.",
+  "outputDescription": "عدد مرات الظهور."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "اكتب دالة `solve(s, prefix)` تُرجع true إذا كانت s تبدأ بـ prefix.",
+  "inputDescription": "سلسلتان `s` و`prefix` (أي منهما قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "اكتب دالة `solve(s, n)` تُرجع s مكررة n مرة.",
+  "inputDescription": "سلسلة `s` وعدد صحيح `n` (0 <= n <= 20).",
+  "outputDescription": "السلسلة المكررة."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "اكتب دالة `solve(s)` تحذف كل المسافات من s.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "السلسلة دون مسافات."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "اكتب دالة `solve(s)` تعدّ الحروف التي ليست حروف علة (a وe وi وo وu بأي حالة). الأرقام والمسافات والرموز لا تُعد.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "عدد الحروف الساكنة."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "اكتب دالة `solve(s)` تعدّ محارف الأرقام 0-9 في s.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "عدد الأرقام."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "اكتب دالة `solve(s)` تعدّ الحروف الكبيرة A-Z في s.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "عدد الحروف الكبيرة."
+ },
+ "GATE // WORD LINK": {
+  "description": "اكتب دالة `solve(words)` تربط الكلمات في سلسلة واحدة بشرطة بينها.",
+  "inputDescription": "مصفوفة سلاسل `words` (قد تكون فارغة).",
+  "outputDescription": "السلسلة المربوطة (فارغة إن لم توجد كلمات)."
+ },
+ "GATE // LONG WORD": {
+  "description": "اكتب دالة `solve(words)` تُرجع طول أطول كلمة، أو 0 إن لم توجد كلمات.",
+  "inputDescription": "مصفوفة سلاسل `words` (قد تكون فارغة).",
+  "outputDescription": "أكبر طول."
+ },
+ "GATE // INITIALS": {
+  "description": "اكتب دالة `solve(text)` تُرجع الحرف الأول من كل كلمة بحرف كبير. الكلمات مفصولة بمسافة واحدة.",
+  "inputDescription": "سلسلة `text` من كلمة واحدة أو أكثر.",
+  "outputDescription": "الأحرف الأولى، مثل \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "اكتب دالة `solve(s)` تُرجع الحرف الأوسط من s، أو الحرفين الأوسطين إذا كان الطول زوجيًا.",
+  "inputDescription": "سلسلة غير فارغة `s`.",
+  "outputDescription": "حرف أو حرفان."
+ },
+ "GATE // END SWAP": {
+  "description": "اكتب دالة `solve(s)` تبدّل الحرف الأول والأخير في s. السلاسل الأقصر من 2 تبقى كما هي.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "السلسلة بعد تبديل طرفيها."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "اكتب دالة `solve(s)` تضاعف كل حرف: \"abc\" تصبح \"aabbcc\".",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "السلسلة مع مضاعفة كل حرف."
+ },
+ "GATE // ODD SUM": {
+  "description": "اكتب دالة `solve(nums)` تُرجع مجموع الأعداد الفردية.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "مجموع الأعداد الفردية."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "اكتب دالة `solve(n, k)` تعدّ الأعداد من 1 إلى n التي تقبل القسمة على k.",
+  "inputDescription": "عددان صحيحان `n` (0 <= n <= 100000) و`k` (1 <= k <= 1000).",
+  "outputDescription": "العدد."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "اكتب دالة `solve(n)` تُرجع حاصل ضرب أرقام n.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 100000000).",
+  "outputDescription": "حاصل ضرب كل الأرقام."
+ },
+ "GATE // COIN STACK": {
+  "description": "اكتب دالة `solve(n)` تُرجع أقل عدد من العملات بقيمة 5 و1 مجموعها n.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 100000).",
+  "outputDescription": "عدد العملات."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "اكتب دالة `solve(h)` تحوّل الساعة من نظام 24 ساعة (0-23) إلى نظام 12 ساعة (1-12).",
+  "inputDescription": "عدد صحيح `h` (0 <= h <= 23).",
+  "outputDescription": "الساعة من 1 إلى 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "اكتب دالة `solve(score)` تُرجع \"A\" لـ 90 فأكثر، و\"B\" لـ 80-89، و\"C\" لـ 70-79، و\"D\" لـ 60-69، و\"F\" لما دون 60.",
+  "inputDescription": "عدد صحيح `score` (0 <= score <= 100).",
+  "outputDescription": "تقدير بحرف."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "اكتب دالة `solve(a, b, c)` تُرجع true إذا أمكن تكوين مثلث من الأضلاع a وb وc. كل ضلع يجب أن يكون أقصر من مجموع الضلعين الآخرين.",
+  "inputDescription": "ثلاثة أعداد صحيحة موجبة `a` و`b` و`c` (حتى 10000).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع true إذا كان للمصفوفتين الطول نفسه والأعداد نفسها بالترتيب نفسه.",
+  "inputDescription": "مصفوفتان من الأعداد الصحيحة `a` و`b` (قد تكونان فارغتين).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "اكتب دالة `solve(n)` تُرجع عدد الأصفار التي ينتهي بها n.",
+  "inputDescription": "عدد صحيح موجب `n` (1 <= n <= 1000000000).",
+  "outputDescription": "عدد الأصفار في النهاية."
+ },
+ "GATE // MERGE LINE": {
+  "description": "اكتب دالة `solve(a, b)` تدمج مصفوفتين مرتبتين في مصفوفة واحدة مرتبة.",
+  "inputDescription": "مصفوفتان `a` و`b` مرتبتان تصاعديًا (قد تكونان فارغتين).",
+  "outputDescription": "مصفوفة مرتبة واحدة فيها كل الأعداد."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "اكتب دالة `solve(nums)` تنقل كل الأصفار إلى النهاية مع الحفاظ على ترتيب بقية الأعداد.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "المصفوفة بعد إعادة الترتيب."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "اكتب دالة `solve(nums)` تُرجع المجاميع التراكمية: العنصر i يساوي nums[0] + ... + nums[i].",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "مصفوفة المجاميع التراكمية."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "اكتب دالة `solve(nums, target)` تُرجع فهرس target في مصفوفة مرتبة بلا تكرار، أو -1. جرّب البحث الثنائي.",
+  "inputDescription": "مصفوفة مرتبة `nums` من أعداد صحيحة مختلفة (قد تكون فارغة) وعدد صحيح `target`.",
+  "outputDescription": "فهرس أو -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "اكتب دالة `solve(nums, target)` تُرجع فهرس target في مصفوفة مرتبة، أو الموضع الذي يجب إدراجه فيه لتبقى مرتبة.",
+  "inputDescription": "مصفوفة مرتبة `nums` من أعداد صحيحة مختلفة (قد تكون فارغة) وعدد صحيح `target`.",
+  "outputDescription": "فهرس من 0 إلى طول المصفوفة."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "اكتب دالة `solve(nums, k)` تعدّ أزواج المواضع i < j التي يكون فيها nums[i] + nums[j] == k.",
+  "inputDescription": "مصفوفة `nums` (طولها حتى 1000) وعدد صحيح `k`.",
+  "outputDescription": "عدد الأزواج."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "اكتب دالة `solve(s)` تُرجع فهرس أول حرف يظهر مرة واحدة فقط في s، أو -1.",
+  "inputDescription": "سلسلة `s` من حروف صغيرة (قد تكون فارغة).",
+  "outputDescription": "فهرس أو -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع true إذا أمكن تحويل a إلى b باستبدال الحروف باتساق. كل حرف يُستبدل دائمًا بالحرف نفسه، ولا يُستبدل حرفان مختلفان بالحرف نفسه.",
+  "inputDescription": "سلسلتان `a` و`b` من حروف صغيرة.",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "اكتب دالة `solve(pattern, words)` تُرجع true إذا اتبعت الكلمات النمط. كل حرف يمثل كلمة واحدة، والحروف المختلفة تمثل كلمات مختلفة.",
+  "inputDescription": "سلسلة `pattern` من حروف صغيرة ومصفوفة سلاسل `words`.",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "اكتب دالة `solve(s)` تعكس ترتيب حروف العلة (a وe وi وo وu بأي حالة) في s وتترك بقية الحروف في أماكنها.",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "السلسلة بعد عكس حروف العلة."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "اكتب دالة `solve(text)` تعكس ترتيب الكلمات. الكلمات مفصولة بمسافة واحدة.",
+  "inputDescription": "سلسلة `text` من كلمة واحدة أو أكثر.",
+  "outputDescription": "الكلمات بترتيب معكوس، مفصولة بمسافة واحدة."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "اكتب دالة `solve(nums)` تُرجع عدد القيم المختلفة في المصفوفة.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "عدد القيم المختلفة."
+ },
+ "GATE // OVERLAP": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع الأعداد الموجودة في المصفوفتين معًا، كلًا منها مرة واحدة، مرتبة تصاعديًا.",
+  "inputDescription": "مصفوفتان من الأعداد الصحيحة `a` و`b` (قد تكونان فارغتين).",
+  "outputDescription": "مصفوفة مرتبة بلا تكرار."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع الأعداد الموجودة في مصفوفة واحدة فقط من الاثنتين، كلًا منها مرة واحدة، مرتبة تصاعديًا.",
+  "inputDescription": "مصفوفتان من الأعداد الصحيحة `a` و`b` (قد تكونان فارغتين).",
+  "outputDescription": "مصفوفة مرتبة بلا تكرار."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع true إذا أمكن الحصول على b بتدوير a. التدوير هو نقل بعض الحروف من بداية a إلى نهايتها.",
+  "inputDescription": "سلسلتان `a` و`b` (قد تكونان فارغتين).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "اكتب دالة `solve(nums)` تُرجع true إذا كانت المصفوفة تصعد بصرامة حتى قمة واحدة ثم تنزل بصرامة. لا يمكن أن تكون القمة العنصر الأول أو الأخير.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ONE WAY": {
+  "description": "اكتب دالة `solve(nums)` تُرجع true إذا كانت المصفوفة لا تنزل أبدًا، أو لا تصعد أبدًا. الجيران المتساوون مسموح بهم.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "اكتب دالة `solve(grid)` تُرجع مجموع كل الأعداد في الشبكة.",
+  "inputDescription": "شبكة `grid` (قد تختلف أطوال الصفوف، وقد يكون بعضها فارغًا).",
+  "outputDescription": "المجموع الكلي."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "اكتب دالة `solve(grid)` تُرجع أكبر عدد في كل صف.",
+  "inputDescription": "شبكة `grid` صفوفها غير فارغة.",
+  "outputDescription": "مصفوفة فيها القيمة العظمى لكل صف."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "اكتب دالة `solve(grid)` تُرجع منقول الشبكة: تصبح الصفوف أعمدة.",
+  "inputDescription": "شبكة مستطيلة `grid` فيها صف واحد وعمود واحد على الأقل.",
+  "outputDescription": "الشبكة المنقولة."
+ },
+ "GATE // BORDER SUM": {
+  "description": "اكتب دالة `solve(grid)` تُرجع مجموع الأعداد على الحافة الخارجية للشبكة (كل خلية تُعد مرة واحدة).",
+  "inputDescription": "شبكة مستطيلة `grid` فيها صف واحد وعمود واحد على الأقل.",
+  "outputDescription": "مجموع خلايا الحافة."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "اكتب دالة `solve(grid)` تعدّ الأعداد السالبة في الشبكة.",
+  "inputDescription": "شبكة `grid` (قد تكون الصفوف فارغة).",
+  "outputDescription": "عدد القيم السالبة."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "اكتب دالة `solve(ops)` تنفّذ أوامر المكدس. \"push X\" يضع العدد X في الأعلى، و\"pop\" يزيل العنصر الأعلى (لا يحدث شيء إذا كان المكدس فارغًا). أرجع المكدس من الأسفل إلى الأعلى.",
+  "inputDescription": "مصفوفة أوامر `ops` (قد تكون فارغة).",
+  "outputDescription": "الأعداد المتبقية، بدءًا من الأسفل."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "اكتب دالة `solve(ops)` تنفّذ أوامر الطابور. \"enq X\" يضيف العدد X في الخلف، و\"deq\" يزيل الأول (لا يحدث شيء إذا كان الطابور فارغًا). أرجع الطابور من الأول إلى الأخير.",
+  "inputDescription": "مصفوفة أوامر `ops` (قد تكون فارغة).",
+  "outputDescription": "الأعداد المتبقية، بدءًا من الأول."
+ },
+ "GATE // BACKSPACE": {
+  "description": "اكتب دالة `solve(s)` تكتب s على لوحة مفاتيح يكون فيها '#' مفتاح الحذف للخلف. فهو يمسح الحرف السابق إن وجد. أرجع النص النهائي.",
+  "inputDescription": "سلسلة `s` من حروف و'#' (قد تكون فارغة).",
+  "outputDescription": "النص المكتوب."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "اكتب دالة `solve(expr)` تحسب تعبيرًا من أعداد صحيحة غير سالبة مربوطة بـ + و- (بلا مسافات ولا أقواس).",
+  "inputDescription": "سلسلة `expr` مثل \"12+3-4\".",
+  "outputDescription": "قيمة التعبير."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "اكتب دالة `solve(n)` تُرجع true إذا كان n عددًا سعيدًا. أي أن استبدال العدد مرارًا بمجموع مربعات أرقامه يصل في النهاية إلى 1.",
+  "inputDescription": "عدد صحيح موجب `n` (1 <= n <= 100000).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "اكتب دالة `solve(n)` تُرجع true إذا كان n قوة للعدد اثنين (1، 2، 4، 8، ...).",
+  "inputDescription": "عدد صحيح `n`.",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "اكتب دالة `solve(n)` تعدّ الخطوات حتى الوصول إلى 1. إذا كان n زوجيًا اقسمه على 2، وإلا استبدله بـ 3n + 1.",
+  "inputDescription": "عدد صحيح موجب `n` (1 <= n <= 10000).",
+  "outputDescription": "عدد الخطوات."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "اكتب دالة `solve(n)` تُرجع true إذا كان n عددًا تامًا. أي أن مجموع قواسمه الأصغر منه يساوي n (مثل 6 = 1 + 2 + 3).",
+  "inputDescription": "عدد صحيح موجب `n` (1 <= n <= 100000).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع المضاعف المشترك الأصغر لـ a وb: أصغر عدد موجب يقبل القسمة على كليهما.",
+  "inputDescription": "عددان صحيحان موجبان `a` و`b` (1 <= a, b <= 10000).",
+  "outputDescription": "المضاعف المشترك الأصغر."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "اكتب دالة `solve(n)` تُرجع عدد القواسم الموجبة لـ n.",
+  "inputDescription": "عدد صحيح موجب `n` (1 <= n <= 1000000).",
+  "outputDescription": "عدد القواسم."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "اكتب دالة `solve(n, base)` تكتب n في الأساس المعطى باستخدام الأرقام 0-9 والحروف الكبيرة A-F.",
+  "inputDescription": "عددان صحيحان `n` (0 <= n <= 1000000) و`base` (2 <= base <= 16).",
+  "outputDescription": "العدد مكتوبًا في ذلك الأساس."
+ },
+ "GATE // BIT DECODER": {
+  "description": "اكتب دالة `solve(bits)` تحوّل سلسلة ثنائية إلى قيمتها العشرية.",
+  "inputDescription": "سلسلة `bits` من 0 و1 (من 1 إلى 30 حرفًا).",
+  "outputDescription": "القيمة العشرية."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "اكتب دالة `solve(n)` تُرجع عدد البتات التي قيمتها 1 في التمثيل الثنائي لـ n.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 2000000000).",
+  "outputDescription": "عدد البتات 1."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "اكتب دالة `solve(k)` تُرجع الصف k من مثلث باسكال. الصف 0 هو [1]، والصف 1 هو [1, 1]، والصف 2 هو [1, 2, 1].",
+  "inputDescription": "عدد صحيح `k` (0 <= k <= 30).",
+  "outputDescription": "مصفوفة الصف k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "اكتب دالة `solve(n)` تُرجع عدد الطرق لصعود n درجة بخطوة من درجة أو درجتين في كل مرة.",
+  "inputDescription": "عدد صحيح `n` (0 <= n <= 40).",
+  "outputDescription": "عدد الطرق (طريقة واحدة لـ 0 درجة)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "اكتب دالة `solve(prices)` تُرجع أفضل ربح من الشراء في يوم والبيع في يوم لاحق، أو 0 إذا لم يكن الربح ممكنًا.",
+  "inputDescription": "مصفوفة `prices` من أعداد صحيحة غير سالبة (قد تكون فارغة).",
+  "outputDescription": "أكبر ربح."
+ },
+ "GATE // RISING RUN": {
+  "description": "اكتب دالة `solve(nums)` تُرجع طول أطول سلسلة من الأعداد المتجاورة المتزايدة بصرامة.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "طول أطول سلسلة متزايدة (0 للمصفوفة الفارغة)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "اكتب دالة `solve(nums)` تضع كل الأعداد الزوجية أولًا ثم كل الأعداد الفردية. مع الحفاظ على الترتيب الأصلي داخل كل مجموعة.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "المصفوفة بعد إعادة الترتيب."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "اكتب دالة `solve(nums, k)` تُرجع العدد الأكبر رقم k (k = 1 هو الأكبر). الأعداد المتساوية تُعد كلٌّ على حدة.",
+  "inputDescription": "مصفوفة `nums` وعدد صحيح `k` (1 <= k <= الطول).",
+  "outputDescription": "القيمة الكبرى رقم k."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "اكتب دالة `solve(nums)` تُرجع أول فهرس يكون فيه مجموع الأعداد على يساره مساويًا لمجموع الأعداد على يمينه، أو -1.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "فهرس أو -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "اكتب دالة `solve(s)` تُرجع true إذا احتوت s على كل حرف من حروف الأبجدية الإنجليزية مرة واحدة على الأقل (بأي حالة).",
+  "inputDescription": "سلسلة نصية `s` (قد تكون فارغة).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "اكتب دالة `solve(n)` تُرجع true إذا كان n يساوي مجموع أرقامه كلٌّ مرفوع لقوة عدد الأرقام. مثل 153 = 1^3 + 5^3 + 3^3.",
+  "inputDescription": "عدد صحيح غير سالب `n` (0 <= n <= 100000000).",
+  "outputDescription": "قيمة منطقية true أو false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "اكتب دالة `solve(grid)` تُرجع كل أعداد الشبكة بترتيب حلزوني. على طول الصف العلوي، ثم نزولًا على الجانب الأيمن، ثم رجوعًا على الصف السفلي، ثم صعودًا على الجانب الأيسر، وهكذا نحو الداخل.",
+  "inputDescription": "شبكة مستطيلة `grid` فيها صف واحد وعمود واحد على الأقل.",
+  "outputDescription": "الأعداد بالترتيب الحلزوني."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "اكتب دالة `solve(grid)` تُرجع الشبكة المربعة بعد تدويرها 90 درجة باتجاه عقارب الساعة.",
+  "inputDescription": "شبكة مربعة `grid` (1 <= الحجم <= 50).",
+  "outputDescription": "الشبكة بعد التدوير."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "اكتب دالة `solve(grid)` تعدّ الجزر. الجزيرة مجموعة من الآحاد المتصلة أعلى أو أسفل أو يسارًا أو يمينًا. والصفر ماء.",
+  "inputDescription": "شبكة مستطيلة `grid` من 0 و1 (حتى 50 x 50).",
+  "outputDescription": "عدد الجزر."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "اكتب دالة `solve(words)` تُرجع أطول بادئة مشتركة بين كل الكلمات، أو سلسلة فارغة.",
+  "inputDescription": "مصفوفة سلاسل `words` (كلمة واحدة على الأقل).",
+  "outputDescription": "البادئة المشتركة."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "اكتب دالة `solve(s)` تُرجع أطول سلسلة جزئية من s تُقرأ بالطريقة نفسها عكسيًا. إذا وُجدت عدة سلاسل بالطول نفسه، أرجع التي تبدأ أولًا.",
+  "inputDescription": "سلسلة `s` من حروف صغيرة (طولها حتى 1000، قد تكون فارغة).",
+  "outputDescription": "أطول سلسلة جزئية متناظرة."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع أقل عدد من عمليات إدراج حرف أو حذفه أو استبداله لتحويل a إلى b.",
+  "inputDescription": "سلسلتان `a` و`b` (طولهما حتى 500، قد تكونان فارغتين).",
+  "outputDescription": "مسافة التحرير."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "اكتب دالة `solve(a, b)` تُرجع طول أطول تتابع جزئي مشترك. وهو حروف تظهر في السلسلتين بالترتيب نفسه، وليس بالضرورة متجاورة.",
+  "inputDescription": "سلسلتان `a` و`b` (طولهما حتى 1000، قد تكونان فارغتين).",
+  "outputDescription": "طول أطول تتابع جزئي مشترك."
+ },
+ "GATE // COIN VAULT": {
+  "description": "اكتب دالة `solve(coins, amount)` تُرجع أقل عدد من العملات لتكوين المبلغ، أو -1 إذا كان ذلك مستحيلًا. يمكن استخدام كل فئة أي عدد من المرات.",
+  "inputDescription": "مصفوفة `coins` من قيم موجبة وعدد صحيح `amount` (0 <= amount <= 10000).",
+  "outputDescription": "أقل عدد من العملات، أو -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "اكتب دالة `solve(nums)` تُرجع أكبر مجموع يمكن أخذه من المصفوفة دون أخذ عددين متجاورين.",
+  "inputDescription": "مصفوفة أعداد صحيحة غير سالبة `nums` (قد تكون فارغة).",
+  "outputDescription": "أكبر مجموع ممكن."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "اكتب دالة `solve(ranges)` تدمج المجالات [start, end] المتداخلة (والمتلامسة أيضًا) وتُرجعها مرتبة حسب البداية.",
+  "inputDescription": "مصفوفة مجالات `ranges`، كل منها [start, end] حيث start <= end (مجال واحد على الأقل).",
+  "outputDescription": "المجالات المدمجة."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "اكتب دالة `solve(nums, k)` تُرجع الأعداد k الأكثر تكرارًا، الأكثر تكرارًا أولًا. الأعداد ذات التكرار نفسه تُرتب من الأصغر إلى الأكبر.",
+  "inputDescription": "مصفوفة `nums` وعدد صحيح `k` (1 <= k <= عدد القيم المختلفة).",
+  "outputDescription": "مصفوفة من k أعداد."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "اكتب دالة `solve(nums)` تُرجع الترتيب التالي للأعداد بالترتيب المعجمي. إذا كانت nums آخر ترتيب بالفعل، أرجع الأول (مرتبًا تصاعديًا).",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة).",
+  "outputDescription": "الترتيب التالي."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "اكتب دالة `solve(grid)` تُرجع أصغر مجموع لمسار من الخلية العلوية اليسرى إلى الخلية السفلية اليمنى مع التحرك يمينًا أو للأسفل فقط.",
+  "inputDescription": "شبكة مستطيلة `grid` من أعداد صحيحة غير سالبة (خلية واحدة على الأقل).",
+  "outputDescription": "أصغر مجموع للمسار."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "اكتب دالة `solve(grid)` تعدّ المسارات من الخلية العلوية اليسرى إلى الخلية السفلية اليمنى مع التحرك يمينًا أو للأسفل فقط. الخلايا التي قيمتها 1 جدران، و0 خالية.",
+  "inputDescription": "شبكة مستطيلة `grid` من 0 و1 (حتى 15 x 15).",
+  "outputDescription": "عدد المسارات."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "تُرمَّز الحروف بأعداد: A = 1، B = 2، ...، Z = 26. اكتب دالة `solve(s)` تُرجع عدد الطرق لفك ترميز سلسلة الأرقام s إلى حروف.",
+  "inputDescription": "سلسلة غير فارغة `s` من الأرقام (طولها حتى 30).",
+  "outputDescription": "عدد طرق فك الترميز (0 إن لم توجد)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "اكتب دالة `solve(tokens)` تحسب تعبيرًا بالترميز البولندي العكسي. تُدفع الأعداد إلى المكدس، وتأخذ + و- و* و/ آخر قيمتين. القسمة تقتطع نحو الصفر.",
+  "inputDescription": "مصفوفة سلاسل `tokens` تشكّل تعبيرًا صحيحًا.",
+  "outputDescription": "قيمة التعبير."
+ },
+ "GATE // WARM FRONT": {
+  "description": "اكتب دالة `solve(temps)` تُرجع لكل يوم عدد الأيام التي يجب انتظارها حتى تأتي درجة حرارة أدفأ، أو 0 إن لم تأتِ.",
+  "inputDescription": "مصفوفة درجات الحرارة اليومية `temps` (قد تكون فارغة).",
+  "outputDescription": "مصفوفة أوقات الانتظار."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "اكتب دالة `solve(nums)` تُرجع طول أطول سلسلة من الأعداد الصحيحة المتتالية (مثل 4، 5، 6، 7) الموجودة في أي مكان من المصفوفة وبأي ترتيب.",
+  "inputDescription": "مصفوفة أعداد صحيحة `nums` (قد تكون فارغة وقد تتكرر القيم).",
+  "outputDescription": "طول أطول سلسلة."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "اكتب دالة `solve(s, words)` تُرجع true إذا أمكن تقسيم s إلى قطع موجودة كلها في قائمة الكلمات. يمكن إعادة استخدام الكلمات.",
+  "inputDescription": "سلسلة `s` ومصفوفة سلاسل غير فارغة `words`.",
+  "outputDescription": "قيمة منطقية true أو false."
  }
 }

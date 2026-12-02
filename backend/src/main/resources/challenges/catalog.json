@@ -2286,5 +2286,7670 @@
    }
   ],
   "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums, int k) {\n        int n = nums.length;\n        int[] r = new int[n];\n        for (int i = 0; i < n; i++) r[(int) ((i + (long) k) % n)] = nums[i];\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TRIPLE CHECK",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns true if n is divisible by 3, otherwise false.",
+  "inputDescription": "An integer `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(9) -> true\nsolve(10) -> false",
+  "tests": [
+   {
+    "input": [
+     9
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     -6
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     -7
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     9999
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int n) {\n        return n % 3 == 0;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // LAST DIGIT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns the last digit of n, ignoring the sign.",
+  "inputDescription": "An integer `n` (-100000 <= n <= 100000).",
+  "outputDescription": "A digit from 0 to 9.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(123) -> 3\nsolve(-47) -> 7",
+  "tests": [
+   {
+    "input": [
+     123
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     -47
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     90
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     5
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     -100000
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        return Math.abs(n) % 10;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DIGIT COUNT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns how many digits n has, ignoring the sign. Zero has one digit.",
+  "inputDescription": "An integer `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "The number of digits.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(0) -> 1\nsolve(7) -> 1",
+  "tests": [
+   {
+    "input": [
+     0
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     7
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     -45
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     1000
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     999999
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     -1000000
+    ],
+    "expected": 7
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        return String.valueOf(Math.abs(n)).length();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SIGN READER",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns \"positive\", \"negative\" or \"zero\" depending on n.",
+  "inputDescription": "An integer `n`.",
+  "outputDescription": "One of the words positive, negative, zero.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(5) -> \"positive\"\nsolve(-3) -> \"negative\"",
+  "tests": [
+   {
+    "input": [
+     5
+    ],
+    "expected": "positive"
+   },
+   {
+    "input": [
+     -3
+    ],
+    "expected": "negative"
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": "zero"
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": "positive"
+   },
+   {
+    "input": [
+     -1
+    ],
+    "expected": "negative"
+   },
+   {
+    "input": [
+     2147483647
+    ],
+    "expected": "positive"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(int n) {\n        return n > 0 ? \"positive\" : n < 0 ? \"negative\" : \"zero\";\n    }\n}\n"
+ },
+ {
+  "title": "GATE // MAX OF THREE",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(a, b, c)` that returns the largest of the three numbers.",
+  "inputDescription": "Three integers `a`, `b`, `c`.",
+  "outputDescription": "The largest value.",
+  "functionName": "solve",
+  "params": "a, b, c",
+  "examples": "solve(1, 2, 3) -> 3\nsolve(9, 4, 7) -> 9",
+  "tests": [
+   {
+    "input": [
+     1,
+     2,
+     3
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     9,
+     4,
+     7
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     -1,
+     -5,
+     -3
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     5,
+     5,
+     5
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     0,
+     -2,
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     -8,
+     3,
+     3
+    ],
+    "expected": 3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int a, int b, int c) {\n        return Math.max(a, Math.max(b, c));\n    }\n}\n"
+ },
+ {
+  "title": "GATE // RANGE SUM",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns 1 + 2 + ... + n.",
+  "inputDescription": "An integer `n` (0 <= n <= 10000).",
+  "outputDescription": "The sum (0 when n = 0).",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(5) -> 15\nsolve(1) -> 1",
+  "tests": [
+   {
+    "input": [
+     5
+    ],
+    "expected": 15
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": 55
+   },
+   {
+    "input": [
+     100
+    ],
+    "expected": 5050
+   },
+   {
+    "input": [
+     10000
+    ],
+    "expected": 50005000
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        return n * (n + 1) / 2;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SQUARE SUM",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "An integer `n` (0 <= n <= 1000).",
+  "outputDescription": "The sum of squares.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(3) -> 14\nsolve(1) -> 1",
+  "tests": [
+   {
+    "input": [
+     3
+    ],
+    "expected": 14
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": 385
+   },
+   {
+    "input": [
+     100
+    ],
+    "expected": 338350
+   },
+   {
+    "input": [
+     1000
+    ],
+    "expected": 333833500
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int s = 0;\n        for (int i = 1; i <= n; i++) s += i * i;\n        return s;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // POWER CELL",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(a, b)` that returns a raised to the power b.",
+  "inputDescription": "Integers `a` (-10 <= a <= 10) and `b` (0 <= b <= 9).",
+  "outputDescription": "a to the power b (anything to the power 0 is 1).",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(2, 9) -> 512\nsolve(3, 4) -> 81",
+  "tests": [
+   {
+    "input": [
+     2,
+     9
+    ],
+    "expected": 512
+   },
+   {
+    "input": [
+     3,
+     4
+    ],
+    "expected": 81
+   },
+   {
+    "input": [
+     5,
+     0
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     -2,
+     3
+    ],
+    "expected": -8
+   },
+   {
+    "input": [
+     10,
+     9
+    ],
+    "expected": 1000000000
+   },
+   {
+    "input": [
+     0,
+     0
+    ],
+    "expected": 1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int a, int b) {\n        int r = 1;\n        for (int i = 0; i < b; i++) r *= a;\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CLAMP FIELD",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n, lo, hi)` that returns n limited to the range [lo, hi]: lo if n is smaller, hi if n is larger, otherwise n.",
+  "inputDescription": "Integers `n`, `lo`, `hi` with lo <= hi.",
+  "outputDescription": "The clamped value.",
+  "functionName": "solve",
+  "params": "n, lo, hi",
+  "examples": "solve(5, 0, 10) -> 5\nsolve(-3, 0, 10) -> 0",
+  "tests": [
+   {
+    "input": [
+     5,
+     0,
+     10
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     -3,
+     0,
+     10
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     42,
+     0,
+     10
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     7,
+     7,
+     7
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     -20,
+     -10,
+     -5
+    ],
+    "expected": -10
+   },
+   {
+    "input": [
+     0,
+     -1,
+     1
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n, int lo, int hi) {\n        return Math.max(lo, Math.min(hi, n));\n    }\n}\n"
+ },
+ {
+  "title": "GATE // LEAP CYCLE",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(year)` that returns true for a leap year: divisible by 4, except years divisible by 100 that are not divisible by 400.",
+  "inputDescription": "An integer `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "year",
+  "examples": "solve(2024) -> true\nsolve(2023) -> false",
+  "tests": [
+   {
+    "input": [
+     2024
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     2023
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     1900
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     2000
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     2100
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     4
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int year) {\n        return year % 4 == 0 && (year % 100 != 0 || year % 400 == 0);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TIMER DISPLAY",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(seconds)` that formats a duration as \"M:SS\": whole minutes, a colon, then the seconds as two digits.",
+  "inputDescription": "An integer `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "A string such as \"2:05\".",
+  "functionName": "solve",
+  "params": "seconds",
+  "examples": "solve(125) -> \"2:05\"\nsolve(59) -> \"0:59\"",
+  "tests": [
+   {
+    "input": [
+     125
+    ],
+    "expected": "2:05"
+   },
+   {
+    "input": [
+     59
+    ],
+    "expected": "0:59"
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": "0:00"
+   },
+   {
+    "input": [
+     60
+    ],
+    "expected": "1:00"
+   },
+   {
+    "input": [
+     3599
+    ],
+    "expected": "59:59"
+   },
+   {
+    "input": [
+     100000
+    ],
+    "expected": "1666:40"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(int seconds) {\n        return (seconds / 60) + \":\" + String.format(\"%02d\", seconds % 60);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ARRAY PRODUCT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns the product of all numbers. The product of an empty array is 1.",
+  "inputDescription": "An array of integers `nums` (small values, the result fits in an int).",
+  "outputDescription": "The product.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3, 4]) -> 24\nsolve([]) -> 1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": 24
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      -2,
+      3
+     ]
+    ],
+    "expected": -6
+   },
+   {
+    "input": [
+     [
+      7,
+      0,
+      9
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -1,
+      -1,
+      -1
+     ]
+    ],
+    "expected": -1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int p = 1;\n        for (int x : nums) p *= x;\n        return p;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TARGET COUNT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums, k)` that returns how many times k appears in nums.",
+  "inputDescription": "An array `nums` (may be empty) and an integer `k`.",
+  "outputDescription": "The number of occurrences.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([1, 2, 1, 3, 1], 1) -> 3\nsolve([], 4) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      1,
+      3,
+      1
+     ],
+     1
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [],
+     4
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      5,
+      5
+     ],
+     6
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -1,
+      0,
+      -1
+     ],
+     -1
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      7
+     ],
+     7
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      2,
+      2
+     ],
+     2
+    ],
+    "expected": 4
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int k) {\n        int c = 0;\n        for (int x : nums) if (x == k) c++;\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // FIRST TRACE",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums, k)` that returns the index of the first occurrence of k in nums, or -1 if it is not there.",
+  "inputDescription": "An array `nums` (may be empty) and an integer `k`.",
+  "outputDescription": "An index or -1.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([4, 8, 15, 16], 15) -> 2\nsolve([1, 2, 3], 9) -> -1",
+  "tests": [
+   {
+    "input": [
+     [
+      4,
+      8,
+      15,
+      16
+     ],
+     15
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ],
+     9
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [],
+     1
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [
+      7,
+      7,
+      7
+     ],
+     7
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      3,
+      -2,
+      -2
+     ],
+     -2
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      0
+     ],
+     0
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int k) {\n        for (int i = 0; i < nums.length; i++) if (nums[i] == k) return i;\n        return -1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ZERO DETECT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns true if the array contains a zero.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 0, 2]) -> true\nsolve([1, 2, 3]) -> false",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      0,
+      2
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      0
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      -1,
+      -2
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      5,
+      6,
+      0
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int[] nums) {\n        for (int x : nums) if (x == 0) return true;\n        return false;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SIGNAL SPREAD",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns the difference between the largest and the smallest number.",
+  "inputDescription": "A non-empty array of integers `nums`.",
+  "outputDescription": "max - min.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([3, 9, 1, 7]) -> 8\nsolve([5]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      3,
+      9,
+      1,
+      7
+     ]
+    ],
+    "expected": 8
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -4,
+      4
+     ]
+    ],
+    "expected": 8
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -10,
+      -3,
+      -7
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      0,
+      100,
+      50
+     ]
+    ],
+    "expected": 100
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int lo = nums[0], hi = nums[0];\n        for (int x : nums) { lo = Math.min(lo, x); hi = Math.max(hi, x); }\n        return hi - lo;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // EVEN FILTER",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns only the even numbers, in their original order.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The array of even numbers.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3, 4, 5, 6]) -> [2,4,6]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    ],
+    "expected": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      0,
+      -2,
+      -3
+     ]
+    ],
+    "expected": [
+     0,
+     -2
+    ]
+   },
+   {
+    "input": [
+     [
+      8
+     ]
+    ],
+    "expected": [
+     8
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      7,
+      2
+     ]
+    ],
+    "expected": [
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        return java.util.Arrays.stream(nums).filter(x -> x % 2 == 0).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // POSITIVE SUM",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns the sum of the positive numbers only.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The sum of numbers greater than 0.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, -2, 3, -4, 5]) -> 9\nsolve([]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      -2,
+      3,
+      -4,
+      5
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -1,
+      -2
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      7
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      10
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     [
+      100,
+      -100,
+      1
+     ]
+    ],
+    "expected": 101
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int s = 0;\n        for (int x : nums) if (x > 0) s += x;\n        return s;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DOUBLE POWER",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns a new array where every number is doubled.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The array of doubled values.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3]) -> [2,4,6]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      -4,
+      0
+     ]
+    ],
+    "expected": [
+     -8,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      50
+     ]
+    ],
+    "expected": [
+     100
+    ]
+   },
+   {
+    "input": [
+     [
+      7,
+      7
+     ]
+    ],
+    "expected": [
+     14,
+     14
+    ]
+   },
+   {
+    "input": [
+     [
+      -1,
+      1,
+      -1
+     ]
+    ],
+    "expected": [
+     -2,
+     2,
+     -2
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        int[] r = new int[nums.length];\n        for (int i = 0; i < nums.length; i++) r[i] = nums[i] * 2;\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BOOKENDS",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns an array with the first and the last element of nums.",
+  "inputDescription": "A non-empty array of integers `nums`.",
+  "outputDescription": "An array [first, last].",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3]) -> [1,3]\nsolve([9]) -> [9,9]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     1,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      9
+     ]
+    ],
+    "expected": [
+     9,
+     9
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      -4
+     ]
+    ],
+    "expected": [
+     4,
+     -4
+    ]
+   },
+   {
+    "input": [
+     [
+      0,
+      5,
+      5,
+      0
+     ]
+    ],
+    "expected": [
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      -3,
+      8,
+      1
+     ]
+    ],
+    "expected": [
+     -3,
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      6,
+      6
+     ]
+    ],
+    "expected": [
+     6,
+     6
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        return new int[]{nums[0], nums[nums.length - 1]};\n    }\n}\n"
+ },
+ {
+  "title": "GATE // UNIFORM CHECK",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns true if all numbers in the array are equal. An empty array counts as equal.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([3, 3, 3]) -> true\nsolve([3, 3, 4]) -> false",
+  "tests": [
+   {
+    "input": [
+     [
+      3,
+      3,
+      3
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      3,
+      3,
+      4
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      -2,
+      -2
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int[] nums) {\n        for (int x : nums) if (x != nums[0]) return false;\n        return true;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ABOVE THRESHOLD",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums, k)` that returns how many numbers are strictly greater than k.",
+  "inputDescription": "An array `nums` (may be empty) and an integer `k`.",
+  "outputDescription": "The count.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([1, 5, 8, 3], 4) -> 2\nsolve([], 0) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      5,
+      8,
+      3
+     ],
+     4
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      1,
+      2
+     ],
+     5
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      5,
+      5,
+      6
+     ],
+     5
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      -1,
+      -2,
+      0
+     ],
+     -2
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      10,
+      20,
+      30
+     ],
+     -100
+    ],
+    "expected": 3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int k) {\n        int c = 0;\n        for (int x : nums) if (x > k) c++;\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PEAK INDEX",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns the index of the largest number. If it appears several times, return the first index.",
+  "inputDescription": "A non-empty array of integers `nums`.",
+  "outputDescription": "An index.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([3, 9, 2]) -> 1\nsolve([7]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      3,
+      9,
+      2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      7
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      1,
+      5,
+      5
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      -3,
+      -1,
+      -2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      4,
+      2,
+      8,
+      8,
+      1
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int best = 0;\n        for (int i = 1; i < nums.length; i++) if (nums[i] > nums[best]) best = i;\n        return best;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CHAR COUNT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s, c)` that returns how many times the one-letter string c appears in s.",
+  "inputDescription": "A string `s` (may be empty) and a one-character string `c`.",
+  "outputDescription": "The number of occurrences.",
+  "functionName": "solve",
+  "params": "s, c",
+  "examples": "solve(\"banana\", \"a\") -> 3\nsolve(\"hello\", \"z\") -> 0",
+  "tests": [
+   {
+    "input": [
+     "banana",
+     "a"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "hello",
+     "z"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "",
+     "x"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "aaaa",
+     "a"
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     "Neon",
+     "n"
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     "a b c",
+     " "
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s, String c) {\n        int n = 0;\n        for (char ch : s.toCharArray()) if (ch == c.charAt(0)) n++;\n        return n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PREFIX LOCK",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s, prefix)` that returns true if s starts with prefix.",
+  "inputDescription": "Strings `s` and `prefix` (either may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "s, prefix",
+  "examples": "solve(\"pixelcode\", \"pixel\") -> true\nsolve(\"pixelcode\", \"code\") -> false",
+  "tests": [
+   {
+    "input": [
+     "pixelcode",
+     "pixel"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "pixelcode",
+     "code"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "abc",
+     ""
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "",
+     "a"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "Gate",
+     "gate"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "same",
+     "same"
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String s, String prefix) {\n        return s.startsWith(prefix);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ECHO LOOP",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s, n)` that returns s repeated n times.",
+  "inputDescription": "A string `s` and an integer `n` (0 <= n <= 20).",
+  "outputDescription": "The repeated string.",
+  "functionName": "solve",
+  "params": "s, n",
+  "examples": "solve(\"ab\", 3) -> \"ababab\"\nsolve(\"x\", 1) -> \"x\"",
+  "tests": [
+   {
+    "input": [
+     "ab",
+     3
+    ],
+    "expected": "ababab"
+   },
+   {
+    "input": [
+     "x",
+     1
+    ],
+    "expected": "x"
+   },
+   {
+    "input": [
+     "hi",
+     0
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "",
+     5
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "-",
+     10
+    ],
+    "expected": "----------"
+   },
+   {
+    "input": [
+     "go ",
+     2
+    ],
+    "expected": "go go "
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s, int n) {\n        return s.repeat(n);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SPACE PURGE",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that removes every space character from s.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The string without spaces.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"a b c\") -> \"abc\"\nsolve(\"  lead and trail  \") -> \"leadandtrail\"",
+  "tests": [
+   {
+    "input": [
+     "a b c"
+    ],
+    "expected": "abc"
+   },
+   {
+    "input": [
+     "  lead and trail  "
+    ],
+    "expected": "leadandtrail"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "nospace"
+    ],
+    "expected": "nospace"
+   },
+   {
+    "input": [
+     "   "
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "x  y"
+    ],
+    "expected": "xy"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        return s.replace(\" \", \"\");\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CONSONANT SCAN",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that counts the letters that are not vowels (a, e, i, o, u in any case). Digits, spaces and symbols are not counted.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The number of consonants.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"hello\") -> 3\nsolve(\"AEIOU\") -> 0",
+  "tests": [
+   {
+    "input": [
+     "hello"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "AEIOU"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "Rhythm 42!"
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     "xyz"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "Code Gate"
+    ],
+    "expected": 4
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s) {\n        int n = 0;\n        for (char ch : s.toLowerCase().toCharArray())\n            if (ch >= 'a' && ch <= 'z' && \"aeiou\".indexOf(ch) < 0) n++;\n        return n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DIGIT SCAN",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that counts the digit characters 0-9 in s.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The number of digits.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"a1b2c3\") -> 3\nsolve(\"no digits\") -> 0",
+  "tests": [
+   {
+    "input": [
+     "a1b2c3"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "no digits"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "2026"
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     "R2-D2"
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     "0.5%"
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s) {\n        int n = 0;\n        for (char ch : s.toCharArray()) if (ch >= '0' && ch <= '9') n++;\n        return n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CAPITAL SCAN",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that counts the uppercase letters A-Z in s.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The number of uppercase letters.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"Hello World\") -> 2\nsolve(\"lower\") -> 0",
+  "tests": [
+   {
+    "input": [
+     "Hello World"
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     "lower"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "ABC"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "PixelCode Arena"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "x1Y2z3"
+    ],
+    "expected": 1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s) {\n        int n = 0;\n        for (char ch : s.toCharArray()) if (ch >= 'A' && ch <= 'Z') n++;\n        return n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // WORD LINK",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(words)` that joins the words into one string with a dash between them.",
+  "inputDescription": "An array of strings `words` (may be empty).",
+  "outputDescription": "The joined string (empty for no words).",
+  "functionName": "solve",
+  "params": "words",
+  "examples": "solve([\"neon\", \"gate\"]) -> \"neon-gate\"\nsolve([\"solo\"]) -> \"solo\"",
+  "tests": [
+   {
+    "input": [
+     [
+      "neon",
+      "gate"
+     ]
+    ],
+    "expected": "neon-gate"
+   },
+   {
+    "input": [
+     [
+      "solo"
+     ]
+    ],
+    "expected": "solo"
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     [
+      "a",
+      "b",
+      "c"
+     ]
+    ],
+    "expected": "a-b-c"
+   },
+   {
+    "input": [
+     [
+      "",
+      "x"
+     ]
+    ],
+    "expected": "-x"
+   },
+   {
+    "input": [
+     [
+      "one",
+      "two",
+      "three"
+     ]
+    ],
+    "expected": "one-two-three"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String[] words) {\n        return String.join(\"-\", words);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // LONG WORD",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(words)` that returns the length of the longest word, or 0 if there are none.",
+  "inputDescription": "An array of strings `words` (may be empty).",
+  "outputDescription": "The greatest length.",
+  "functionName": "solve",
+  "params": "words",
+  "examples": "solve([\"a\", \"abc\", \"ab\"]) -> 3\nsolve([]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      "a",
+      "abc",
+      "ab"
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      "pixel"
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      "same",
+      "size"
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      "x",
+      "longest",
+      "mid"
+     ]
+    ],
+    "expected": 7
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String[] words) {\n        int m = 0;\n        for (String w : words) m = Math.max(m, w.length());\n        return m;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // INITIALS",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(text)` that returns the first letter of every word, in uppercase. Words are separated by single spaces.",
+  "inputDescription": "A string `text` of one or more words.",
+  "outputDescription": "The initials, e.g. \"NGC\".",
+  "functionName": "solve",
+  "params": "text",
+  "examples": "solve(\"neon gate code\") -> \"NGC\"\nsolve(\"pixel\") -> \"P\"",
+  "tests": [
+   {
+    "input": [
+     "neon gate code"
+    ],
+    "expected": "NGC"
+   },
+   {
+    "input": [
+     "pixel"
+    ],
+    "expected": "P"
+   },
+   {
+    "input": [
+     "Hello World"
+    ],
+    "expected": "HW"
+   },
+   {
+    "input": [
+     "a b c d"
+    ],
+    "expected": "ABCD"
+   },
+   {
+    "input": [
+     "java Is fun"
+    ],
+    "expected": "JIF"
+   },
+   {
+    "input": [
+     "x"
+    ],
+    "expected": "X"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String text) {\n        StringBuilder sb = new StringBuilder();\n        for (String w : text.split(\" \")) sb.append(Character.toUpperCase(w.charAt(0)));\n        return sb.toString();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CORE CHAR",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that returns the middle character of s, or the middle two characters if the length is even.",
+  "inputDescription": "A non-empty string `s`.",
+  "outputDescription": "One or two characters.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"abc\") -> \"b\"\nsolve(\"abcd\") -> \"bc\"",
+  "tests": [
+   {
+    "input": [
+     "abc"
+    ],
+    "expected": "b"
+   },
+   {
+    "input": [
+     "abcd"
+    ],
+    "expected": "bc"
+   },
+   {
+    "input": [
+     "x"
+    ],
+    "expected": "x"
+   },
+   {
+    "input": [
+     "ab"
+    ],
+    "expected": "ab"
+   },
+   {
+    "input": [
+     "pixel"
+    ],
+    "expected": "x"
+   },
+   {
+    "input": [
+     "arenas"
+    ],
+    "expected": "en"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        int n = s.length();\n        return n % 2 == 1 ? s.substring(n / 2, n / 2 + 1) : s.substring(n / 2 - 1, n / 2 + 1);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // END SWAP",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that swaps the first and the last character of s. Strings shorter than 2 stay the same.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The string with its ends swapped.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"code\") -> \"eodc\"\nsolve(\"ab\") -> \"ba\"",
+  "tests": [
+   {
+    "input": [
+     "code"
+    ],
+    "expected": "eodc"
+   },
+   {
+    "input": [
+     "ab"
+    ],
+    "expected": "ba"
+   },
+   {
+    "input": [
+     "x"
+    ],
+    "expected": "x"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "gate"
+    ],
+    "expected": "eatg"
+   },
+   {
+    "input": [
+     "level"
+    ],
+    "expected": "level"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        if (s.length() < 2) return s;\n        int n = s.length();\n        return s.charAt(n - 1) + s.substring(1, n - 1) + s.charAt(0);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DOUBLE TAP",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(s)` that doubles every character: \"abc\" becomes \"aabbcc\".",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The string with every character doubled.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"abc\") -> \"aabbcc\"\nsolve(\"\") -> \"\"",
+  "tests": [
+   {
+    "input": [
+     "abc"
+    ],
+    "expected": "aabbcc"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "x"
+    ],
+    "expected": "xx"
+   },
+   {
+    "input": [
+     "hi!"
+    ],
+    "expected": "hhii!!"
+   },
+   {
+    "input": [
+     "a b"
+    ],
+    "expected": "aa  bb"
+   },
+   {
+    "input": [
+     "12"
+    ],
+    "expected": "1122"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        StringBuilder sb = new StringBuilder();\n        for (char ch : s.toCharArray()) sb.append(ch).append(ch);\n        return sb.toString();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ODD SUM",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(nums)` that returns the sum of the odd numbers.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The sum of odd numbers.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3, 4, 5]) -> 9\nsolve([]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      2,
+      4
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -3,
+      -2,
+      7
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      9
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "expected": 3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int s = 0;\n        for (int x : nums) if (x % 2 != 0) s += x;\n        return s;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // MULTIPLE RADAR",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n, k)` that counts the numbers from 1 to n that are divisible by k.",
+  "inputDescription": "Integers `n` (0 <= n <= 100000) and `k` (1 <= k <= 1000).",
+  "outputDescription": "The count.",
+  "functionName": "solve",
+  "params": "n, k",
+  "examples": "solve(10, 3) -> 3\nsolve(10, 1) -> 10",
+  "tests": [
+   {
+    "input": [
+     10,
+     3
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     10,
+     1
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     0,
+     5
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     5,
+     7
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     100,
+     10
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     100000,
+     999
+    ],
+    "expected": 100
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n, int k) {\n        return n / k;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DIGIT PRODUCT",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns the product of the digits of n.",
+  "inputDescription": "An integer `n` (0 <= n <= 100000000).",
+  "outputDescription": "The product of all digits.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(123) -> 6\nsolve(0) -> 0",
+  "tests": [
+   {
+    "input": [
+     123
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     7
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     105
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     999
+    ],
+    "expected": 729
+   },
+   {
+    "input": [
+     11111111
+    ],
+    "expected": 1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int p = 1;\n        for (char ch : String.valueOf(n).toCharArray()) p *= ch - '0';\n        return p;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // COIN STACK",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns the smallest number of coins worth 5 and 1 that add up to n.",
+  "inputDescription": "An integer `n` (0 <= n <= 100000).",
+  "outputDescription": "The number of coins.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(12) -> 4\nsolve(5) -> 1",
+  "tests": [
+   {
+    "input": [
+     12
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     5
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     4
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     23
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     100000
+    ],
+    "expected": 20000
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        return n / 5 + n % 5;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CLOCK FACE",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(h)` that converts an hour from the 24-hour clock (0-23) to the 12-hour clock (1-12).",
+  "inputDescription": "An integer `h` (0 <= h <= 23).",
+  "outputDescription": "The hour from 1 to 12.",
+  "functionName": "solve",
+  "params": "h",
+  "examples": "solve(0) -> 12\nsolve(13) -> 1",
+  "tests": [
+   {
+    "input": [
+     0
+    ],
+    "expected": 12
+   },
+   {
+    "input": [
+     13
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     12
+    ],
+    "expected": 12
+   },
+   {
+    "input": [
+     9
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     23
+    ],
+    "expected": 11
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int h) {\n        return h % 12 == 0 ? 12 : h % 12;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // GRADE SCANNER",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(score)` that returns \"A\" for 90 and above, \"B\" for 80-89, \"C\" for 70-79, \"D\" for 60-69 and \"F\" below 60.",
+  "inputDescription": "An integer `score` (0 <= score <= 100).",
+  "outputDescription": "A letter grade.",
+  "functionName": "solve",
+  "params": "score",
+  "examples": "solve(95) -> \"A\"\nsolve(80) -> \"B\"",
+  "tests": [
+   {
+    "input": [
+     95
+    ],
+    "expected": "A"
+   },
+   {
+    "input": [
+     80
+    ],
+    "expected": "B"
+   },
+   {
+    "input": [
+     79
+    ],
+    "expected": "C"
+   },
+   {
+    "input": [
+     60
+    ],
+    "expected": "D"
+   },
+   {
+    "input": [
+     59
+    ],
+    "expected": "F"
+   },
+   {
+    "input": [
+     100
+    ],
+    "expected": "A"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(int score) {\n        if (score >= 90) return \"A\";\n        if (score >= 80) return \"B\";\n        if (score >= 70) return \"C\";\n        if (score >= 60) return \"D\";\n        return \"F\";\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TRIANGLE FRAME",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(a, b, c)` that returns true if sides a, b and c can form a triangle: each side is shorter than the sum of the other two.",
+  "inputDescription": "Three positive integers `a`, `b`, `c` (up to 10000).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "a, b, c",
+  "examples": "solve(3, 4, 5) -> true\nsolve(1, 2, 3) -> false",
+  "tests": [
+   {
+    "input": [
+     3,
+     4,
+     5
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     1,
+     2,
+     3
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     5,
+     5,
+     5
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     10,
+     1,
+     1
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     2,
+     3,
+     4
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     7,
+     2,
+     4
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int a, int b, int c) {\n        return a + b > c && a + c > b && b + c > a;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ARRAY MATCH",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(a, b)` that returns true if both arrays have the same length and the same numbers in the same order.",
+  "inputDescription": "Two arrays of integers `a` and `b` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve([1, 2, 3], [1, 2, 3]) -> true\nsolve([1, 2], [2, 1]) -> false",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [],
+     []
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      -5,
+      0
+     ],
+     [
+      -5,
+      0
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int[] a, int[] b) {\n        return java.util.Arrays.equals(a, b);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ZERO TAIL",
+  "difficulty": "EASY",
+  "description": "Write a method `solve(n)` that returns how many zeros n ends with.",
+  "inputDescription": "A positive integer `n` (1 <= n <= 1000000000).",
+  "outputDescription": "The number of trailing zeros.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(1200) -> 2\nsolve(7) -> 0",
+  "tests": [
+   {
+    "input": [
+     1200
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     7
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     1000000000
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     101
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     50500
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int c = 0;\n        while (n % 10 == 0) { c++; n /= 10; }\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // MERGE LINE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that merges two sorted arrays into one sorted array.",
+  "inputDescription": "Two arrays `a` and `b`, each sorted in ascending order (may be empty).",
+  "outputDescription": "One sorted array with all the numbers.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve([1, 4, 7], [2, 3, 9]) -> [1,2,3,4,7,9]\nsolve([], [1, 2]) -> [1,2]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      4,
+      7
+     ],
+     [
+      2,
+      3,
+      9
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     9
+    ]
+   },
+   {
+    "input": [
+     [],
+     [
+      1,
+      2
+     ]
+    ],
+    "expected": [
+     1,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      5
+     ],
+     []
+    ],
+    "expected": [
+     5
+    ]
+   },
+   {
+    "input": [
+     [],
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      1,
+      1
+     ],
+     [
+      1
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      -5,
+      0,
+      5
+     ],
+     [
+      -6,
+      6
+     ]
+    ],
+    "expected": [
+     -6,
+     -5,
+     0,
+     5,
+     6
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] a, int[] b) {\n        int[] r = new int[a.length + b.length];\n        int i = 0, j = 0, k = 0;\n        while (i < a.length && j < b.length) r[k++] = a[i] <= b[j] ? a[i++] : b[j++];\n        while (i < a.length) r[k++] = a[i++];\n        while (j < b.length) r[k++] = b[j++];\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ZERO SHIFT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that moves all zeros to the end, keeping the other numbers in their order.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The rearranged array.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([0, 1, 0, 3, 12]) -> [1,3,12,0,0]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      0,
+      1,
+      0,
+      3,
+      12
+     ]
+    ],
+    "expected": [
+     1,
+     3,
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      0,
+      0
+     ]
+    ],
+    "expected": [
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      2
+     ]
+    ],
+    "expected": [
+     1,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      0,
+      -1,
+      0,
+      -2
+     ]
+    ],
+    "expected": [
+     -1,
+     -2,
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      0
+     ]
+    ],
+    "expected": [
+     4,
+     0
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        int[] r = new int[nums.length];\n        int k = 0;\n        for (int x : nums) if (x != 0) r[k++] = x;\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // RUNNING TOTAL",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns the running sums: element i is nums[0] + ... + nums[i].",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The array of running sums.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3, 4]) -> [1,3,6,10]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": [
+     1,
+     3,
+     6,
+     10
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": [
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      -3,
+      3
+     ]
+    ],
+    "expected": [
+     3,
+     0,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "expected": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      -1,
+      -2,
+      -3
+     ]
+    ],
+    "expected": [
+     -1,
+     -3,
+     -6
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        int[] r = new int[nums.length];\n        int s = 0;\n        for (int i = 0; i < nums.length; i++) { s += nums[i]; r[i] = s; }\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BINARY PROBE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums, target)` that returns the index of target in a sorted array without duplicates, or -1. Try binary search.",
+  "inputDescription": "A sorted array `nums` of distinct integers (may be empty) and an integer `target`.",
+  "outputDescription": "An index or -1.",
+  "functionName": "solve",
+  "params": "nums, target",
+  "examples": "solve([1, 3, 5, 7, 9], 7) -> 3\nsolve([1, 3, 5], 4) -> -1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     7
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      5
+     ],
+     4
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [],
+     1
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [
+      2
+     ],
+     2
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -9,
+      -4,
+      0,
+      8
+     ],
+     -9
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+     ],
+     60
+    ],
+    "expected": 5
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int target) {\n        int lo = 0, hi = nums.length - 1;\n        while (lo <= hi) {\n            int mid = (lo + hi) >>> 1;\n            if (nums[mid] == target) return mid;\n            if (nums[mid] < target) lo = mid + 1; else hi = mid - 1;\n        }\n        return -1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // INSERT SLOT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums, target)` that returns the index where target is in a sorted array, or where it would be inserted to keep it sorted.",
+  "inputDescription": "A sorted array `nums` of distinct integers (may be empty) and an integer `target`.",
+  "outputDescription": "An index from 0 to the array length.",
+  "functionName": "solve",
+  "params": "nums, target",
+  "examples": "solve([1, 3, 5, 6], 5) -> 2\nsolve([1, 3, 5, 6], 2) -> 1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      6
+     ],
+     5
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      6
+     ],
+     2
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      6
+     ],
+     7
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      6
+     ],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [],
+     4
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -3,
+      0
+     ],
+     -1
+    ],
+    "expected": 1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int target) {\n        int lo = 0, hi = nums.length;\n        while (lo < hi) {\n            int mid = (lo + hi) >>> 1;\n            if (nums[mid] < target) lo = mid + 1; else hi = mid;\n        }\n        return lo;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PAIR COUNTER",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums, k)` that counts the pairs of positions i < j with nums[i] + nums[j] == k.",
+  "inputDescription": "An array `nums` (length up to 1000) and an integer `k`.",
+  "outputDescription": "The number of pairs.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([1, 5, 7, -1], 6) -> 2\nsolve([1, 1, 1, 1], 2) -> 6",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      5,
+      7,
+      -1
+     ],
+     6
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     2
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     [],
+     3
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      3
+     ],
+     6
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      2,
+      4,
+      3,
+      3
+     ],
+     6
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      0
+     ],
+     1
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int k) {\n        java.util.Map<Integer, Integer> seen = new java.util.HashMap<>();\n        int c = 0;\n        for (int x : nums) {\n            c += seen.getOrDefault(k - x, 0);\n            seen.merge(x, 1, Integer::sum);\n        }\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // LONE SIGNAL",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(s)` that returns the index of the first character that appears only once in s, or -1.",
+  "inputDescription": "A string `s` of lowercase letters (may be empty).",
+  "outputDescription": "An index or -1.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"leetgate\") -> 0\nsolve(\"aabb\") -> -1",
+  "tests": [
+   {
+    "input": [
+     "leetgate"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "aabb"
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     "z"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "abcabd"
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     "xxyzz"
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s) {\n        int[] c = new int[128];\n        for (char ch : s.toCharArray()) c[ch]++;\n        for (int i = 0; i < s.length(); i++) if (c[s.charAt(i)] == 1) return i;\n        return -1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SHAPE CIPHER",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that returns true if a can be turned into b by replacing letters consistently: each letter always maps to the same letter and no two letters map to the same one.",
+  "inputDescription": "Two strings `a` and `b` of lowercase letters.",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(\"egg\", \"add\") -> true\nsolve(\"foo\", \"bar\") -> false",
+  "tests": [
+   {
+    "input": [
+     "egg",
+     "add"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "foo",
+     "bar"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "paper",
+     "title"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "ab",
+     "aa"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "",
+     ""
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "abc",
+     "ab"
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String a, String b) {\n        if (a.length() != b.length()) return false;\n        int[] m1 = new int[128], m2 = new int[128];\n        for (int i = 0; i < a.length(); i++) {\n            char x = a.charAt(i), y = b.charAt(i);\n            if (m1[x] != m2[y]) return false;\n            m1[x] = i + 1;\n            m2[y] = i + 1;\n        }\n        return true;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PATTERN LOCK",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(pattern, words)` that returns true if the words follow the pattern: each letter stands for one word, and different letters stand for different words.",
+  "inputDescription": "A string `pattern` of lowercase letters and an array of strings `words`.",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "pattern, words",
+  "examples": "solve(\"abba\", [\"dog\", \"cat\", \"cat\", \"dog\"]) -> true\nsolve(\"abba\", [\"dog\", \"cat\", \"cat\", \"fish\"]) -> false",
+  "tests": [
+   {
+    "input": [
+     "abba",
+     [
+      "dog",
+      "cat",
+      "cat",
+      "dog"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "abba",
+     [
+      "dog",
+      "cat",
+      "cat",
+      "fish"
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "aaaa",
+     [
+      "dog",
+      "cat",
+      "cat",
+      "dog"
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "ab",
+     [
+      "x",
+      "x"
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "a",
+     [
+      "solo"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "abc",
+     [
+      "a",
+      "b"
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String pattern, String[] words) {\n        if (pattern.length() != words.length) return false;\n        java.util.Map<Character, String> a = new java.util.HashMap<>();\n        java.util.Map<String, Character> b = new java.util.HashMap<>();\n        for (int i = 0; i < words.length; i++) {\n            char c = pattern.charAt(i);\n            String w = words[i];\n            if (!w.equals(a.getOrDefault(c, w)) || c != b.getOrDefault(w, c)) return false;\n            a.put(c, w);\n            b.put(w, c);\n        }\n        return true;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // VOWEL SWAP",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(s)` that reverses the order of the vowels (a, e, i, o, u in any case) in s and leaves every other character in place.",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "The string with its vowels reversed.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"hello\") -> \"holle\"\nsolve(\"pixelcode\") -> \"pexolcedi\"",
+  "tests": [
+   {
+    "input": [
+     "hello"
+    ],
+    "expected": "holle"
+   },
+   {
+    "input": [
+     "pixelcode"
+    ],
+    "expected": "pexolcedi"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "xyz"
+    ],
+    "expected": "xyz"
+   },
+   {
+    "input": [
+     "AbEcI"
+    ],
+    "expected": "IbEcA"
+   },
+   {
+    "input": [
+     "aa"
+    ],
+    "expected": "aa"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        char[] c = s.toCharArray();\n        String v = \"aeiouAEIOU\";\n        int i = 0, j = c.length - 1;\n        while (i < j) {\n            if (v.indexOf(c[i]) < 0) i++;\n            else if (v.indexOf(c[j]) < 0) j--;\n            else { char t = c[i]; c[i++] = c[j]; c[j--] = t; }\n        }\n        return new String(c);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // WORD REVERSE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(text)` that reverses the order of the words. Words are separated by single spaces.",
+  "inputDescription": "A string `text` of one or more words.",
+  "outputDescription": "The words in reverse order, separated by single spaces.",
+  "functionName": "solve",
+  "params": "text",
+  "examples": "solve(\"the sky is blue\") -> \"blue is sky the\"\nsolve(\"solo\") -> \"solo\"",
+  "tests": [
+   {
+    "input": [
+     "the sky is blue"
+    ],
+    "expected": "blue is sky the"
+   },
+   {
+    "input": [
+     "solo"
+    ],
+    "expected": "solo"
+   },
+   {
+    "input": [
+     "a b"
+    ],
+    "expected": "b a"
+   },
+   {
+    "input": [
+     "neon gate code"
+    ],
+    "expected": "code gate neon"
+   },
+   {
+    "input": [
+     "1 2 3 4"
+    ],
+    "expected": "4 3 2 1"
+   },
+   {
+    "input": [
+     "Hello World"
+    ],
+    "expected": "World Hello"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String text) {\n        String[] w = text.split(\" \");\n        StringBuilder sb = new StringBuilder();\n        for (int i = w.length - 1; i >= 0; i--) sb.append(w[i]).append(i > 0 ? \" \" : \"\");\n        return sb.toString();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DISTINCT COUNT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns how many different values the array contains.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The number of distinct values.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 2, 3, 3, 3]) -> 3\nsolve([]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      2,
+      3,
+      3,
+      3
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      7
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      -1,
+      1,
+      -1
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      5,
+      4,
+      3,
+      2,
+      1
+     ]
+    ],
+    "expected": 5
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        return (int) java.util.Arrays.stream(nums).distinct().count();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // OVERLAP",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that returns the numbers present in both arrays, each only once, sorted in ascending order.",
+  "inputDescription": "Two arrays of integers `a` and `b` (may be empty).",
+  "outputDescription": "A sorted array without duplicates.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve([1, 2, 2, 1], [2, 2]) -> [2]\nsolve([4, 9, 5], [9, 4, 9, 8, 4]) -> [4,9]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "expected": [
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      9,
+      5
+     ],
+     [
+      9,
+      4,
+      9,
+      8,
+      4
+     ]
+    ],
+    "expected": [
+     4,
+     9
+    ]
+   },
+   {
+    "input": [
+     [],
+     [
+      1
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      -1
+     ]
+    ],
+    "expected": [
+     -1,
+     0,
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      7
+     ],
+     [
+      7
+     ]
+    ],
+    "expected": [
+     7
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] a, int[] b) {\n        java.util.Set<Integer> s = new java.util.HashSet<>();\n        for (int x : a) s.add(x);\n        java.util.TreeSet<Integer> r = new java.util.TreeSet<>();\n        for (int x : b) if (s.contains(x)) r.add(x);\n        return r.stream().mapToInt(Integer::intValue).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // EXCLUSIVE SET",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that returns the numbers that are in exactly one of the two arrays, each only once, sorted in ascending order.",
+  "inputDescription": "Two arrays of integers `a` and `b` (may be empty).",
+  "outputDescription": "A sorted array without duplicates.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve([1, 2, 3], [2, 3, 4]) -> [1,4]\nsolve([], [5, 5]) -> [5]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": [
+     1,
+     4
+    ]
+   },
+   {
+    "input": [
+     [],
+     [
+      5,
+      5
+     ]
+    ],
+    "expected": [
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      1
+     ],
+     [
+      1
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [],
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      -2,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "expected": [
+     -2,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      9,
+      8
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "expected": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] a, int[] b) {\n        java.util.Set<Integer> x = new java.util.HashSet<>(), y = new java.util.HashSet<>();\n        for (int v : a) x.add(v);\n        for (int v : b) y.add(v);\n        java.util.TreeSet<Integer> r = new java.util.TreeSet<>();\n        for (int v : x) if (!y.contains(v)) r.add(v);\n        for (int v : y) if (!x.contains(v)) r.add(v);\n        return r.stream().mapToInt(Integer::intValue).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ROTATION CHECK",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that returns true if b can be made by rotating a: moving some characters from the front of a to its end.",
+  "inputDescription": "Two strings `a` and `b` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(\"abcde\", \"cdeab\") -> true\nsolve(\"abcde\", \"abced\") -> false",
+  "tests": [
+   {
+    "input": [
+     "abcde",
+     "cdeab"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "abcde",
+     "abced"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "",
+     ""
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "aa",
+     "aa"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "gate",
+     "egat"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "ab",
+     "abc"
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String a, String b) {\n        return a.length() == b.length() && (a + a).contains(b);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // MOUNTAIN RIDGE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns true if the array strictly rises to a single peak and then strictly falls. The peak cannot be the first or the last element.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([0, 3, 2, 1]) -> true\nsolve([3, 5, 5]) -> false",
+  "tests": [
+   {
+    "input": [
+     [
+      0,
+      3,
+      2,
+      1
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      3,
+      5,
+      5
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      2,
+      1
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     [
+      1,
+      4,
+      7,
+      3,
+      2
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      2,
+      4
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int[] nums) {\n        int i = 0, n = nums.length;\n        while (i + 1 < n && nums[i] < nums[i + 1]) i++;\n        if (i == 0 || i == n - 1) return false;\n        while (i + 1 < n && nums[i] > nums[i + 1]) i++;\n        return i == n - 1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ONE WAY",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns true if the array never goes down, or never goes up (equal neighbours are allowed).",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 2, 3]) -> true\nsolve([6, 5, 4, 4]) -> true",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      2,
+      3
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      6,
+      5,
+      4,
+      4
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      2
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int[] nums) {\n        boolean up = true, down = true;\n        for (int i = 1; i < nums.length; i++) {\n            if (nums[i] < nums[i - 1]) up = false;\n            if (nums[i] > nums[i - 1]) down = false;\n        }\n        return up || down;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // GRID TOTAL",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(grid)` that returns the sum of all numbers in the grid.",
+  "inputDescription": "A grid `grid` (rows may have different lengths, some may be empty).",
+  "outputDescription": "The total.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 2], [3, 4]]) -> 10\nsolve([[5]]) -> 5",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     [
+      [
+       5
+      ]
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       -1
+      ],
+      [
+       2,
+       -2
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [],
+      [
+       4
+      ]
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       10
+      ],
+      [
+       20
+      ],
+      [
+       30
+      ]
+     ]
+    ],
+    "expected": 60
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int s = 0;\n        for (int[] row : grid) for (int x : row) s += x;\n        return s;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ROW PEAKS",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(grid)` that returns the largest number of every row.",
+  "inputDescription": "A grid `grid` with non-empty rows.",
+  "outputDescription": "An array with the maximum of each row.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 5, 3], [9, 2, 4]]) -> [5,9]\nsolve([[7]]) -> [7]",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       5,
+       3
+      ],
+      [
+       9,
+       2,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     5,
+     9
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       7
+      ]
+     ]
+    ],
+    "expected": [
+     7
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       -1,
+       -5
+      ],
+      [
+       -3,
+       -2
+      ]
+     ]
+    ],
+    "expected": [
+     -1,
+     -2
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       4,
+       4
+      ],
+      [
+       0,
+       9,
+       1
+      ]
+     ]
+    ],
+    "expected": [
+     4,
+     9
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": [
+     0
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[][] grid) {\n        int[] r = new int[grid.length];\n        for (int i = 0; i < grid.length; i++) r[i] = java.util.Arrays.stream(grid[i]).max().getAsInt();\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TRANSPOSE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(grid)` that returns the transpose of the grid: rows become columns.",
+  "inputDescription": "A rectangular grid `grid` with at least one row and one column.",
+  "outputDescription": "The transposed grid.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 2, 3], [4, 5, 6]]) -> [[1,4],[2,5],[3,6]]\nsolve([[1]]) -> [[1]]",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       5,
+       -5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      5
+     ],
+     [
+      -5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      0,
+      2
+     ]
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[][] solve(int[][] grid) {\n        int r = grid.length, c = grid[0].length;\n        int[][] t = new int[c][r];\n        for (int i = 0; i < r; i++) for (int j = 0; j < c; j++) t[j][i] = grid[i][j];\n        return t;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BORDER SUM",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(grid)` that returns the sum of the numbers on the outer border of the grid (each cell counted once).",
+  "inputDescription": "A rectangular grid `grid` with at least one row and one column.",
+  "outputDescription": "The sum of the border cells.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) -> 40\nsolve([[5]]) -> 5",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    "expected": 40
+   },
+   {
+    "input": [
+     [
+      [
+       5
+      ]
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       100,
+       1
+      ],
+      [
+       1,
+       100,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 10
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int r = grid.length, c = grid[0].length, s = 0;\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++)\n                if (i == 0 || i == r - 1 || j == 0 || j == c - 1) s += grid[i][j];\n        return s;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // NEGATIVE GRID",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(grid)` that counts the negative numbers in the grid.",
+  "inputDescription": "A grid `grid` (rows may be empty).",
+  "outputDescription": "The number of negative values.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[4, 3, -1], [-2, -3, 0]]) -> 3\nsolve([[1]]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       4,
+       3,
+       -1
+      ],
+      [
+       -2,
+       -3,
+       0
+      ]
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       -1
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [],
+      [
+       -5,
+       5
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       -1
+      ]
+     ]
+    ],
+    "expected": 4
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int c = 0;\n        for (int[] row : grid) for (int x : row) if (x < 0) c++;\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // STACK MACHINE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(ops)` that runs stack commands: \"push X\" puts the number X on top, \"pop\" removes the top (nothing happens if the stack is empty). Return the stack from bottom to top.",
+  "inputDescription": "An array of commands `ops` (may be empty).",
+  "outputDescription": "The remaining numbers, bottom first.",
+  "functionName": "solve",
+  "params": "ops",
+  "examples": "solve([\"push 1\", \"push 2\", \"pop\", \"push 3\"]) -> [1,3]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      "push 1",
+      "push 2",
+      "pop",
+      "push 3"
+     ]
+    ],
+    "expected": [
+     1,
+     3
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      "pop"
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      "push 5"
+     ]
+    ],
+    "expected": [
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      "push -1",
+      "push -2",
+      "pop",
+      "pop",
+      "pop"
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      "push 4",
+      "push 4",
+      "push 9"
+     ]
+    ],
+    "expected": [
+     4,
+     4,
+     9
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(String[] ops) {\n        java.util.ArrayDeque<Integer> s = new java.util.ArrayDeque<>();\n        for (String o : ops) {\n            if (o.equals(\"pop\")) { if (!s.isEmpty()) s.pop(); }\n            else s.push(Integer.parseInt(o.substring(5)));\n        }\n        java.util.List<Integer> l = new java.util.ArrayList<>(s);\n        java.util.Collections.reverse(l);\n        return l.stream().mapToInt(Integer::intValue).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // QUEUE LINE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(ops)` that runs queue commands: \"enq X\" adds the number X at the back, \"deq\" removes the front (nothing happens if the queue is empty). Return the queue from front to back.",
+  "inputDescription": "An array of commands `ops` (may be empty).",
+  "outputDescription": "The remaining numbers, front first.",
+  "functionName": "solve",
+  "params": "ops",
+  "examples": "solve([\"enq 1\", \"enq 2\", \"deq\", \"enq 3\"]) -> [2,3]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      "enq 1",
+      "enq 2",
+      "deq",
+      "enq 3"
+     ]
+    ],
+    "expected": [
+     2,
+     3
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      "deq"
+     ]
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      "enq 7"
+     ]
+    ],
+    "expected": [
+     7
+    ]
+   },
+   {
+    "input": [
+     [
+      "enq 1",
+      "enq 2",
+      "enq 3",
+      "deq",
+      "deq"
+     ]
+    ],
+    "expected": [
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      "enq -4",
+      "deq",
+      "deq",
+      "enq 0"
+     ]
+    ],
+    "expected": [
+     0
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(String[] ops) {\n        java.util.ArrayDeque<Integer> q = new java.util.ArrayDeque<>();\n        for (String o : ops) {\n            if (o.equals(\"deq\")) q.pollFirst();\n            else q.addLast(Integer.parseInt(o.substring(4)));\n        }\n        return q.stream().mapToInt(Integer::intValue).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BACKSPACE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(s)` that types s on a keyboard where '#' is backspace: it deletes the previous character, if there is one. Return the final text.",
+  "inputDescription": "A string `s` of letters and '#' (may be empty).",
+  "outputDescription": "The typed text.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"ab#c\") -> \"ac\"\nsolve(\"a##b\") -> \"b\"",
+  "tests": [
+   {
+    "input": [
+     "ab#c"
+    ],
+    "expected": "ac"
+   },
+   {
+    "input": [
+     "a##b"
+    ],
+    "expected": "b"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "###"
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "abc"
+    ],
+    "expected": "abc"
+   },
+   {
+    "input": [
+     "xy#z##w"
+    ],
+    "expected": "w"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        StringBuilder sb = new StringBuilder();\n        for (char c : s.toCharArray()) {\n            if (c == '#') { if (sb.length() > 0) sb.deleteCharAt(sb.length() - 1); }\n            else sb.append(c);\n        }\n        return sb.toString();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PLUS MINUS",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(expr)` that evaluates an expression made of non-negative whole numbers joined by + and - (no spaces, no brackets).",
+  "inputDescription": "A string `expr` such as \"12+3-4\".",
+  "outputDescription": "The value of the expression.",
+  "functionName": "solve",
+  "params": "expr",
+  "examples": "solve(\"3+4-2\") -> 5\nsolve(\"10\") -> 10",
+  "tests": [
+   {
+    "input": [
+     "3+4-2"
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     "10"
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     "100-200"
+    ],
+    "expected": -100
+   },
+   {
+    "input": [
+     "0+0-0"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "12+30-5+7"
+    ],
+    "expected": 44
+   },
+   {
+    "input": [
+     "1-1-1-1"
+    ],
+    "expected": -2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String expr) {\n        int total = 0, num = 0, sign = 1;\n        for (char c : expr.toCharArray()) {\n            if (Character.isDigit(c)) num = num * 10 + (c - '0');\n            else { total += sign * num; num = 0; sign = c == '+' ? 1 : -1; }\n        }\n        return total + sign * num;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // HAPPY CORE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns true if n is a happy number: replacing the number by the sum of the squares of its digits again and again eventually reaches 1.",
+  "inputDescription": "A positive integer `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(19) -> true\nsolve(2) -> false",
+  "tests": [
+   {
+    "input": [
+     19
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     2
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     7
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     4
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     100
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int n) {\n        java.util.Set<Integer> seen = new java.util.HashSet<>();\n        while (n != 1 && seen.add(n)) {\n            int s = 0;\n            for (int m = n; m > 0; m /= 10) s += (m % 10) * (m % 10);\n            n = s;\n        }\n        return n == 1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // POWER OF TWO",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns true if n is a power of two (1, 2, 4, 8, ...).",
+  "inputDescription": "An integer `n`.",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(1) -> true\nsolve(16) -> true",
+  "tests": [
+   {
+    "input": [
+     1
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     16
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     18
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     -8
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     1073741824
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int n) {\n        return n > 0 && (n & (n - 1)) == 0;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // COLLATZ RUN",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that counts the steps to reach 1: if n is even divide it by 2, otherwise replace it with 3n + 1.",
+  "inputDescription": "A positive integer `n` (1 <= n <= 10000).",
+  "outputDescription": "The number of steps.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(6) -> 8\nsolve(1) -> 0",
+  "tests": [
+   {
+    "input": [
+     6
+    ],
+    "expected": 8
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     2
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     7
+    ],
+    "expected": 16
+   },
+   {
+    "input": [
+     27
+    ],
+    "expected": 111
+   },
+   {
+    "input": [
+     9999
+    ],
+    "expected": 91
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int c = 0;\n        long m = n;\n        while (m != 1) { m = m % 2 == 0 ? m / 2 : 3 * m + 1; c++; }\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PERFECT FORM",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns true if n is a perfect number: the sum of its divisors smaller than n equals n (like 6 = 1 + 2 + 3).",
+  "inputDescription": "A positive integer `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(6) -> true\nsolve(28) -> true",
+  "tests": [
+   {
+    "input": [
+     6
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     28
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     12
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     496
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     8128
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int n) {\n        if (n < 2) return false;\n        int s = 1;\n        for (int d = 2; d * d <= n; d++) if (n % d == 0) { s += d; if (d != n / d) s += n / d; }\n        return s == n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // COMMON CYCLE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(a, b)` that returns the least common multiple of a and b: the smallest positive number divisible by both.",
+  "inputDescription": "Positive integers `a` and `b` (1 <= a, b <= 10000).",
+  "outputDescription": "The least common multiple.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(4, 6) -> 12\nsolve(3, 5) -> 15",
+  "tests": [
+   {
+    "input": [
+     4,
+     6
+    ],
+    "expected": 12
+   },
+   {
+    "input": [
+     3,
+     5
+    ],
+    "expected": 15
+   },
+   {
+    "input": [
+     7,
+     7
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     1,
+     9
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     12,
+     18
+    ],
+    "expected": 36
+   },
+   {
+    "input": [
+     9999,
+     10000
+    ],
+    "expected": 99990000
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int a, int b) {\n        int x = a, y = b;\n        while (y != 0) { int t = x % y; x = y; y = t; }\n        return a / x * b;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // DIVISOR COUNT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns how many positive divisors n has.",
+  "inputDescription": "A positive integer `n` (1 <= n <= 1000000).",
+  "outputDescription": "The number of divisors.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(12) -> 6\nsolve(1) -> 1",
+  "tests": [
+   {
+    "input": [
+     12
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     13
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     36
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     100
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     720720
+    ],
+    "expected": 240
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int c = 0;\n        for (int d = 1; (long) d * d <= n; d++) if (n % d == 0) c += d * d == n ? 1 : 2;\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BASE SHIFTER",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n, base)` that writes n in the given base, using digits 0-9 and capital letters A-F.",
+  "inputDescription": "Integers `n` (0 <= n <= 1000000) and `base` (2 <= base <= 16).",
+  "outputDescription": "The number written in that base.",
+  "functionName": "solve",
+  "params": "n, base",
+  "examples": "solve(10, 2) -> \"1010\"\nsolve(255, 16) -> \"FF\"",
+  "tests": [
+   {
+    "input": [
+     10,
+     2
+    ],
+    "expected": "1010"
+   },
+   {
+    "input": [
+     255,
+     16
+    ],
+    "expected": "FF"
+   },
+   {
+    "input": [
+     0,
+     7
+    ],
+    "expected": "0"
+   },
+   {
+    "input": [
+     8,
+     8
+    ],
+    "expected": "10"
+   },
+   {
+    "input": [
+     1000000,
+     12
+    ],
+    "expected": "402854"
+   },
+   {
+    "input": [
+     35,
+     16
+    ],
+    "expected": "23"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(int n, int base) {\n        return Integer.toString(n, base).toUpperCase();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BIT DECODER",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(bits)` that converts a binary string to its decimal value.",
+  "inputDescription": "A string `bits` of 0s and 1s (1 to 30 characters).",
+  "outputDescription": "The decimal value.",
+  "functionName": "solve",
+  "params": "bits",
+  "examples": "solve(\"1010\") -> 10\nsolve(\"0\") -> 0",
+  "tests": [
+   {
+    "input": [
+     "1010"
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     "0"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "1"
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     "11111111"
+    ],
+    "expected": 255
+   },
+   {
+    "input": [
+     "0001"
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     "100000000000000000000000000000"
+    ],
+    "expected": 536870912
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String bits) {\n        int v = 0;\n        for (char c : bits.toCharArray()) v = v * 2 + (c - '0');\n        return v;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BIT COUNTER",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns how many 1 bits the binary form of n has.",
+  "inputDescription": "An integer `n` (0 <= n <= 2000000000).",
+  "outputDescription": "The number of 1 bits.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(11) -> 3\nsolve(0) -> 0",
+  "tests": [
+   {
+    "input": [
+     11
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     255
+    ],
+    "expected": 8
+   },
+   {
+    "input": [
+     1024
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     2000000000
+    ],
+    "expected": 13
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int c = 0;\n        while (n > 0) { c += n & 1; n >>= 1; }\n        return c;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PASCAL ROW",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(k)` that returns row k of Pascal's triangle (row 0 is [1], row 1 is [1, 1], row 2 is [1, 2, 1]).",
+  "inputDescription": "An integer `k` (0 <= k <= 30).",
+  "outputDescription": "The array of row k.",
+  "functionName": "solve",
+  "params": "k",
+  "examples": "solve(0) -> [1]\nsolve(1) -> [1,1]",
+  "tests": [
+   {
+    "input": [
+     0
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": [
+     1,
+     1
+    ]
+   },
+   {
+    "input": [
+     3
+    ],
+    "expected": [
+     1,
+     3,
+     3,
+     1
+    ]
+   },
+   {
+    "input": [
+     5
+    ],
+    "expected": [
+     1,
+     5,
+     10,
+     10,
+     5,
+     1
+    ]
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": [
+     1,
+     10,
+     45,
+     120,
+     210,
+     252,
+     210,
+     120,
+     45,
+     10,
+     1
+    ]
+   },
+   {
+    "input": [
+     30
+    ],
+    "expected": [
+     1,
+     30,
+     435,
+     4060,
+     27405,
+     142506,
+     593775,
+     2035800,
+     5852925,
+     14307150,
+     30045015,
+     54627300,
+     86493225,
+     119759850,
+     145422675,
+     155117520,
+     145422675,
+     119759850,
+     86493225,
+     54627300,
+     30045015,
+     14307150,
+     5852925,
+     2035800,
+     593775,
+     142506,
+     27405,
+     4060,
+     435,
+     30,
+     1
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int k) {\n        int[] r = new int[k + 1];\n        r[0] = 1;\n        for (int i = 1; i <= k; i++) for (int j = i; j > 0; j--) r[j] += r[j - 1];\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // STAIR CLIMB",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns in how many ways you can climb n stairs taking 1 or 2 steps at a time.",
+  "inputDescription": "An integer `n` (0 <= n <= 40).",
+  "outputDescription": "The number of ways (1 way for 0 stairs).",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(2) -> 2\nsolve(3) -> 3",
+  "tests": [
+   {
+    "input": [
+     2
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     3
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": 89
+   },
+   {
+    "input": [
+     40
+    ],
+    "expected": 165580141
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int n) {\n        int a = 1, b = 1;\n        for (int i = 0; i < n; i++) { int t = a + b; a = b; b = t; }\n        return a;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TRADE WINDOW",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(prices)` that returns the best profit from buying on one day and selling on a later day, or 0 if no profit is possible.",
+  "inputDescription": "An array `prices` of non-negative integers (may be empty).",
+  "outputDescription": "The maximum profit.",
+  "functionName": "solve",
+  "params": "prices",
+  "examples": "solve([7, 1, 5, 3, 6, 4]) -> 5\nsolve([7, 6, 4, 3, 1]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      7,
+      1,
+      5,
+      3,
+      6,
+      4
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      7,
+      6,
+      4,
+      3,
+      1
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      1,
+      2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      3,
+      8,
+      1,
+      9,
+      2
+     ]
+    ],
+    "expected": 8
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] prices) {\n        int best = 0, lo = Integer.MAX_VALUE;\n        for (int p : prices) { lo = Math.min(lo, p); best = Math.max(best, p - lo); }\n        return best;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // RISING RUN",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns the length of the longest run of neighbouring numbers that strictly increase.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The length of the longest increasing run (0 for an empty array).",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 3, 5, 4, 7]) -> 3\nsolve([2, 2, 2]) -> 1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      3,
+      5,
+      4,
+      7
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      5,
+      4,
+      3
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      1,
+      2,
+      3,
+      4,
+      0
+     ]
+    ],
+    "expected": 4
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        if (nums.length == 0) return 0;\n        int best = 1, cur = 1;\n        for (int i = 1; i < nums.length; i++) { cur = nums[i] > nums[i - 1] ? cur + 1 : 1; best = Math.max(best, cur); }\n        return best;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PARITY SORT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that puts all even numbers first and then all odd numbers, keeping the original order inside each group.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The rearranged array.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([3, 1, 2, 4]) -> [2,4,3,1]\nsolve([]) -> []",
+  "tests": [
+   {
+    "input": [
+     [
+      3,
+      1,
+      2,
+      4
+     ]
+    ],
+    "expected": [
+     2,
+     4,
+     3,
+     1
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      1,
+      3
+     ]
+    ],
+    "expected": [
+     1,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      2,
+      4
+     ]
+    ],
+    "expected": [
+     2,
+     4
+    ]
+   },
+   {
+    "input": [
+     [
+      -1,
+      -2,
+      0,
+      5
+     ]
+    ],
+    "expected": [
+     -2,
+     0,
+     -1,
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      7,
+      8,
+      7,
+      8
+     ]
+    ],
+    "expected": [
+     8,
+     8,
+     7,
+     7
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        int[] r = new int[nums.length];\n        int k = 0;\n        for (int x : nums) if (x % 2 == 0) r[k++] = x;\n        for (int x : nums) if (x % 2 != 0) r[k++] = x;\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // KTH SIGNAL",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums, k)` that returns the k-th largest number (k = 1 is the largest). Equal numbers count separately.",
+  "inputDescription": "An array `nums` and an integer `k` (1 <= k <= length).",
+  "outputDescription": "The k-th largest value.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([3, 2, 1, 5, 6, 4], 2) -> 5\nsolve([3, 2, 3, 1, 2, 4, 5, 5, 6], 4) -> 4",
+  "tests": [
+   {
+    "input": [
+     [
+      3,
+      2,
+      1,
+      5,
+      6,
+      4
+     ],
+     2
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      3,
+      2,
+      3,
+      1,
+      2,
+      4,
+      5,
+      5,
+      6
+     ],
+     4
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      1
+     ],
+     1
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      7,
+      7,
+      7
+     ],
+     2
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      -1,
+      -5,
+      2
+     ],
+     3
+    ],
+    "expected": -5
+   },
+   {
+    "input": [
+     [
+      10,
+      9
+     ],
+     1
+    ],
+    "expected": 10
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums, int k) {\n        int[] c = nums.clone();\n        java.util.Arrays.sort(c);\n        return c[c.length - k];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BALANCE POINT",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(nums)` that returns the first index where the sum of the numbers to its left equals the sum of the numbers to its right, or -1.",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "An index or -1.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 7, 3, 6, 5, 6]) -> 3\nsolve([1, 2, 3]) -> -1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      7,
+      3,
+      6,
+      5,
+      6
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [
+      2,
+      1,
+      -1
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [
+      0
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    "expected": 5
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int total = 0, left = 0;\n        for (int x : nums) total += x;\n        for (int i = 0; i < nums.length; i++) {\n            if (left == total - left - nums[i]) return i;\n            left += nums[i];\n        }\n        return -1;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // PANGRAM SCAN",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(s)` that returns true if s contains every letter of the English alphabet at least once (in any case).",
+  "inputDescription": "A string `s` (may be empty).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"The quick brown fox jumps over the lazy dog\") -> true\nsolve(\"hello world\") -> false",
+  "tests": [
+   {
+    "input": [
+     "The quick brown fox jumps over the lazy dog"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "hello world"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "abcdefghijklmnopqrstuvwxyz"
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "ABCDEFGHIJKLMNOPQRSTUVWXY"
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "Pack my box with five dozen liquor jugs!"
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String s) {\n        boolean[] seen = new boolean[26];\n        int n = 0;\n        for (char c : s.toLowerCase().toCharArray()) if (c >= 'a' && c <= 'z' && !seen[c - 'a']) { seen[c - 'a'] = true; n++; }\n        return n == 26;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ARMSTRONG CORE",
+  "difficulty": "MEDIUM",
+  "description": "Write a method `solve(n)` that returns true if n equals the sum of its digits each raised to the power of the number of digits (like 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "A non-negative integer `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "n",
+  "examples": "solve(153) -> true\nsolve(154) -> false",
+  "tests": [
+   {
+    "input": [
+     153
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     154
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     0
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     9474
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     10
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     9926315
+    ],
+    "expected": true
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(int n) {\n        String s = String.valueOf(n);\n        long sum = 0;\n        for (char c : s.toCharArray()) sum += (long) Math.pow(c - '0', s.length());\n        return sum == n;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SPIRAL READ",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(grid)` that returns all numbers of the grid in spiral order: along the top row, down the right side, back along the bottom, up the left side, and so on inwards.",
+  "inputDescription": "A rectangular grid `grid` with at least one row and one column.",
+  "outputDescription": "The numbers in spiral order.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) -> [1,2,3,6,9,8,7,4,5]\nsolve([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]) -> [1,2,3,4,8,12,11,10,9,5,6,7]",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     6,
+     9,
+     8,
+     7,
+     4,
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7,
+       8
+      ],
+      [
+       9,
+       10,
+       11,
+       12
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     12,
+     11,
+     10,
+     9,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       7
+      ]
+     ]
+    ],
+    "expected": [
+     7
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     4,
+     6,
+     5,
+     3
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[][] grid) {\n        int top = 0, bottom = grid.length - 1, left = 0, right = grid[0].length - 1;\n        int[] r = new int[grid.length * grid[0].length];\n        int k = 0;\n        while (top <= bottom && left <= right) {\n            for (int j = left; j <= right; j++) r[k++] = grid[top][j];\n            for (int i = top + 1; i <= bottom; i++) r[k++] = grid[i][right];\n            if (top < bottom) for (int j = right - 1; j >= left; j--) r[k++] = grid[bottom][j];\n            if (left < right) for (int i = bottom - 1; i > top; i--) r[k++] = grid[i][left];\n            top++; bottom--; left++; right--;\n        }\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ROTOR TURN",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(grid)` that returns the square grid rotated 90 degrees clockwise.",
+  "inputDescription": "A square grid `grid` (1 <= size <= 50).",
+  "outputDescription": "The rotated grid.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 2], [3, 4]]) -> [[3,1],[4,2]]\nsolve([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) -> [[7,4,1],[8,5,2],[9,6,3]]",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      2
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      7,
+      4,
+      1
+     ],
+     [
+      8,
+      5,
+      2
+     ],
+     [
+      9,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       5,
+       6,
+       7,
+       8
+      ],
+      [
+       9,
+       10,
+       11,
+       12
+      ],
+      [
+       13,
+       14,
+       15,
+       16
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      13,
+      9,
+      5,
+      1
+     ],
+     [
+      14,
+      10,
+      6,
+      2
+     ],
+     [
+      15,
+      11,
+      7,
+      3
+     ],
+     [
+      16,
+      12,
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       -1,
+       -2
+      ],
+      [
+       -3,
+       -4
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      -3,
+      -1
+     ],
+     [
+      -4,
+      -2
+     ]
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[][] solve(int[][] grid) {\n        int n = grid.length;\n        int[][] r = new int[n][n];\n        for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) r[j][n - 1 - i] = grid[i][j];\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // ISLAND RADAR",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(grid)` that counts the islands: groups of 1s connected up, down, left or right. 0 is water.",
+  "inputDescription": "A rectangular grid `grid` of 0s and 1s (up to 50 x 50).",
+  "outputDescription": "The number of islands.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 1, 0, 0], [1, 0, 0, 1], [0, 0, 1, 1]]) -> 2\nsolve([[0, 0], [0, 0]]) -> 0",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int n = 0;\n        for (int i = 0; i < grid.length; i++)\n            for (int j = 0; j < grid[0].length; j++)\n                if (grid[i][j] == 1) { n++; sink(grid, i, j); }\n        return n;\n    }\n\n    static void sink(int[][] g, int i, int j) {\n        if (i < 0 || j < 0 || i >= g.length || j >= g[0].length || g[i][j] != 1) return;\n        g[i][j] = 0;\n        sink(g, i + 1, j); sink(g, i - 1, j); sink(g, i, j + 1); sink(g, i, j - 1);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SHARED PREFIX",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(words)` that returns the longest prefix all the words share, or an empty string.",
+  "inputDescription": "An array of strings `words` (at least one word).",
+  "outputDescription": "The common prefix.",
+  "functionName": "solve",
+  "params": "words",
+  "examples": "solve([\"flower\", \"flow\", \"flight\"]) -> \"fl\"\nsolve([\"dog\", \"racecar\", \"car\"]) -> \"\"",
+  "tests": [
+   {
+    "input": [
+     [
+      "flower",
+      "flow",
+      "flight"
+     ]
+    ],
+    "expected": "fl"
+   },
+   {
+    "input": [
+     [
+      "dog",
+      "racecar",
+      "car"
+     ]
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     [
+      "solo"
+     ]
+    ],
+    "expected": "solo"
+   },
+   {
+    "input": [
+     [
+      "gate",
+      "gate"
+     ]
+    ],
+    "expected": "gate"
+   },
+   {
+    "input": [
+     [
+      "",
+      "abc"
+     ]
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     [
+      "interstellar",
+      "internet",
+      "interval"
+     ]
+    ],
+    "expected": "inter"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String[] words) {\n        String p = words[0];\n        for (String w : words) while (!w.startsWith(p)) p = p.substring(0, p.length() - 1);\n        return p;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // MIRROR CORE",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(s)` that returns the longest substring of s that reads the same backwards. If several have the same length, return the one that starts first.",
+  "inputDescription": "A string `s` of lowercase letters (length up to 1000, may be empty).",
+  "outputDescription": "The longest palindromic substring.",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"babad\") -> \"bab\"\nsolve(\"cbbd\") -> \"bb\"",
+  "tests": [
+   {
+    "input": [
+     "babad"
+    ],
+    "expected": "bab"
+   },
+   {
+    "input": [
+     "cbbd"
+    ],
+    "expected": "bb"
+   },
+   {
+    "input": [
+     ""
+    ],
+    "expected": ""
+   },
+   {
+    "input": [
+     "a"
+    ],
+    "expected": "a"
+   },
+   {
+    "input": [
+     "forgeeksskeegfor"
+    ],
+    "expected": "geeksskeeg"
+   },
+   {
+    "input": [
+     "abcde"
+    ],
+    "expected": "a"
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static String solve(String s) {\n        int bs = 0, bl = 0;\n        for (int c = 0; c < 2 * s.length(); c++) {\n            int l = c / 2, r = l + c % 2;\n            while (l >= 0 && r < s.length() && s.charAt(l) == s.charAt(r)) { l--; r++; }\n            int len = r - l - 1;\n            if (len > bl || (len == bl && l + 1 < bs)) { bl = len; bs = l + 1; }\n        }\n        return s.substring(bs, bs + bl);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // EDIT DISTANCE",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(a, b)` that returns the smallest number of single-character inserts, deletes or replacements that turn a into b.",
+  "inputDescription": "Two strings `a` and `b` (length up to 500, may be empty).",
+  "outputDescription": "The edit distance.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(\"horse\", \"ros\") -> 3\nsolve(\"intention\", \"execution\") -> 5",
+  "tests": [
+   {
+    "input": [
+     "horse",
+     "ros"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "intention",
+     "execution"
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     "",
+     "abc"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "abc",
+     ""
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "same",
+     "same"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "kitten",
+     "sitting"
+    ],
+    "expected": 3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String a, String b) {\n        int[] d = new int[b.length() + 1];\n        for (int j = 0; j <= b.length(); j++) d[j] = j;\n        for (int i = 1; i <= a.length(); i++) {\n            int prev = d[0];\n            d[0] = i;\n            for (int j = 1; j <= b.length(); j++) {\n                int t = d[j];\n                d[j] = Math.min(Math.min(d[j] + 1, d[j - 1] + 1), prev + (a.charAt(i - 1) == b.charAt(j - 1) ? 0 : 1));\n                prev = t;\n            }\n        }\n        return d[b.length()];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // COMMON THREAD",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(a, b)` that returns the length of the longest common subsequence: characters that appear in both strings in the same order, not necessarily next to each other.",
+  "inputDescription": "Two strings `a` and `b` (length up to 1000, may be empty).",
+  "outputDescription": "The length of the longest common subsequence.",
+  "functionName": "solve",
+  "params": "a, b",
+  "examples": "solve(\"abcde\", \"ace\") -> 3\nsolve(\"abc\", \"abc\") -> 3",
+  "tests": [
+   {
+    "input": [
+     "abcde",
+     "ace"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "abc",
+     "abc"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "abc",
+     "def"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "",
+     "x"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "pixelcode",
+     "piecode"
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     "aaaa",
+     "aa"
+    ],
+    "expected": 2
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String a, String b) {\n        int[][] d = new int[a.length() + 1][b.length() + 1];\n        for (int i = 0; i < a.length(); i++)\n            for (int j = 0; j < b.length(); j++)\n                d[i + 1][j + 1] = a.charAt(i) == b.charAt(j) ? d[i][j] + 1 : Math.max(d[i][j + 1], d[i + 1][j]);\n        return d[a.length()][b.length()];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // COIN VAULT",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(coins, amount)` that returns the fewest coins needed to make the amount (each coin value can be used any number of times), or -1 if it is impossible.",
+  "inputDescription": "An array `coins` of positive values and an integer `amount` (0 <= amount <= 10000).",
+  "outputDescription": "The fewest coins, or -1.",
+  "functionName": "solve",
+  "params": "coins, amount",
+  "examples": "solve([1, 2, 5], 11) -> 3\nsolve([2], 3) -> -1",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      5
+     ],
+     11
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   },
+   {
+    "input": [
+     [
+      1
+     ],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      3,
+      7
+     ],
+     14
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      186,
+      419,
+      83,
+      408
+     ],
+     6249
+    ],
+    "expected": 20
+   },
+   {
+    "input": [
+     [
+      5,
+      10
+     ],
+     1
+    ],
+    "expected": -1
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] coins, int amount) {\n        int[] d = new int[amount + 1];\n        java.util.Arrays.fill(d, Integer.MAX_VALUE);\n        d[0] = 0;\n        for (int a = 1; a <= amount; a++)\n            for (int c : coins)\n                if (c <= a && d[a - c] != Integer.MAX_VALUE) d[a] = Math.min(d[a], d[a - c] + 1);\n        return d[amount] == Integer.MAX_VALUE ? -1 : d[amount];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // VAULT RAID",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(nums)` that returns the largest sum you can take from the array without taking two neighbouring numbers.",
+  "inputDescription": "An array of non-negative integers `nums` (may be empty).",
+  "outputDescription": "The largest possible sum.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3, 1]) -> 4\nsolve([2, 7, 9, 3, 1]) -> 12",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3,
+      1
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      2,
+      7,
+      9,
+      3,
+      1
+     ]
+    ],
+    "expected": 12
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "input": [
+     [
+      2,
+      1,
+      1,
+      2
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      10,
+      1,
+      1,
+      10,
+      1
+     ]
+    ],
+    "expected": 20
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        int a = 0, b = 0;\n        for (int x : nums) { int t = Math.max(b, a + x); a = b; b = t; }\n        return b;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // RANGE FUSION",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(ranges)` that merges overlapping ranges [start, end] (touching ranges also merge) and returns them sorted by start.",
+  "inputDescription": "An array of ranges `ranges`, each [start, end] with start <= end (at least one range).",
+  "outputDescription": "The merged ranges.",
+  "functionName": "solve",
+  "params": "ranges",
+  "examples": "solve([[1, 3], [2, 6], [8, 10], [15, 18]]) -> [[1,6],[8,10],[15,18]]\nsolve([[1, 4], [4, 5]]) -> [[1,5]]",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       15,
+       18
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      6
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      18
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       5,
+       7
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      5,
+      7
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       6,
+       8
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      2
+     ],
+     [
+      6,
+      8
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       10
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1,
+      10
+     ]
+    ]
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       -3,
+       -1
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      -3,
+      -1
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[][] solve(int[][] ranges) {\n        int[][] r = ranges.clone();\n        java.util.Arrays.sort(r, (x, y) -> Integer.compare(x[0], y[0]));\n        java.util.List<int[]> out = new java.util.ArrayList<>();\n        for (int[] iv : r) {\n            if (!out.isEmpty() && iv[0] <= out.get(out.size() - 1)[1])\n                out.get(out.size() - 1)[1] = Math.max(out.get(out.size() - 1)[1], iv[1]);\n            else out.add(new int[]{iv[0], iv[1]});\n        }\n        return out.toArray(new int[0][]);\n    }\n}\n"
+ },
+ {
+  "title": "GATE // TOP SIGNALS",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(nums, k)` that returns the k most frequent numbers, most frequent first. Numbers with the same count go from smallest to largest.",
+  "inputDescription": "An array `nums` and an integer `k` (1 <= k <= number of distinct values).",
+  "outputDescription": "An array of k numbers.",
+  "functionName": "solve",
+  "params": "nums, k",
+  "examples": "solve([1, 1, 1, 2, 2, 3], 2) -> [1,2]\nsolve([1], 1) -> [1]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      1,
+      1,
+      2,
+      2,
+      3
+     ],
+     2
+    ],
+    "expected": [
+     1,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      1
+     ],
+     1
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      4,
+      4,
+      5,
+      5,
+      6
+     ],
+     2
+    ],
+    "expected": [
+     4,
+     5
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      3,
+      1,
+      1,
+      2
+     ],
+     3
+    ],
+    "expected": [
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      -1,
+      -1,
+      2,
+      2,
+      2
+     ],
+     1
+    ],
+    "expected": [
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      9,
+      8,
+      7
+     ],
+     2
+    ],
+    "expected": [
+     7,
+     8
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums, int k) {\n        java.util.Map<Integer, Integer> f = new java.util.HashMap<>();\n        for (int x : nums) f.merge(x, 1, Integer::sum);\n        return f.keySet().stream()\n                .sorted((a, b) -> f.get(a).equals(f.get(b)) ? Integer.compare(a, b) : Integer.compare(f.get(b), f.get(a)))\n                .limit(k).mapToInt(Integer::intValue).toArray();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // NEXT ORDER",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(nums)` that returns the next arrangement of the numbers in dictionary order. If nums is already the last arrangement, return the first one (sorted ascending).",
+  "inputDescription": "An array of integers `nums` (may be empty).",
+  "outputDescription": "The next arrangement.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([1, 2, 3]) -> [1,3,2]\nsolve([3, 2, 1]) -> [1,2,3]",
+  "tests": [
+   {
+    "input": [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    "expected": [
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "input": [
+     [
+      3,
+      2,
+      1
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      1,
+      5
+     ]
+    ],
+    "expected": [
+     1,
+     5,
+     1
+    ]
+   },
+   {
+    "input": [
+     [
+      1
+     ]
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      1,
+      3,
+      2
+     ]
+    ],
+    "expected": [
+     2,
+     1,
+     3
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] nums) {\n        int[] a = nums.clone();\n        int i = a.length - 2;\n        while (i >= 0 && a[i] >= a[i + 1]) i--;\n        if (i >= 0) {\n            int j = a.length - 1;\n            while (a[j] <= a[i]) j--;\n            int t = a[i]; a[i] = a[j]; a[j] = t;\n        }\n        for (int l = i + 1, r = a.length - 1; l < r; l++, r--) { int t = a[l]; a[l] = a[r]; a[r] = t; }\n        return a;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CHEAP ROUTE",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(grid)` that returns the smallest sum of a path from the top-left to the bottom-right cell, moving only right or down.",
+  "inputDescription": "A rectangular grid `grid` of non-negative integers (at least one cell).",
+  "outputDescription": "The smallest path sum.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[1, 3, 1], [1, 5, 1], [4, 2, 1]]) -> 7\nsolve([[1, 2, 3], [4, 5, 6]]) -> 12",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       4,
+       2,
+       1
+      ]
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ]
+     ]
+    ],
+    "expected": 12
+   },
+   {
+    "input": [
+     [
+      [
+       7
+      ]
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      [
+       1,
+       2,
+       5
+      ]
+     ]
+    ],
+    "expected": 8
+   },
+   {
+    "input": [
+     [
+      [
+       3
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       9,
+       9
+      ],
+      [
+       0,
+       0,
+       9
+      ],
+      [
+       9,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int r = grid.length, c = grid[0].length;\n        int[][] d = new int[r][c];\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++) {\n                int best = i == 0 && j == 0 ? 0 : Integer.MAX_VALUE;\n                if (i > 0) best = Math.min(best, d[i - 1][j]);\n                if (j > 0) best = Math.min(best, d[i][j - 1]);\n                d[i][j] = best + grid[i][j];\n            }\n        return d[r - 1][c - 1];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // BLOCKED PATHS",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(grid)` that counts the paths from the top-left to the bottom-right cell moving only right or down. Cells with 1 are walls; 0 is free.",
+  "inputDescription": "A rectangular grid `grid` of 0s and 1s (up to 15 x 15).",
+  "outputDescription": "The number of paths.",
+  "functionName": "solve",
+  "params": "grid",
+  "examples": "solve([[0, 0, 0], [0, 1, 0], [0, 0, 0]]) -> 2\nsolve([[0, 1], [0, 0]]) -> 1",
+  "tests": [
+   {
+    "input": [
+     [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [
+       0
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "input": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[][] grid) {\n        int r = grid.length, c = grid[0].length;\n        int[][] d = new int[r][c];\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++) {\n                if (grid[i][j] == 1) continue;\n                if (i == 0 && j == 0) d[i][j] = 1;\n                else d[i][j] = (i > 0 ? d[i - 1][j] : 0) + (j > 0 ? d[i][j - 1] : 0);\n            }\n        return d[r - 1][c - 1];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // SIGNAL DECODE",
+  "difficulty": "HARD",
+  "description": "Letters are encoded as numbers: A = 1, B = 2, ..., Z = 26. Write a method `solve(s)` that returns in how many ways the digit string s can be decoded back into letters.",
+  "inputDescription": "A non-empty string `s` of digits (length up to 30).",
+  "outputDescription": "The number of decodings (0 if none).",
+  "functionName": "solve",
+  "params": "s",
+  "examples": "solve(\"12\") -> 2\nsolve(\"226\") -> 3",
+  "tests": [
+   {
+    "input": [
+     "12"
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     "226"
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     "06"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "0"
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     "11106"
+    ],
+    "expected": 2
+   },
+   {
+    "input": [
+     "111111111111111111111111111111"
+    ],
+    "expected": 1346269
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String s) {\n        int[] d = new int[s.length() + 1];\n        d[0] = 1;\n        for (int i = 1; i <= s.length(); i++) {\n            if (s.charAt(i - 1) != '0') d[i] += d[i - 1];\n            if (i > 1) {\n                int two = Integer.parseInt(s.substring(i - 2, i));\n                if (two >= 10 && two <= 26) d[i] += d[i - 2];\n            }\n        }\n        return d[s.length()];\n    }\n}\n"
+ },
+ {
+  "title": "GATE // STACK CALCULATOR",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(tokens)` that evaluates an expression in reverse Polish notation: numbers are pushed, and +, -, * or / take the two latest values. Division truncates toward zero.",
+  "inputDescription": "An array of strings `tokens` forming a valid expression.",
+  "outputDescription": "The value of the expression.",
+  "functionName": "solve",
+  "params": "tokens",
+  "examples": "solve([\"2\", \"1\", \"+\", \"3\", \"*\"]) -> 9\nsolve([\"4\", \"13\", \"5\", \"/\", \"+\"]) -> 6",
+  "tests": [
+   {
+    "input": [
+     [
+      "2",
+      "1",
+      "+",
+      "3",
+      "*"
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     [
+      "4",
+      "13",
+      "5",
+      "/",
+      "+"
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "input": [
+     [
+      "7"
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      "10",
+      "6",
+      "9",
+      "3",
+      "+",
+      "-11",
+      "*",
+      "/",
+      "*",
+      "17",
+      "+",
+      "5",
+      "+"
+     ]
+    ],
+    "expected": 22
+   },
+   {
+    "input": [
+     [
+      "3",
+      "-4",
+      "-"
+     ]
+    ],
+    "expected": 7
+   },
+   {
+    "input": [
+     [
+      "-7",
+      "2",
+      "/"
+     ]
+    ],
+    "expected": -3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(String[] tokens) {\n        java.util.ArrayDeque<Integer> st = new java.util.ArrayDeque<>();\n        for (String t : tokens) {\n            switch (t) {\n                case \"+\" -> st.push(st.pop() + st.pop());\n                case \"*\" -> st.push(st.pop() * st.pop());\n                case \"-\" -> { int b = st.pop(); st.push(st.pop() - b); }\n                case \"/\" -> { int b = st.pop(); st.push(st.pop() / b); }\n                default -> st.push(Integer.parseInt(t));\n            }\n        }\n        return st.pop();\n    }\n}\n"
+ },
+ {
+  "title": "GATE // WARM FRONT",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(temps)` that returns, for every day, how many days you have to wait for a warmer temperature, or 0 if it never comes.",
+  "inputDescription": "An array of daily temperatures `temps` (may be empty).",
+  "outputDescription": "An array of waiting times.",
+  "functionName": "solve",
+  "params": "temps",
+  "examples": "solve([73, 74, 75, 71, 69, 72, 76, 73]) -> [1,1,4,2,1,1,0,0]\nsolve([30, 40, 50, 60]) -> [1,1,1,0]",
+  "tests": [
+   {
+    "input": [
+     [
+      73,
+      74,
+      75,
+      71,
+      69,
+      72,
+      76,
+      73
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     4,
+     2,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      30,
+      40,
+      50,
+      60
+     ]
+    ],
+    "expected": [
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "input": [
+     [
+      90,
+      80,
+      70
+     ]
+    ],
+    "expected": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": [
+     0
+    ]
+   },
+   {
+    "input": [
+     [
+      1,
+      1,
+      2
+     ]
+    ],
+    "expected": [
+     2,
+     1,
+     0
+    ]
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int[] solve(int[] temps) {\n        int[] r = new int[temps.length];\n        java.util.ArrayDeque<Integer> st = new java.util.ArrayDeque<>();\n        for (int i = 0; i < temps.length; i++) {\n            while (!st.isEmpty() && temps[st.peek()] < temps[i]) { int j = st.pop(); r[j] = i - j; }\n            st.push(i);\n        }\n        return r;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // CHAIN LENGTH",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(nums)` that returns the length of the longest run of consecutive whole numbers (like 4, 5, 6, 7) found anywhere in the array, in any order.",
+  "inputDescription": "An array of integers `nums` (may be empty, may repeat).",
+  "outputDescription": "The length of the longest chain.",
+  "functionName": "solve",
+  "params": "nums",
+  "examples": "solve([100, 4, 200, 1, 3, 2]) -> 4\nsolve([0, 3, 7, 2, 5, 8, 4, 6, 0, 1]) -> 9",
+  "tests": [
+   {
+    "input": [
+     [
+      100,
+      4,
+      200,
+      1,
+      3,
+      2
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "input": [
+     [
+      0,
+      3,
+      7,
+      2,
+      5,
+      8,
+      4,
+      6,
+      0,
+      1
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "input": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "input": [
+     [
+      5
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "input": [
+     [
+      1,
+      2,
+      2,
+      3
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "input": [
+     [
+      -2,
+      -1,
+      10,
+      11,
+      12
+     ]
+    ],
+    "expected": 3
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static int solve(int[] nums) {\n        java.util.Set<Integer> s = new java.util.HashSet<>();\n        for (int x : nums) s.add(x);\n        int best = 0;\n        for (int x : s) {\n            if (s.contains(x - 1)) continue;\n            int y = x;\n            while (s.contains(y + 1)) y++;\n            best = Math.max(best, y - x + 1);\n        }\n        return best;\n    }\n}\n"
+ },
+ {
+  "title": "GATE // WORD SPLITTER",
+  "difficulty": "HARD",
+  "description": "Write a method `solve(s, words)` that returns true if s can be split into pieces that are all in the word list (words may be reused).",
+  "inputDescription": "A string `s` and an array of non-empty strings `words`.",
+  "outputDescription": "Boolean true or false.",
+  "functionName": "solve",
+  "params": "s, words",
+  "examples": "solve(\"pixelcode\", [\"pixel\", \"code\"]) -> true\nsolve(\"applepenapple\", [\"apple\", \"pen\"]) -> true",
+  "tests": [
+   {
+    "input": [
+     "pixelcode",
+     [
+      "pixel",
+      "code"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "applepenapple",
+     [
+      "apple",
+      "pen"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "catsandog",
+     [
+      "cats",
+      "dog",
+      "sand",
+      "and",
+      "cat"
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "input": [
+     "",
+     [
+      "a"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "aaaaaaa",
+     [
+      "aaa",
+      "aaaa"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "input": [
+     "gate",
+     [
+      "ga",
+      "at"
+     ]
+    ],
+    "expected": false
+   }
+  ],
+  "referenceSolution": "class Solution {\n    public static boolean solve(String s, String[] words) {\n        boolean[] ok = new boolean[s.length() + 1];\n        ok[0] = true;\n        for (int i = 1; i <= s.length(); i++)\n            for (String w : words)\n                if (w.length() <= i && ok[i - w.length()] && s.startsWith(w, i - w.length())) { ok[i] = true; break; }\n        return ok[s.length()];\n    }\n}\n"
  }
 ]

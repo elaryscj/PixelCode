@@ -208,5 +208,545 @@
   "description": "एक मेथड `solve(nums, k)` लिखें जो ऐरे को k कदम दाईं ओर घुमाए (आख़िरी तत्व सबसे आगे आता है, k बार)।",
   "inputDescription": "ऐरे `nums` (खाली हो सकती है) और एक पूर्णांक `k` (0 <= k <= 1000000)।",
   "outputDescription": "घुमाई गई ऐरे।"
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "एक मेथड `solve(n)` लिखें जो true लौटाए अगर n, 3 से विभाज्य है, वरना false।",
+  "inputDescription": "पूर्णांक `n` (-10000 <= n <= 10000)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // LAST DIGIT": {
+  "description": "एक मेथड `solve(n)` लिखें जो चिह्न को अनदेखा करके n का आखिरी अंक लौटाए।",
+  "inputDescription": "पूर्णांक `n` (-100000 <= n <= 100000)।",
+  "outputDescription": "0 से 9 तक का एक अंक।"
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "एक मेथड `solve(n)` लिखें जो चिह्न को अनदेखा करके n के अंकों की संख्या लौटाए। शून्य में एक अंक होता है।",
+  "inputDescription": "पूर्णांक `n` (-1000000 <= n <= 1000000)।",
+  "outputDescription": "अंकों की संख्या।"
+ },
+ "GATE // SIGN READER": {
+  "description": "एक मेथड `solve(n)` लिखें जो n के अनुसार \"positive\", \"negative\" या \"zero\" लौटाए।",
+  "inputDescription": "पूर्णांक `n`।",
+  "outputDescription": "positive, negative, zero में से एक शब्द।"
+ },
+ "GATE // MAX OF THREE": {
+  "description": "एक मेथड `solve(a, b, c)` लिखें जो तीनों संख्याओं में सबसे बड़ी लौटाए।",
+  "inputDescription": "तीन पूर्णांक `a`, `b`, `c`।",
+  "outputDescription": "सबसे बड़ा मान।"
+ },
+ "GATE // RANGE SUM": {
+  "description": "एक मेथड `solve(n)` लिखें जो 1 + 2 + ... + n लौटाए।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 10000)।",
+  "outputDescription": "योग (n = 0 होने पर 0)।"
+ },
+ "GATE // SQUARE SUM": {
+  "description": "एक मेथड `solve(n)` लिखें जो 1*1 + 2*2 + ... + n*n लौटाए।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 1000)।",
+  "outputDescription": "वर्गों का योग।"
+ },
+ "GATE // POWER CELL": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो a की घात b लौटाए।",
+  "inputDescription": "पूर्णांक `a` (-10 <= a <= 10) और `b` (0 <= b <= 9)।",
+  "outputDescription": "a की घात b (किसी भी संख्या की घात 0 का मान 1 है)।"
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "एक मेथड `solve(n, lo, hi)` लिखें जो n को सीमा [lo, hi] में रखे: n छोटा हो तो lo, बड़ा हो तो hi, वरना n।",
+  "inputDescription": "पूर्णांक `n`, `lo`, `hi` जहाँ lo <= hi।",
+  "outputDescription": "सीमित मान।"
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "एक मेथड `solve(year)` लिखें जो लीप वर्ष के लिए true लौटाए। लीप वर्ष 4 से विभाज्य होता है, सिवाय उन वर्षों के जो 100 से विभाज्य हैं पर 400 से नहीं।",
+  "inputDescription": "पूर्णांक `year` (1 <= year <= 9999)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "एक मेथड `solve(seconds)` लिखें जो अवधि को \"M:SS\" रूप में लिखे: पूरे मिनट, कोलन, फिर दो अंकों में सेकंड।",
+  "inputDescription": "पूर्णांक `seconds` (0 <= seconds <= 100000)।",
+  "outputDescription": "\"2:05\" जैसी स्ट्रिंग।"
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो सभी संख्याओं का गुणनफल लौटाए। खाली ऐरे का गुणनफल 1 है।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (छोटे मान, परिणाम int में आता है)।",
+  "outputDescription": "गुणनफल।"
+ },
+ "GATE // TARGET COUNT": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो लौटाए कि nums में k कितनी बार आता है।",
+  "inputDescription": "ऐरे `nums` (खाली हो सकती है) और पूर्णांक `k`।",
+  "outputDescription": "आने की संख्या।"
+ },
+ "GATE // FIRST TRACE": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो nums में k के पहली बार आने का इंडेक्स लौटाए, या न हो तो -1।",
+  "inputDescription": "ऐरे `nums` (खाली हो सकती है) और पूर्णांक `k`।",
+  "outputDescription": "इंडेक्स या -1।"
+ },
+ "GATE // ZERO DETECT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो true लौटाए अगर ऐरे में शून्य है।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "एक मेथड `solve(nums)` लिखें जो सबसे बड़ी और सबसे छोटी संख्या का अंतर लौटाए।",
+  "inputDescription": "पूर्णांकों की गैर-खाली ऐरे `nums`।",
+  "outputDescription": "max - min।"
+ },
+ "GATE // EVEN FILTER": {
+  "description": "एक मेथड `solve(nums)` लिखें जो केवल सम संख्याएँ उनके मूल क्रम में लौटाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "सम संख्याओं की ऐरे।"
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "एक मेथड `solve(nums)` लिखें जो केवल धनात्मक संख्याओं का योग लौटाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "0 से बड़ी संख्याओं का योग।"
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "एक मेथड `solve(nums)` लिखें जो एक नई ऐरे लौटाए जिसमें हर संख्या दोगुनी हो।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "दोगुने मानों की ऐरे।"
+ },
+ "GATE // BOOKENDS": {
+  "description": "एक मेथड `solve(nums)` लिखें जो nums के पहले और आखिरी तत्व वाली ऐरे लौटाए।",
+  "inputDescription": "पूर्णांकों की गैर-खाली ऐरे `nums`।",
+  "outputDescription": "ऐरे [पहला, आखिरी]।"
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "एक मेथड `solve(nums)` लिखें जो true लौटाए अगर ऐरे की सभी संख्याएँ बराबर हैं। खाली ऐरे को बराबर माना जाता है।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो लौटाए कि कितनी संख्याएँ k से सख्ती से बड़ी हैं।",
+  "inputDescription": "ऐरे `nums` (खाली हो सकती है) और पूर्णांक `k`।",
+  "outputDescription": "गिनती।"
+ },
+ "GATE // PEAK INDEX": {
+  "description": "एक मेथड `solve(nums)` लिखें जो सबसे बड़ी संख्या का इंडेक्स लौटाए। अगर वह कई बार आए, तो पहला इंडेक्स लौटाएँ।",
+  "inputDescription": "पूर्णांकों की गैर-खाली ऐरे `nums`।",
+  "outputDescription": "एक इंडेक्स।"
+ },
+ "GATE // CHAR COUNT": {
+  "description": "एक मेथड `solve(s, c)` लिखें जो लौटाए कि एक अक्षर वाली स्ट्रिंग c, s में कितनी बार आती है।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है) और एक अक्षर वाली स्ट्रिंग `c`।",
+  "outputDescription": "आने की संख्या।"
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "एक मेथड `solve(s, prefix)` लिखें जो true लौटाए अगर s, prefix से शुरू होती है।",
+  "inputDescription": "स्ट्रिंग `s` और `prefix` (कोई भी खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ECHO LOOP": {
+  "description": "एक मेथड `solve(s, n)` लिखें जो s को n बार दोहराकर लौटाए।",
+  "inputDescription": "स्ट्रिंग `s` और पूर्णांक `n` (0 <= n <= 20)।",
+  "outputDescription": "दोहराई गई स्ट्रिंग।"
+ },
+ "GATE // SPACE PURGE": {
+  "description": "एक मेथड `solve(s)` लिखें जो s से हर स्पेस हटा दे।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "बिना स्पेस वाली स्ट्रिंग।"
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "एक मेथड `solve(s)` लिखें जो उन अक्षरों को गिने जो स्वर नहीं हैं (a, e, i, o, u किसी भी केस में)। अंक, स्पेस और चिह्न नहीं गिने जाते।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "व्यंजनों की संख्या।"
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "एक मेथड `solve(s)` लिखें जो s में 0-9 अंक वाले कैरेक्टर गिने।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "अंकों की संख्या।"
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "एक मेथड `solve(s)` लिखें जो s में बड़े अक्षर A-Z गिने।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "बड़े अक्षरों की संख्या।"
+ },
+ "GATE // WORD LINK": {
+  "description": "एक मेथड `solve(words)` लिखें जो शब्दों को बीच में डैश लगाकर एक स्ट्रिंग में जोड़े।",
+  "inputDescription": "स्ट्रिंग्स की ऐरे `words` (खाली हो सकती है)।",
+  "outputDescription": "जोड़ी गई स्ट्रिंग (शब्द न हों तो खाली)।"
+ },
+ "GATE // LONG WORD": {
+  "description": "एक मेथड `solve(words)` लिखें जो सबसे लंबे शब्द की लंबाई लौटाए, या शब्द न हों तो 0।",
+  "inputDescription": "स्ट्रिंग्स की ऐरे `words` (खाली हो सकती है)।",
+  "outputDescription": "सबसे बड़ी लंबाई।"
+ },
+ "GATE // INITIALS": {
+  "description": "एक मेथड `solve(text)` लिखें जो हर शब्द का पहला अक्षर बड़े अक्षर में लौटाए। शब्द एक-एक स्पेस से अलग हैं।",
+  "inputDescription": "एक या अधिक शब्दों वाली स्ट्रिंग `text`।",
+  "outputDescription": "आद्याक्षर, जैसे \"NGC\"।"
+ },
+ "GATE // CORE CHAR": {
+  "description": "एक मेथड `solve(s)` लिखें जो s का बीच का कैरेक्टर लौटाए, या लंबाई सम हो तो बीच के दो कैरेक्टर।",
+  "inputDescription": "गैर-खाली स्ट्रिंग `s`।",
+  "outputDescription": "एक या दो कैरेक्टर।"
+ },
+ "GATE // END SWAP": {
+  "description": "एक मेथड `solve(s)` लिखें जो s के पहले और आखिरी कैरेक्टर की अदला-बदली करे। 2 से छोटी स्ट्रिंग्स वैसी ही रहती हैं।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "सिरे बदली हुई स्ट्रिंग।"
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "एक मेथड `solve(s)` लिखें जो हर कैरेक्टर को दोगुना करे: \"abc\" बन जाता है \"aabbcc\"।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "हर कैरेक्टर दोगुना की गई स्ट्रिंग।"
+ },
+ "GATE // ODD SUM": {
+  "description": "एक मेथड `solve(nums)` लिखें जो विषम संख्याओं का योग लौटाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "विषम संख्याओं का योग।"
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "एक मेथड `solve(n, k)` लिखें जो 1 से n तक की उन संख्याओं को गिने जो k से विभाज्य हैं।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 100000) और `k` (1 <= k <= 1000)।",
+  "outputDescription": "गिनती।"
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "एक मेथड `solve(n)` लिखें जो n के अंकों का गुणनफल लौटाए।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 100000000)।",
+  "outputDescription": "सभी अंकों का गुणनफल।"
+ },
+ "GATE // COIN STACK": {
+  "description": "एक मेथड `solve(n)` लिखें जो 5 और 1 के सिक्कों की सबसे कम संख्या लौटाए जिनका योग n हो।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 100000)।",
+  "outputDescription": "सिक्कों की संख्या।"
+ },
+ "GATE // CLOCK FACE": {
+  "description": "एक मेथड `solve(h)` लिखें जो 24 घंटे की घड़ी (0-23) के घंटे को 12 घंटे की घड़ी (1-12) में बदले।",
+  "inputDescription": "पूर्णांक `h` (0 <= h <= 23)।",
+  "outputDescription": "1 से 12 तक का घंटा।"
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "एक मेथड `solve(score)` लिखें जो 90 और ऊपर के लिए \"A\", 80-89 के लिए \"B\", 70-79 के लिए \"C\", 60-69 के लिए \"D\" और 60 से नीचे के लिए \"F\" लौटाए।",
+  "inputDescription": "पूर्णांक `score` (0 <= score <= 100)।",
+  "outputDescription": "अक्षर ग्रेड।"
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "एक मेथड `solve(a, b, c)` लिखें जो true लौटाए अगर भुजाएँ a, b और c से त्रिभुज बन सकता है। हर भुजा बाकी दो के योग से छोटी होनी चाहिए।",
+  "inputDescription": "तीन धनात्मक पूर्णांक `a`, `b`, `c` (10000 तक)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो true लौटाए अगर दोनों ऐरे की लंबाई समान है और उनमें समान संख्याएँ समान क्रम में हैं।",
+  "inputDescription": "पूर्णांकों की दो ऐरे `a` और `b` (खाली हो सकती हैं)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ZERO TAIL": {
+  "description": "एक मेथड `solve(n)` लिखें जो लौटाए कि n कितने शून्यों पर खत्म होता है।",
+  "inputDescription": "धनात्मक पूर्णांक `n` (1 <= n <= 1000000000)।",
+  "outputDescription": "अंत के शून्यों की संख्या।"
+ },
+ "GATE // MERGE LINE": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो दो क्रमबद्ध ऐरे को एक क्रमबद्ध ऐरे में मिलाए।",
+  "inputDescription": "आरोही क्रम में क्रमबद्ध दो ऐरे `a` और `b` (खाली हो सकती हैं)।",
+  "outputDescription": "सभी संख्याओं वाली एक क्रमबद्ध ऐरे।"
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो बाकी संख्याओं का क्रम बनाए रखते हुए सभी शून्य अंत में ले जाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "पुनर्व्यवस्थित ऐरे।"
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "एक मेथड `solve(nums)` लिखें जो चलते योग लौटाए: तत्व i होगा nums[0] + ... + nums[i]।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "चलते योगों की ऐरे।"
+ },
+ "GATE // BINARY PROBE": {
+  "description": "एक मेथड `solve(nums, target)` लिखें जो बिना दोहराव वाली क्रमबद्ध ऐरे में target का इंडेक्स लौटाए, या -1। बाइनरी सर्च आज़माएँ।",
+  "inputDescription": "अलग-अलग पूर्णांकों की क्रमबद्ध ऐरे `nums` (खाली हो सकती है) और पूर्णांक `target`।",
+  "outputDescription": "इंडेक्स या -1।"
+ },
+ "GATE // INSERT SLOT": {
+  "description": "एक मेथड `solve(nums, target)` लिखें जो क्रमबद्ध ऐरे में target का इंडेक्स लौटाए, या वह जगह जहाँ उसे डालने से क्रम बना रहे।",
+  "inputDescription": "अलग-अलग पूर्णांकों की क्रमबद्ध ऐरे `nums` (खाली हो सकती है) और पूर्णांक `target`।",
+  "outputDescription": "0 से ऐरे की लंबाई तक का इंडेक्स।"
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो उन स्थिति-जोड़ों i < j को गिने जिनमें nums[i] + nums[j] == k।",
+  "inputDescription": "ऐरे `nums` (लंबाई 1000 तक) और पूर्णांक `k`।",
+  "outputDescription": "जोड़ों की संख्या।"
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "एक मेथड `solve(s)` लिखें जो s में केवल एक बार आने वाले पहले कैरेक्टर का इंडेक्स लौटाए, या -1।",
+  "inputDescription": "छोटे अक्षरों की स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "इंडेक्स या -1।"
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो true लौटाए अगर अक्षरों को एक समान तरीके से बदलकर a को b बनाया जा सके। हर अक्षर हमेशा एक ही अक्षर से बदलता है, और दो अलग अक्षर एक ही अक्षर से नहीं बदलते।",
+  "inputDescription": "छोटे अक्षरों की दो स्ट्रिंग `a` और `b`।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "एक मेथड `solve(pattern, words)` लिखें जो true लौटाए अगर शब्द पैटर्न का पालन करते हैं। हर अक्षर एक शब्द को दर्शाता है, और अलग अक्षर अलग शब्दों को।",
+  "inputDescription": "छोटे अक्षरों की स्ट्रिंग `pattern` और स्ट्रिंग्स की ऐरे `words`।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "एक मेथड `solve(s)` लिखें जो s में स्वरों (a, e, i, o, u किसी भी केस में) का क्रम उलटे और बाकी कैरेक्टर अपनी जगह रहने दे।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "स्वर उलटी हुई स्ट्रिंग।"
+ },
+ "GATE // WORD REVERSE": {
+  "description": "एक मेथड `solve(text)` लिखें जो शब्दों का क्रम उलटे। शब्द एक-एक स्पेस से अलग हैं।",
+  "inputDescription": "एक या अधिक शब्दों वाली स्ट्रिंग `text`।",
+  "outputDescription": "उलटे क्रम में शब्द, एक-एक स्पेस से अलग।"
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो लौटाए कि ऐरे में कितने अलग मान हैं।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "अलग मानों की संख्या।"
+ },
+ "GATE // OVERLAP": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो दोनों ऐरे में मौजूद संख्याएँ, हर एक एक बार, आरोही क्रम में लौटाए।",
+  "inputDescription": "पूर्णांकों की दो ऐरे `a` और `b` (खाली हो सकती हैं)।",
+  "outputDescription": "बिना दोहराव वाली क्रमबद्ध ऐरे।"
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो वे संख्याएँ, जो दोनों में से ठीक एक ऐरे में हैं, हर एक एक बार, आरोही क्रम में लौटाए।",
+  "inputDescription": "पूर्णांकों की दो ऐरे `a` और `b` (खाली हो सकती हैं)।",
+  "outputDescription": "बिना दोहराव वाली क्रमबद्ध ऐरे।"
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो true लौटाए अगर b को a घुमाकर बनाया जा सके। घुमाने का मतलब है a की शुरुआत से कुछ कैरेक्टर उसके अंत में ले जाना।",
+  "inputDescription": "दो स्ट्रिंग `a` और `b` (खाली हो सकती हैं)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "एक मेथड `solve(nums)` लिखें जो true लौटाए अगर ऐरे सख्ती से एक ही चोटी तक बढ़ती है और फिर सख्ती से घटती है। चोटी पहला या आखिरी तत्व नहीं हो सकती।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ONE WAY": {
+  "description": "एक मेथड `solve(nums)` लिखें जो true लौटाए अगर ऐरे कभी नहीं घटती, या कभी नहीं बढ़ती। बराबर पड़ोसी मान्य हैं।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // GRID TOTAL": {
+  "description": "एक मेथड `solve(grid)` लिखें जो ग्रिड की सभी संख्याओं का योग लौटाए।",
+  "inputDescription": "ग्रिड `grid` (पंक्तियों की लंबाई अलग हो सकती है, कुछ खाली हो सकती हैं)।",
+  "outputDescription": "कुल योग।"
+ },
+ "GATE // ROW PEAKS": {
+  "description": "एक मेथड `solve(grid)` लिखें जो हर पंक्ति की सबसे बड़ी संख्या लौटाए।",
+  "inputDescription": "गैर-खाली पंक्तियों वाली ग्रिड `grid`।",
+  "outputDescription": "हर पंक्ति के अधिकतम की ऐरे।"
+ },
+ "GATE // TRANSPOSE": {
+  "description": "एक मेथड `solve(grid)` लिखें जो ग्रिड का ट्रांसपोज़ लौटाए: पंक्तियाँ कॉलम बन जाती हैं।",
+  "inputDescription": "कम से कम एक पंक्ति और एक कॉलम वाली आयताकार ग्रिड `grid`।",
+  "outputDescription": "ट्रांसपोज़ की गई ग्रिड।"
+ },
+ "GATE // BORDER SUM": {
+  "description": "एक मेथड `solve(grid)` लिखें जो ग्रिड के बाहरी किनारे की संख्याओं का योग लौटाए (हर सेल एक बार गिना जाए)।",
+  "inputDescription": "कम से कम एक पंक्ति और एक कॉलम वाली आयताकार ग्रिड `grid`।",
+  "outputDescription": "किनारे के सेलों का योग।"
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "एक मेथड `solve(grid)` लिखें जो ग्रिड में ऋणात्मक संख्याएँ गिने।",
+  "inputDescription": "ग्रिड `grid` (पंक्तियाँ खाली हो सकती हैं)।",
+  "outputDescription": "ऋणात्मक मानों की संख्या।"
+ },
+ "GATE // STACK MACHINE": {
+  "description": "एक मेथड `solve(ops)` लिखें जो स्टैक कमांड चलाए। \"push X\" संख्या X को ऊपर रखता है, \"pop\" सबसे ऊपर वाली हटाता है (स्टैक खाली हो तो कुछ नहीं होता)। स्टैक नीचे से ऊपर के क्रम में लौटाएँ।",
+  "inputDescription": "कमांड की ऐरे `ops` (खाली हो सकती है)।",
+  "outputDescription": "बची हुई संख्याएँ, सबसे नीचे वाली पहले।"
+ },
+ "GATE // QUEUE LINE": {
+  "description": "एक मेथड `solve(ops)` लिखें जो कतार कमांड चलाए। \"enq X\" संख्या X को पीछे जोड़ता है, \"deq\" सबसे आगे वाली हटाता है (कतार खाली हो तो कुछ नहीं होता)। कतार आगे से पीछे के क्रम में लौटाएँ।",
+  "inputDescription": "कमांड की ऐरे `ops` (खाली हो सकती है)।",
+  "outputDescription": "बची हुई संख्याएँ, सबसे आगे वाली पहले।"
+ },
+ "GATE // BACKSPACE": {
+  "description": "एक मेथड `solve(s)` लिखें जो s को ऐसे कीबोर्ड पर टाइप करे जहाँ '#' बैकस्पेस है। यह पिछला कैरेक्टर मिटाता है, अगर हो। अंतिम टेक्स्ट लौटाएँ।",
+  "inputDescription": "अक्षरों और '#' की स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "टाइप किया गया टेक्स्ट।"
+ },
+ "GATE // PLUS MINUS": {
+  "description": "एक मेथड `solve(expr)` लिखें जो + और - से जुड़े गैर-ऋणात्मक पूर्ण संख्याओं वाले व्यंजक का मान निकाले (बिना स्पेस, बिना कोष्ठक)।",
+  "inputDescription": "\"12+3-4\" जैसी स्ट्रिंग `expr`।",
+  "outputDescription": "व्यंजक का मान।"
+ },
+ "GATE // HAPPY CORE": {
+  "description": "एक मेथड `solve(n)` लिखें जो true लौटाए अगर n एक हैप्पी नंबर है। यानी संख्या को बार-बार उसके अंकों के वर्गों के योग से बदलने पर अंत में 1 मिलता है।",
+  "inputDescription": "धनात्मक पूर्णांक `n` (1 <= n <= 100000)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // POWER OF TWO": {
+  "description": "एक मेथड `solve(n)` लिखें जो true लौटाए अगर n दो की घात है (1, 2, 4, 8, ...)।",
+  "inputDescription": "पूर्णांक `n`।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "एक मेथड `solve(n)` लिखें जो 1 तक पहुँचने के चरण गिने। अगर n सम है तो उसे 2 से भाग दें, वरना उसे 3n + 1 से बदलें।",
+  "inputDescription": "धनात्मक पूर्णांक `n` (1 <= n <= 10000)।",
+  "outputDescription": "चरणों की संख्या।"
+ },
+ "GATE // PERFECT FORM": {
+  "description": "एक मेथड `solve(n)` लिखें जो true लौटाए अगर n एक पूर्ण संख्या है। यानी n से छोटे उसके भाजकों का योग n के बराबर है (जैसे 6 = 1 + 2 + 3)।",
+  "inputDescription": "धनात्मक पूर्णांक `n` (1 <= n <= 100000)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो a और b का लघुत्तम समापवर्त्य लौटाए: सबसे छोटी धनात्मक संख्या जो दोनों से विभाज्य हो।",
+  "inputDescription": "धनात्मक पूर्णांक `a` और `b` (1 <= a, b <= 10000)।",
+  "outputDescription": "लघुत्तम समापवर्त्य।"
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "एक मेथड `solve(n)` लिखें जो n के धनात्मक भाजकों की संख्या लौटाए।",
+  "inputDescription": "धनात्मक पूर्णांक `n` (1 <= n <= 1000000)।",
+  "outputDescription": "भाजकों की संख्या।"
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "एक मेथड `solve(n, base)` लिखें जो n को दिए गए आधार में अंक 0-9 और बड़े अक्षर A-F से लिखे।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 1000000) और `base` (2 <= base <= 16)।",
+  "outputDescription": "उस आधार में लिखी संख्या।"
+ },
+ "GATE // BIT DECODER": {
+  "description": "एक मेथड `solve(bits)` लिखें जो बाइनरी स्ट्रिंग को उसके दशमलव मान में बदले।",
+  "inputDescription": "0 और 1 की स्ट्रिंग `bits` (1 से 30 कैरेक्टर)।",
+  "outputDescription": "दशमलव मान।"
+ },
+ "GATE // BIT COUNTER": {
+  "description": "एक मेथड `solve(n)` लिखें जो लौटाए कि n के बाइनरी रूप में कितने 1 बिट हैं।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 2000000000)।",
+  "outputDescription": "1 बिट की संख्या।"
+ },
+ "GATE // PASCAL ROW": {
+  "description": "एक मेथड `solve(k)` लिखें जो पास्कल त्रिभुज की पंक्ति k लौटाए। पंक्ति 0 है [1], पंक्ति 1 है [1, 1], पंक्ति 2 है [1, 2, 1]।",
+  "inputDescription": "पूर्णांक `k` (0 <= k <= 30)।",
+  "outputDescription": "पंक्ति k की ऐरे।"
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "एक मेथड `solve(n)` लिखें जो लौटाए कि एक बार में 1 या 2 सीढ़ी चढ़कर n सीढ़ियाँ कितने तरीकों से चढ़ी जा सकती हैं।",
+  "inputDescription": "पूर्णांक `n` (0 <= n <= 40)।",
+  "outputDescription": "तरीकों की संख्या (0 सीढ़ियों के लिए 1 तरीका)।"
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "एक मेथड `solve(prices)` लिखें जो एक दिन खरीदकर बाद के किसी दिन बेचने से मिलने वाला सबसे अच्छा लाभ लौटाए, या लाभ संभव न हो तो 0।",
+  "inputDescription": "गैर-ऋणात्मक पूर्णांकों की ऐरे `prices` (खाली हो सकती है)।",
+  "outputDescription": "अधिकतम लाभ।"
+ },
+ "GATE // RISING RUN": {
+  "description": "एक मेथड `solve(nums)` लिखें जो सख्ती से बढ़ती पड़ोसी संख्याओं की सबसे लंबी श्रृंखला की लंबाई लौटाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "सबसे लंबी बढ़ती श्रृंखला की लंबाई (खाली ऐरे के लिए 0)।"
+ },
+ "GATE // PARITY SORT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो पहले सभी सम संख्याएँ और फिर सभी विषम संख्याएँ रखे। हर समूह के भीतर मूल क्रम बना रहे।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "पुनर्व्यवस्थित ऐरे।"
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो k-वीं सबसे बड़ी संख्या लौटाए (k = 1 सबसे बड़ी है)। बराबर संख्याएँ अलग-अलग गिनी जाती हैं।",
+  "inputDescription": "ऐरे `nums` और पूर्णांक `k` (1 <= k <= लंबाई)।",
+  "outputDescription": "k-वाँ सबसे बड़ा मान।"
+ },
+ "GATE // BALANCE POINT": {
+  "description": "एक मेथड `solve(nums)` लिखें जो पहला इंडेक्स लौटाए जहाँ उसके बाईं ओर की संख्याओं का योग दाईं ओर की संख्याओं के योग के बराबर हो, या -1।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "इंडेक्स या -1।"
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "एक मेथड `solve(s)` लिखें जो true लौटाए अगर s में अंग्रेज़ी वर्णमाला का हर अक्षर कम से कम एक बार (किसी भी केस में) है।",
+  "inputDescription": "स्ट्रिंग `s` (खाली हो सकती है)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "एक मेथड `solve(n)` लिखें जो true लौटाए अगर n अपने अंकों के योग के बराबर है, जहाँ हर अंक की घात अंकों की संख्या है। जैसे 153 = 1^3 + 5^3 + 3^3।",
+  "inputDescription": "गैर-ऋणात्मक पूर्णांक `n` (0 <= n <= 100000000)।",
+  "outputDescription": "Boolean true या false।"
+ },
+ "GATE // SPIRAL READ": {
+  "description": "एक मेथड `solve(grid)` लिखें जो ग्रिड की सभी संख्याएँ सर्पिल क्रम में लौटाए। ऊपरी पंक्ति के साथ, दाईं ओर नीचे, निचली पंक्ति के साथ वापस, बाईं ओर ऊपर, और इसी तरह अंदर की ओर।",
+  "inputDescription": "कम से कम एक पंक्ति और एक कॉलम वाली आयताकार ग्रिड `grid`।",
+  "outputDescription": "सर्पिल क्रम में संख्याएँ।"
+ },
+ "GATE // ROTOR TURN": {
+  "description": "एक मेथड `solve(grid)` लिखें जो वर्गाकार ग्रिड को घड़ी की दिशा में 90 डिग्री घुमाकर लौटाए।",
+  "inputDescription": "वर्गाकार ग्रिड `grid` (1 <= आकार <= 50)।",
+  "outputDescription": "घुमाई गई ग्रिड।"
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "एक मेथड `solve(grid)` लिखें जो द्वीप गिने। द्वीप ऊपर, नीचे, बाएँ या दाएँ जुड़े 1 का समूह है। 0 पानी है।",
+  "inputDescription": "0 और 1 की आयताकार ग्रिड `grid` (50 x 50 तक)।",
+  "outputDescription": "द्वीपों की संख्या।"
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "एक मेथड `solve(words)` लिखें जो सभी शब्दों में साझा सबसे लंबा उपसर्ग लौटाए, या खाली स्ट्रिंग।",
+  "inputDescription": "स्ट्रिंग्स की ऐरे `words` (कम से कम एक शब्द)।",
+  "outputDescription": "साझा उपसर्ग।"
+ },
+ "GATE // MIRROR CORE": {
+  "description": "एक मेथड `solve(s)` लिखें जो s की वह सबसे लंबी सबस्ट्रिंग लौटाए जो उलटी पढ़ने पर भी वही हो। अगर समान लंबाई की कई हों, तो सबसे पहले शुरू होने वाली लौटाएँ।",
+  "inputDescription": "छोटे अक्षरों की स्ट्रिंग `s` (लंबाई 1000 तक, खाली हो सकती है)।",
+  "outputDescription": "सबसे लंबी पैलिंड्रोम सबस्ट्रिंग।"
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो a को b में बदलने के लिए एक-एक कैरेक्टर जोड़ने, हटाने या बदलने की सबसे कम संख्या लौटाए।",
+  "inputDescription": "दो स्ट्रिंग `a` और `b` (लंबाई 500 तक, खाली हो सकती हैं)।",
+  "outputDescription": "एडिट डिस्टेंस।"
+ },
+ "GATE // COMMON THREAD": {
+  "description": "एक मेथड `solve(a, b)` लिखें जो सबसे लंबे साझा सबसीक्वेंस की लंबाई लौटाए। यानी वे कैरेक्टर जो दोनों स्ट्रिंग में एक ही क्रम में आते हैं, ज़रूरी नहीं कि साथ-साथ हों।",
+  "inputDescription": "दो स्ट्रिंग `a` और `b` (लंबाई 1000 तक, खाली हो सकती हैं)।",
+  "outputDescription": "सबसे लंबे साझा सबसीक्वेंस की लंबाई।"
+ },
+ "GATE // COIN VAULT": {
+  "description": "एक मेथड `solve(coins, amount)` लिखें जो राशि बनाने के लिए सबसे कम सिक्के लौटाए, या असंभव हो तो -1। हर सिक्के का मूल्य कितनी भी बार इस्तेमाल हो सकता है।",
+  "inputDescription": "धनात्मक मूल्यों की ऐरे `coins` और पूर्णांक `amount` (0 <= amount <= 10000)।",
+  "outputDescription": "सबसे कम सिक्के, या -1।"
+ },
+ "GATE // VAULT RAID": {
+  "description": "एक मेथड `solve(nums)` लिखें जो दो पड़ोसी संख्याएँ लिए बिना ऐरे से लिया जा सकने वाला सबसे बड़ा योग लौटाए।",
+  "inputDescription": "गैर-ऋणात्मक पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "सबसे बड़ा संभव योग।"
+ },
+ "GATE // RANGE FUSION": {
+  "description": "एक मेथड `solve(ranges)` लिखें जो आपस में ओवरलैप करने वाली सीमाओं [start, end] को मिलाए (छूने वाली भी मिलती हैं) और उन्हें शुरुआत के अनुसार क्रमबद्ध करके लौटाए।",
+  "inputDescription": "सीमाओं की ऐरे `ranges`, हर एक [start, end] जहाँ start <= end (कम से कम एक सीमा)।",
+  "outputDescription": "मिलाई गई सीमाएँ।"
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "एक मेथड `solve(nums, k)` लिखें जो सबसे ज़्यादा आने वाली k संख्याएँ लौटाए, सबसे ज़्यादा वाली पहले। समान बारंबारता वाली संख्याएँ छोटी से बड़ी के क्रम में।",
+  "inputDescription": "ऐरे `nums` और पूर्णांक `k` (1 <= k <= अलग मानों की संख्या)।",
+  "outputDescription": "k संख्याओं की ऐरे।"
+ },
+ "GATE // NEXT ORDER": {
+  "description": "एक मेथड `solve(nums)` लिखें जो संख्याओं की शब्दकोश क्रम में अगली व्यवस्था लौटाए। अगर nums पहले से आखिरी व्यवस्था है, तो पहली (आरोही क्रम) लौटाएँ।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है)।",
+  "outputDescription": "अगली व्यवस्था।"
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "एक मेथड `solve(grid)` लिखें जो केवल दाएँ या नीचे चलते हुए ऊपरी-बाएँ सेल से निचले-दाएँ सेल तक के रास्ते का सबसे छोटा योग लौटाए।",
+  "inputDescription": "गैर-ऋणात्मक पूर्णांकों की आयताकार ग्रिड `grid` (कम से कम एक सेल)।",
+  "outputDescription": "रास्ते का सबसे छोटा योग।"
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "एक मेथड `solve(grid)` लिखें जो केवल दाएँ या नीचे चलते हुए ऊपरी-बाएँ सेल से निचले-दाएँ सेल तक के रास्ते गिने। 1 वाले सेल दीवार हैं; 0 खाली है।",
+  "inputDescription": "0 और 1 की आयताकार ग्रिड `grid` (15 x 15 तक)।",
+  "outputDescription": "रास्तों की संख्या।"
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "अक्षरों को संख्याओं में कोड किया जाता है: A = 1, B = 2, ..., Z = 26। एक मेथड `solve(s)` लिखें जो लौटाए कि अंकों की स्ट्रिंग s को अक्षरों में कितने तरीकों से वापस डिकोड किया जा सकता है।",
+  "inputDescription": "अंकों की गैर-खाली स्ट्रिंग `s` (लंबाई 30 तक)।",
+  "outputDescription": "डिकोड करने के तरीकों की संख्या (न हो तो 0)।"
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "एक मेथड `solve(tokens)` लिखें जो रिवर्स पोलिश नोटेशन में लिखे व्यंजक का मान निकाले। संख्याएँ स्टैक में जाती हैं, और +, -, * या / आखिरी दो मान लेते हैं। भाग शून्य की ओर काटा जाता है।",
+  "inputDescription": "एक सही व्यंजक बनाने वाली स्ट्रिंग्स की ऐरे `tokens`।",
+  "outputDescription": "व्यंजक का मान।"
+ },
+ "GATE // WARM FRONT": {
+  "description": "एक मेथड `solve(temps)` लिखें जो हर दिन के लिए लौटाए कि अधिक गर्म तापमान के लिए कितने दिन इंतज़ार करना होगा, या कभी न आए तो 0।",
+  "inputDescription": "दैनिक तापमानों की ऐरे `temps` (खाली हो सकती है)।",
+  "outputDescription": "इंतज़ार के दिनों की ऐरे।"
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "एक मेथड `solve(nums)` लिखें जो ऐरे में कहीं भी, किसी भी क्रम में मौजूद लगातार पूर्ण संख्याओं (जैसे 4, 5, 6, 7) की सबसे लंबी श्रृंखला की लंबाई लौटाए।",
+  "inputDescription": "पूर्णांकों की ऐरे `nums` (खाली हो सकती है, दोहराव हो सकता है)।",
+  "outputDescription": "सबसे लंबी श्रृंखला की लंबाई।"
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "एक मेथड `solve(s, words)` लिखें जो true लौटाए अगर s को ऐसे टुकड़ों में बाँटा जा सके जो सभी शब्द सूची में हों। शब्द दोबारा इस्तेमाल हो सकते हैं।",
+  "inputDescription": "स्ट्रिंग `s` और गैर-खाली स्ट्रिंग्स की ऐरे `words`।",
+  "outputDescription": "Boolean true या false।"
  }
 }

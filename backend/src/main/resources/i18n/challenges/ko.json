@@ -208,5 +208,545 @@
   "description": "배열을 오른쪽으로 k칸 회전하는 메서드 `solve(nums, k)`를 작성하세요 (마지막 원소가 맨 앞으로 이동, k번).",
   "inputDescription": "배열 `nums` (비어 있을 수 있음)와 정수 `k` (0 <= k <= 1000000).",
   "outputDescription": "회전한 배열."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "n이 3으로 나누어떨어지면 true, 아니면 false를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "부호를 무시하고 n의 마지막 자릿수를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (-100000 <= n <= 100000).",
+  "outputDescription": "0부터 9까지의 숫자."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "부호를 무시하고 n의 자릿수 개수를 반환하는 메서드 `solve(n)`를 작성하세요. 0은 한 자리입니다.",
+  "inputDescription": "정수 `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "자릿수 개수."
+ },
+ "GATE // SIGN READER": {
+  "description": "n에 따라 \"positive\", \"negative\" 또는 \"zero\"를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n`.",
+  "outputDescription": "positive, negative, zero 중 하나의 단어."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "세 수 중 가장 큰 수를 반환하는 메서드 `solve(a, b, c)`를 작성하세요.",
+  "inputDescription": "세 정수 `a`, `b`, `c`.",
+  "outputDescription": "가장 큰 값."
+ },
+ "GATE // RANGE SUM": {
+  "description": "1 + 2 + ... + n을 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 10000).",
+  "outputDescription": "합 (n = 0이면 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "1*1 + 2*2 + ... + n*n을 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 1000).",
+  "outputDescription": "제곱의 합."
+ },
+ "GATE // POWER CELL": {
+  "description": "a의 b제곱을 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "정수 `a` (-10 <= a <= 10)와 `b` (0 <= b <= 9).",
+  "outputDescription": "a의 b제곱 (어떤 수든 0제곱은 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "n을 범위 [lo, hi]로 제한하는 (n이 더 작으면 lo, 더 크면 hi, 그 외에는 n) 메서드 `solve(n, lo, hi)`를 작성하세요.",
+  "inputDescription": "정수 `n`, `lo`, `hi` (lo <= hi).",
+  "outputDescription": "제한된 값."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "윤년이면 true를 반환하는 메서드 `solve(year)`를 작성하세요. 윤년은 4로 나누어떨어지는 해이며, 100으로 나누어떨어지지만 400으로는 나누어떨어지지 않는 해는 제외합니다.",
+  "inputDescription": "정수 `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "시간을 \"M:SS\" 형식(분, 콜론, 두 자리 초)으로 만드는 메서드 `solve(seconds)`를 작성하세요.",
+  "inputDescription": "정수 `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "\"2:05\" 같은 문자열."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "모든 수의 곱을 반환하는 메서드 `solve(nums)`를 작성하세요. 빈 배열의 곱은 1입니다.",
+  "inputDescription": "정수 배열 `nums` (값이 작아 결과가 int에 들어감).",
+  "outputDescription": "곱."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "nums에 k가 몇 번 나오는지 반환하는 메서드 `solve(nums, k)`를 작성하세요.",
+  "inputDescription": "배열 `nums` (비어 있을 수 있음)와 정수 `k`.",
+  "outputDescription": "등장 횟수."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "nums에서 k가 처음 나오는 인덱스를 반환하는 (없으면 -1) 메서드 `solve(nums, k)`를 작성하세요.",
+  "inputDescription": "배열 `nums` (비어 있을 수 있음)와 정수 `k`.",
+  "outputDescription": "인덱스 또는 -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "배열에 0이 있으면 true를 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "가장 큰 수와 가장 작은 수의 차이를 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "비어 있지 않은 정수 배열 `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "짝수만 원래 순서대로 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "짝수 배열."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "양수만의 합을 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "0보다 큰 수들의 합."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "모든 수를 두 배로 만든 새 배열을 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "두 배가 된 값의 배열."
+ },
+ "GATE // BOOKENDS": {
+  "description": "nums의 첫 번째와 마지막 요소로 된 배열을 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "비어 있지 않은 정수 배열 `nums`.",
+  "outputDescription": "배열 [첫 번째, 마지막]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "배열의 모든 수가 같으면 true를 반환하는 메서드 `solve(nums)`를 작성하세요. 빈 배열도 같은 것으로 봅니다.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "k보다 엄격히 큰 수가 몇 개인지 반환하는 메서드 `solve(nums, k)`를 작성하세요.",
+  "inputDescription": "배열 `nums` (비어 있을 수 있음)와 정수 `k`.",
+  "outputDescription": "개수."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "가장 큰 수의 인덱스를 반환하는 메서드 `solve(nums)`를 작성하세요. 여러 번 나오면 첫 번째 인덱스를 반환하세요.",
+  "inputDescription": "비어 있지 않은 정수 배열 `nums`.",
+  "outputDescription": "인덱스."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "한 글자 문자열 c가 s에 몇 번 나오는지 반환하는 메서드 `solve(s, c)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음)와 한 글자 문자열 `c`.",
+  "outputDescription": "등장 횟수."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "s가 prefix로 시작하면 true를 반환하는 메서드 `solve(s, prefix)`를 작성하세요.",
+  "inputDescription": "문자열 `s`와 `prefix` (둘 다 비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "s를 n번 반복한 문자열을 반환하는 메서드 `solve(s, n)`를 작성하세요.",
+  "inputDescription": "문자열 `s`와 정수 `n` (0 <= n <= 20).",
+  "outputDescription": "반복된 문자열."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "s에서 모든 공백 문자를 제거하는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "공백이 없는 문자열."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "모음(대소문자 구분 없이 a, e, i, o, u)이 아닌 영문자를 세는 메서드 `solve(s)`를 작성하세요. 숫자, 공백, 기호는 세지 않습니다.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "자음의 개수."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "s에 있는 숫자 문자 0-9를 세는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "숫자의 개수."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "s에 있는 대문자 A-Z를 세는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "대문자의 개수."
+ },
+ "GATE // WORD LINK": {
+  "description": "단어 사이에 하이픈을 넣어 하나의 문자열로 잇는 메서드 `solve(words)`를 작성하세요.",
+  "inputDescription": "문자열 배열 `words` (비어 있을 수 있음).",
+  "outputDescription": "이어 붙인 문자열 (단어가 없으면 빈 문자열)."
+ },
+ "GATE // LONG WORD": {
+  "description": "가장 긴 단어의 길이를 반환하는 (단어가 없으면 0) 메서드 `solve(words)`를 작성하세요.",
+  "inputDescription": "문자열 배열 `words` (비어 있을 수 있음).",
+  "outputDescription": "가장 큰 길이."
+ },
+ "GATE // INITIALS": {
+  "description": "각 단어의 첫 글자를 대문자로 반환하는 메서드 `solve(text)`를 작성하세요. 단어는 공백 하나로 구분됩니다.",
+  "inputDescription": "하나 이상의 단어로 된 문자열 `text`.",
+  "outputDescription": "머리글자 (예: \"NGC\")."
+ },
+ "GATE // CORE CHAR": {
+  "description": "s의 가운데 문자를 반환하는 (길이가 짝수면 가운데 두 문자) 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "비어 있지 않은 문자열 `s`.",
+  "outputDescription": "한 글자 또는 두 글자."
+ },
+ "GATE // END SWAP": {
+  "description": "s의 첫 문자와 마지막 문자를 바꾸는 메서드 `solve(s)`를 작성하세요. 길이가 2보다 짧은 문자열은 그대로입니다.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "양 끝을 바꾼 문자열."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "모든 문자를 두 번씩 쓰는 (\"abc\"는 \"aabbcc\"가 됨) 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "모든 문자가 두 번씩 쓰인 문자열."
+ },
+ "GATE // ODD SUM": {
+  "description": "홀수들의 합을 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "홀수들의 합."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "1부터 n까지의 수 중 k로 나누어떨어지는 수를 세는 메서드 `solve(n, k)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 100000)과 `k` (1 <= k <= 1000).",
+  "outputDescription": "개수."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "n의 각 자릿수의 곱을 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 100000000).",
+  "outputDescription": "모든 자릿수의 곱."
+ },
+ "GATE // COIN STACK": {
+  "description": "합이 n이 되는 5원과 1원 동전의 최소 개수를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 100000).",
+  "outputDescription": "동전 개수."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "24시간제(0-23) 시를 12시간제(1-12)로 바꾸는 메서드 `solve(h)`를 작성하세요.",
+  "inputDescription": "정수 `h` (0 <= h <= 23).",
+  "outputDescription": "1부터 12까지의 시."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "90 이상이면 \"A\", 80-89는 \"B\", 70-79는 \"C\", 60-69는 \"D\", 60 미만은 \"F\"를 반환하는 메서드 `solve(score)`를 작성하세요.",
+  "inputDescription": "정수 `score` (0 <= score <= 100).",
+  "outputDescription": "문자 등급."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "변 a, b, c로 삼각형을 만들 수 있으면 true를 반환하는 메서드 `solve(a, b, c)`를 작성하세요. 각 변은 나머지 두 변의 합보다 짧아야 합니다.",
+  "inputDescription": "세 양의 정수 `a`, `b`, `c` (10000까지).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "두 배열의 길이가 같고 같은 수가 같은 순서로 있으면 true를 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "두 정수 배열 `a`와 `b` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "n이 몇 개의 0으로 끝나는지 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "양의 정수 `n` (1 <= n <= 1000000000).",
+  "outputDescription": "끝에 있는 0의 개수."
+ },
+ "GATE // MERGE LINE": {
+  "description": "정렬된 두 배열을 하나의 정렬된 배열로 합치는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "오름차순으로 정렬된 두 배열 `a`와 `b` (비어 있을 수 있음).",
+  "outputDescription": "모든 수가 담긴 하나의 정렬된 배열."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "다른 수의 순서를 유지하면서 모든 0을 끝으로 옮기는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "재배치된 배열."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "누적 합을 반환하는 (i번째 요소는 nums[0] + ... + nums[i]) 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "누적 합 배열."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "중복 없는 정렬된 배열에서 target의 인덱스를 반환하는 (없으면 -1) 메서드 `solve(nums, target)`를 작성하세요. 이진 탐색을 사용해 보세요.",
+  "inputDescription": "서로 다른 정수로 된 정렬된 배열 `nums` (비어 있을 수 있음)와 정수 `target`.",
+  "outputDescription": "인덱스 또는 -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "정렬된 배열에서 target의 인덱스, 또는 정렬을 유지하려면 삽입해야 할 위치를 반환하는 메서드 `solve(nums, target)`를 작성하세요.",
+  "inputDescription": "서로 다른 정수로 된 정렬된 배열 `nums` (비어 있을 수 있음)와 정수 `target`.",
+  "outputDescription": "0부터 배열 길이까지의 인덱스."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "nums[i] + nums[j] == k인 위치 쌍 i < j를 세는 메서드 `solve(nums, k)`를 작성하세요.",
+  "inputDescription": "배열 `nums` (길이 1000까지)와 정수 `k`.",
+  "outputDescription": "쌍의 개수."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "s에서 한 번만 나오는 첫 문자의 인덱스를 반환하는 (없으면 -1) 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "영문 소문자로 된 문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "인덱스 또는 -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "글자를 일관되게 바꿔서 a를 b로 만들 수 있으면 true를 반환하는 메서드 `solve(a, b)`를 작성하세요. 각 글자는 항상 같은 글자로 바뀌고, 서로 다른 두 글자가 같은 글자로 바뀌지는 않습니다.",
+  "inputDescription": "영문 소문자로 된 두 문자열 `a`와 `b`.",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "단어들이 패턴을 따르면 true를 반환하는 메서드 `solve(pattern, words)`를 작성하세요. 각 글자는 하나의 단어를 나타내고, 서로 다른 글자는 서로 다른 단어를 나타냅니다.",
+  "inputDescription": "영문 소문자로 된 문자열 `pattern`과 문자열 배열 `words`.",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "s에서 모음(대소문자 구분 없이 a, e, i, o, u)의 순서만 뒤집고 다른 문자는 그대로 두는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "모음 순서를 뒤집은 문자열."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "단어의 순서를 뒤집는 메서드 `solve(text)`를 작성하세요. 단어는 공백 하나로 구분됩니다.",
+  "inputDescription": "하나 이상의 단어로 된 문자열 `text`.",
+  "outputDescription": "공백 하나로 구분된, 역순의 단어들."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "배열에 서로 다른 값이 몇 개인지 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "서로 다른 값의 개수."
+ },
+ "GATE // OVERLAP": {
+  "description": "두 배열 모두에 있는 수를 각각 한 번씩 오름차순으로 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "두 정수 배열 `a`와 `b` (비어 있을 수 있음).",
+  "outputDescription": "중복 없는 정렬된 배열."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "두 배열 중 정확히 한쪽에만 있는 수를 각각 한 번씩 오름차순으로 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "두 정수 배열 `a`와 `b` (비어 있을 수 있음).",
+  "outputDescription": "중복 없는 정렬된 배열."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "a를 회전해서 b를 만들 수 있으면 true를 반환하는 메서드 `solve(a, b)`를 작성하세요. 회전은 a의 앞쪽 몇 글자를 끝으로 옮기는 것입니다.",
+  "inputDescription": "두 문자열 `a`와 `b` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "배열이 하나의 꼭대기까지 엄격히 증가한 뒤 엄격히 감소하면 true를 반환하는 메서드 `solve(nums)`를 작성하세요. 꼭대기는 첫 번째나 마지막 요소일 수 없습니다.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ONE WAY": {
+  "description": "배열이 한 번도 감소하지 않거나 한 번도 증가하지 않으면 true를 반환하는 메서드 `solve(nums)`를 작성하세요. 같은 이웃은 허용됩니다.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "격자의 모든 수의 합을 반환하는 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "격자 `grid` (행 길이가 다를 수 있고 일부는 비어 있을 수 있음).",
+  "outputDescription": "합계."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "각 행의 가장 큰 수를 반환하는 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "비어 있지 않은 행으로 된 격자 `grid`.",
+  "outputDescription": "각 행의 최댓값 배열."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "격자의 전치를 반환하는 (행이 열이 됨) 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "행과 열이 각각 하나 이상인 직사각형 격자 `grid`.",
+  "outputDescription": "전치된 격자."
+ },
+ "GATE // BORDER SUM": {
+  "description": "격자 바깥 테두리에 있는 수의 합을 반환하는 (각 칸은 한 번만 셈) 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "행과 열이 각각 하나 이상인 직사각형 격자 `grid`.",
+  "outputDescription": "테두리 칸의 합."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "격자의 음수를 세는 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "격자 `grid` (행이 비어 있을 수 있음).",
+  "outputDescription": "음수의 개수."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "스택 명령을 실행하는 메서드 `solve(ops)`를 작성하세요. \"push X\"는 수 X를 맨 위에 올리고, \"pop\"은 맨 위를 제거합니다(스택이 비어 있으면 아무 일도 없음). 스택을 아래에서 위 순서로 반환하세요.",
+  "inputDescription": "명령 배열 `ops` (비어 있을 수 있음).",
+  "outputDescription": "남은 수 (맨 아래부터)."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "큐 명령을 실행하는 메서드 `solve(ops)`를 작성하세요. \"enq X\"는 수 X를 뒤에 추가하고, \"deq\"는 맨 앞을 제거합니다(큐가 비어 있으면 아무 일도 없음). 큐를 앞에서 뒤 순서로 반환하세요.",
+  "inputDescription": "명령 배열 `ops` (비어 있을 수 있음).",
+  "outputDescription": "남은 수 (맨 앞부터)."
+ },
+ "GATE // BACKSPACE": {
+  "description": "'#'이 백스페이스인 키보드로 s를 입력하는 메서드 `solve(s)`를 작성하세요. '#'은 앞 문자가 있으면 지웁니다. 최종 텍스트를 반환하세요.",
+  "inputDescription": "영문자와 '#'로 된 문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "입력된 텍스트."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "+와 -로 이어진 음이 아닌 정수들의 식을 계산하는 (공백과 괄호 없음) 메서드 `solve(expr)`를 작성하세요.",
+  "inputDescription": "\"12+3-4\" 같은 문자열 `expr`.",
+  "outputDescription": "식의 값."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "n이 행복한 수이면 true를 반환하는 메서드 `solve(n)`를 작성하세요. 수를 각 자릿수 제곱의 합으로 계속 바꾸면 결국 1이 되는 수입니다.",
+  "inputDescription": "양의 정수 `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "n이 2의 거듭제곱(1, 2, 4, 8, ...)이면 true를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n`.",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "1이 될 때까지의 단계 수를 세는 메서드 `solve(n)`를 작성하세요. n이 짝수면 2로 나누고, 홀수면 3n + 1로 바꿉니다.",
+  "inputDescription": "양의 정수 `n` (1 <= n <= 10000).",
+  "outputDescription": "단계 수."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "n이 완전수이면 true를 반환하는 메서드 `solve(n)`를 작성하세요. 완전수는 n보다 작은 약수들의 합이 n과 같은 수입니다(6 = 1 + 2 + 3처럼).",
+  "inputDescription": "양의 정수 `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "a와 b의 최소공배수(둘 다로 나누어떨어지는 가장 작은 양수)를 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "양의 정수 `a`와 `b` (1 <= a, b <= 10000).",
+  "outputDescription": "최소공배수."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "n의 양의 약수 개수를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "양의 정수 `n` (1 <= n <= 1000000).",
+  "outputDescription": "약수의 개수."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "숫자 0-9와 대문자 A-F를 사용해 n을 주어진 진법으로 쓰는 메서드 `solve(n, base)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 1000000)과 `base` (2 <= base <= 16).",
+  "outputDescription": "그 진법으로 쓴 수."
+ },
+ "GATE // BIT DECODER": {
+  "description": "이진 문자열을 십진수 값으로 바꾸는 메서드 `solve(bits)`를 작성하세요.",
+  "inputDescription": "0과 1로 된 문자열 `bits` (1~30자).",
+  "outputDescription": "십진수 값."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "n의 이진 표현에 1인 비트가 몇 개인지 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 2000000000).",
+  "outputDescription": "1인 비트의 개수."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "파스칼 삼각형의 k번째 행을 반환하는 메서드 `solve(k)`를 작성하세요. 0번째 행은 [1], 1번째 행은 [1, 1], 2번째 행은 [1, 2, 1]입니다.",
+  "inputDescription": "정수 `k` (0 <= k <= 30).",
+  "outputDescription": "k번째 행의 배열."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "한 번에 1칸 또는 2칸씩 올라 n칸 계단을 오르는 방법의 수를 반환하는 메서드 `solve(n)`를 작성하세요.",
+  "inputDescription": "정수 `n` (0 <= n <= 40).",
+  "outputDescription": "방법의 수 (0칸이면 1가지)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "어떤 날 사서 이후의 날에 팔 때 얻을 수 있는 최대 이익을 반환하는 (이익이 불가능하면 0) 메서드 `solve(prices)`를 작성하세요.",
+  "inputDescription": "음이 아닌 정수 배열 `prices` (비어 있을 수 있음).",
+  "outputDescription": "최대 이익."
+ },
+ "GATE // RISING RUN": {
+  "description": "이웃한 수가 엄격히 증가하는 가장 긴 구간의 길이를 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "가장 긴 증가 구간의 길이 (빈 배열이면 0)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "모든 짝수를 먼저, 그다음 모든 홀수를 놓는 메서드 `solve(nums)`를 작성하세요. 각 그룹 안에서는 원래 순서를 유지합니다.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "재배치된 배열."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "k번째로 큰 수를 반환하는 (k = 1이 가장 큰 수) 메서드 `solve(nums, k)`를 작성하세요. 같은 수는 따로 셉니다.",
+  "inputDescription": "배열 `nums`와 정수 `k` (1 <= k <= 길이).",
+  "outputDescription": "k번째로 큰 값."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "왼쪽 수들의 합과 오른쪽 수들의 합이 같아지는 첫 번째 인덱스를 반환하는 (없으면 -1) 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "인덱스 또는 -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "s에 영어 알파벳의 모든 글자가 대소문자 구분 없이 적어도 한 번씩 있으면 true를 반환하는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "문자열 `s` (비어 있을 수 있음).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "n이 각 자릿수를 자릿수 개수만큼 거듭제곱한 합과 같으면 true를 반환하는 메서드 `solve(n)`를 작성하세요. 예: 153 = 1^3 + 5^3 + 3^3.",
+  "inputDescription": "음이 아닌 정수 `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean true 또는 false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "격자의 모든 수를 나선 순서로 반환하는 메서드 `solve(grid)`를 작성하세요. 위쪽 행을 따라가고, 오른쪽 가장자리를 내려가고, 아래쪽 행을 되돌아오고, 왼쪽 가장자리를 올라가며 안쪽으로 반복합니다.",
+  "inputDescription": "행과 열이 각각 하나 이상인 직사각형 격자 `grid`.",
+  "outputDescription": "나선 순서의 수."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "정사각형 격자를 시계 방향으로 90도 회전해 반환하는 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "정사각형 격자 `grid` (1 <= 크기 <= 50).",
+  "outputDescription": "회전한 격자."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "섬의 개수를 세는 메서드 `solve(grid)`를 작성하세요. 섬은 위, 아래, 왼쪽, 오른쪽으로 이어진 1의 묶음입니다. 0은 물입니다.",
+  "inputDescription": "0과 1로 된 직사각형 격자 `grid` (50 x 50까지).",
+  "outputDescription": "섬의 개수."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "모든 단어가 공유하는 가장 긴 접두사를 반환하는 (없으면 빈 문자열) 메서드 `solve(words)`를 작성하세요.",
+  "inputDescription": "문자열 배열 `words` (단어가 하나 이상).",
+  "outputDescription": "공통 접두사."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "s의 부분 문자열 중 거꾸로 읽어도 같은 가장 긴 것을 반환하는 메서드 `solve(s)`를 작성하세요. 같은 길이가 여러 개면 가장 먼저 시작하는 것을 반환하세요.",
+  "inputDescription": "영문 소문자로 된 문자열 `s` (길이 1000까지, 비어 있을 수 있음).",
+  "outputDescription": "가장 긴 회문 부분 문자열."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "a를 b로 바꾸는 한 글자 삽입, 삭제, 교체의 최소 횟수를 반환하는 메서드 `solve(a, b)`를 작성하세요.",
+  "inputDescription": "두 문자열 `a`와 `b` (길이 500까지, 비어 있을 수 있음).",
+  "outputDescription": "편집 거리."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "최장 공통 부분 수열의 길이를 반환하는 메서드 `solve(a, b)`를 작성하세요. 두 문자열에 같은 순서로 나오는 문자들이며, 붙어 있을 필요는 없습니다.",
+  "inputDescription": "두 문자열 `a`와 `b` (길이 1000까지, 비어 있을 수 있음).",
+  "outputDescription": "최장 공통 부분 수열의 길이."
+ },
+ "GATE // COIN VAULT": {
+  "description": "금액 amount를 만드는 데 필요한 최소 동전 개수를 반환하는 (불가능하면 -1) 메서드 `solve(coins, amount)`를 작성하세요. 각 동전은 몇 번이든 쓸 수 있습니다.",
+  "inputDescription": "양의 액면가 배열 `coins`와 정수 `amount` (0 <= amount <= 10000).",
+  "outputDescription": "최소 동전 개수 또는 -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "이웃한 두 수를 함께 고르지 않고 배열에서 얻을 수 있는 가장 큰 합을 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "음이 아닌 정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "가능한 가장 큰 합."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "겹치는 구간 [start, end](맞닿은 구간 포함)를 합치고 시작점 순으로 정렬해 반환하는 메서드 `solve(ranges)`를 작성하세요.",
+  "inputDescription": "구간 배열 `ranges`, 각 구간은 [start, end] (start <= end, 최소 한 개).",
+  "outputDescription": "합쳐진 구간들."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "가장 자주 나오는 수 k개를 빈도가 높은 순으로 반환하는 메서드 `solve(nums, k)`를 작성하세요. 빈도가 같으면 작은 수부터 놓습니다.",
+  "inputDescription": "배열 `nums`와 정수 `k` (1 <= k <= 서로 다른 값의 개수).",
+  "outputDescription": "k개의 수로 된 배열."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "사전 순으로 다음 배열 순서를 반환하는 메서드 `solve(nums)`를 작성하세요. nums가 이미 마지막 순서라면 첫 번째 순서(오름차순)를 반환하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있음).",
+  "outputDescription": "다음 순서."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "오른쪽이나 아래로만 이동해 왼쪽 위 칸에서 오른쪽 아래 칸까지 가는 경로의 최소 합을 반환하는 메서드 `solve(grid)`를 작성하세요.",
+  "inputDescription": "음이 아닌 정수로 된 직사각형 격자 `grid` (최소 한 칸).",
+  "outputDescription": "경로의 최소 합."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "오른쪽이나 아래로만 이동해 왼쪽 위 칸에서 오른쪽 아래 칸까지 가는 경로의 수를 세는 메서드 `solve(grid)`를 작성하세요. 1인 칸은 벽이고 0은 지나갈 수 있습니다.",
+  "inputDescription": "0과 1로 된 직사각형 격자 `grid` (15 x 15까지).",
+  "outputDescription": "경로의 수."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "글자는 숫자로 인코딩됩니다: A = 1, B = 2, ..., Z = 26. 숫자 문자열 s를 글자로 다시 해독하는 방법의 수를 반환하는 메서드 `solve(s)`를 작성하세요.",
+  "inputDescription": "숫자로 된 비어 있지 않은 문자열 `s` (길이 30까지).",
+  "outputDescription": "해독 방법의 수 (없으면 0)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "역폴란드 표기법의 식을 계산하는 메서드 `solve(tokens)`를 작성하세요. 수는 스택에 쌓이고, +, -, *, /는 마지막 두 값을 사용합니다. 나눗셈은 0 방향으로 버립니다.",
+  "inputDescription": "올바른 식을 이루는 문자열 배열 `tokens`.",
+  "outputDescription": "식의 값."
+ },
+ "GATE // WARM FRONT": {
+  "description": "각 날마다 더 따뜻한 날까지 며칠을 기다려야 하는지 반환하는 (오지 않으면 0) 메서드 `solve(temps)`를 작성하세요.",
+  "inputDescription": "일별 기온 배열 `temps` (비어 있을 수 있음).",
+  "outputDescription": "기다리는 일수의 배열."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "배열 어디에서든 어떤 순서로든 나오는 연속된 정수(4, 5, 6, 7 같은)의 가장 긴 길이를 반환하는 메서드 `solve(nums)`를 작성하세요.",
+  "inputDescription": "정수 배열 `nums` (비어 있을 수 있고 중복 가능).",
+  "outputDescription": "가장 긴 연속의 길이."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "s를 모두 단어 목록에 있는 조각들로 나눌 수 있으면 true를 반환하는 메서드 `solve(s, words)`를 작성하세요. 단어는 여러 번 써도 됩니다.",
+  "inputDescription": "문자열 `s`와 비어 있지 않은 문자열 배열 `words`.",
+  "outputDescription": "Boolean true 또는 false."
  }
 }

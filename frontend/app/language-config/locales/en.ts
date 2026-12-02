@@ -593,7 +593,7 @@ const en = {
   tp_f1: "Students join with a QR code and just a name, no accounts",
   tp_f2: "A live table: who solved what, attempts, who is stuck",
   tp_f3: "Read every solution each student sent",
-  tp_f4: "42 ready tasks plus your own, checked automatically",
+  tp_f4: "150 ready tasks plus your own, checked automatically",
   tp_month: "Month",
   tp_year: "School year",
   tp_save: "-{{n}}%",
