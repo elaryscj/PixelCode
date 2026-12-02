@@ -237,8 +237,17 @@ final class BotPhysics {
                 }
                 continue;
             }
-            boolean headX = p.x + CHAR_W - HEAD_INSET > l && p.x + HEAD_INSET < r;
-            if (headX && p.vy > 0 && prevY + CHAR_H <= bot + 0.6 && p.y + CHAR_H > bot) {
+            if (hitsCeiling(p.x, p.y, prevY, p.vy, plat)) {
+                // corner correction (same as physics.ts): only the rim clipped -> slide past it
+                double slideLeft = -(p.x + CHAR_W - HEAD_INSET - l) - 0.02;
+                double slideRight = r - (p.x + HEAD_INSET) + 0.02;
+                double nudge = -slideLeft <= slideRight ? slideLeft : slideRight;
+                double nx = p.x + nudge;
+                if (Math.abs(nudge) <= CORNER_NUDGE && nx >= 1 && nx <= 100 - CHAR_W - 1
+                        && !ceilingAt(plats, nx, p.y, prevY, p.vy)) {
+                    p.x = nx;
+                    continue;
+                }
                 p.y = bot - CHAR_H;
                 p.vy = 0;
             }
@@ -334,8 +343,28 @@ final class BotPhysics {
     }
 
     private static final double EPS = 0.01;
+
+    /** Moving up, the (inset) head crossed the underside of this solid block this step. */
+    private static boolean hitsCeiling(double x, double y, double prevY, double vy, ArenaLayout.Platform plat) {
+        double bot = blockBottom(plat);
+        return vy > 0
+                && x + CHAR_W - HEAD_INSET > plat.x()
+                && x + HEAD_INSET < plat.x() + plat.w()
+                && prevY + CHAR_H <= bot + 0.6
+                && y + CHAR_H > bot;
+    }
+
+    private static boolean ceilingAt(List<ArenaLayout.Platform> plats, double x, double y, double prevY, double vy) {
+        for (ArenaLayout.Platform o : plats) {
+            if (isSolidBlock(o) && hitsCeiling(x, y, prevY, vy, o)) {
+                return true;
+            }
+        }
+        return false;
+    }
     /** how much narrower than the sprite the collision box is, at the head and at the sides */
     static final double HEAD_INSET = 1.6;
+    static final double CORNER_NUDGE = 2.2;
     static final double SIDE_INSET = 1.2;
 
     /** Fixed, always-there platforms are solid blocks; lifts, blinking and crumbling ones are one-way. */
