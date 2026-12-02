@@ -37,6 +37,20 @@ class ChallengeEvaluatorTest {
     }
 
     @Test
+    void stringBuilderMethodsFromItsParentClassAreAllowed() {
+        String code = "class Solution {\n"
+                + "  public static String solve(String s) {\n"
+                + "    StringBuilder sb = new StringBuilder(s);\n"
+                + "    if (sb.length() > 0 && sb.charAt(0) == 'x') sb.setLength(sb.length() - 1);\n"
+                + "    return sb.reverse().toString();\n"
+                + "  }\n}";
+        EvalResult r = evaluator.evaluate(code, "solve",
+                "[{\"input\":[\"abc\"],\"expected\":\"cba\"},{\"input\":[\"xyz\"],\"expected\":\"yx\"}]");
+        assertNull(r.errorMessage);
+        assertTrue(r.passed);
+    }
+
+    @Test
     void wrongSolutionFailsWithVisibleDetails() {
         EvalResult r = sum("public static int solve(int a, int b) { return a - b; }");
         assertNull(r.errorMessage);

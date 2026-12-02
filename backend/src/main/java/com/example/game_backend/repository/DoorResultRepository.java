@@ -27,6 +27,10 @@ public interface DoorResultRepository extends JpaRepository<DoorResult, Long> {
             + " where d.createdAt >= :since group by d.challengeId, d.outcome")
     List<Object[]> summary(@Param("since") Instant since);
 
+    /** challenge ids of a player's latest doors, newest first (for "don't repeat recent challenges") */
+    @Query("select d.challengeId from DoorResult d where d.userId = :uid order by d.id desc")
+    List<Long> recentChallengeIds(@Param("uid") Long userId, Pageable page);
+
     @org.springframework.data.jpa.repository.Modifying
     @org.springframework.transaction.annotation.Transactional
     @Query("delete from DoorResult d where d.userId = :id")

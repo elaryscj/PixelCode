@@ -589,7 +589,7 @@ const id: Translation = {
   tp_f1: "Siswa masuk dengan kode QR dan nama, tanpa akun",
   tp_f2: "Tabel langsung: siapa menyelesaikan apa, percobaan, siapa yang macet",
   tp_f3: "Kode setiap jawaban dari setiap siswa",
-  tp_f4: "42 soal siap pakai plus soal Anda sendiri, dinilai otomatis",
+  tp_f4: "150 soal siap pakai plus soal Anda sendiri, dinilai otomatis",
   tp_month: "Bulan",
   tp_year: "Tahun ajaran",
   tp_save: "-{{n}}%",

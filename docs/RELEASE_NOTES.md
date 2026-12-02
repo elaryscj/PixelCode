@@ -1,5 +1,19 @@
 # PixelCode Arena release notes
 
+## v0.9.6-beta (2 December 2026)
+
+### Added
+- **108 new challenges, 150 in total** (60 EASY, 60 MEDIUM, 30 HARD), all original. New topics: strings, matrices, stacks and queues, hash maps, sorting, binary search, bit tricks and dynamic programming (edit distance, coin change, paths in a grid, word break, decode ways and more). Every challenge has at least 6 tests including an edge case (empty array, negative numbers, a single element...).
+- All new texts are translated into the 13 other languages.
+- **No repeats:** a door does not give a player a challenge they met in their last 40 doors (about 10 matches) while fresh ones of the wanted level are left.
+
+### Fixed
+- The code checker refused `StringBuilder.length()`, `setLength()` and `charAt()` ("AbstractStringBuilder is not available"): these methods are declared on StringBuilder's hidden parent class, which was missing from the sandbox allowlist.
+
+### Tested
+- Backend tests: 79 passed. Each new challenge was written twice (a Python reference computes the expected answers, the Java reference must pass them in the real sandbox). New tests: StringBuilder methods allowed, door picking avoids recent challenges (21 runs) and still works when every challenge is recent. Local stack: the seeder added 108 challenges to PostgreSQL; a HARD challenge was served in Russian through the practice API and its reference solution passed 6/6.
+
+
 ## v0.9.5-beta (2 December 2026)
 
 Code freeze moved to Friday, 4 December 2026, 23:59 (see README).

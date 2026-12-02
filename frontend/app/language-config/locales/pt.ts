@@ -589,7 +589,7 @@ const pt: Translation = {
   tp_f1: "Os alunos entram com um QR code e o nome, sem conta",
   tp_f2: "Tabela ao vivo: quem resolveu o quê, tentativas, quem travou",
   tp_f3: "O código de cada solução de cada aluno",
-  tp_f4: "42 tarefas prontas e as suas, com correção automática",
+  tp_f4: "150 tarefas prontas e as suas, com correção automática",
   tp_month: "Mês",
   tp_year: "Ano letivo",
   tp_save: "-{{n}}%",

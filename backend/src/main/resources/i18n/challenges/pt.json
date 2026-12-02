@@ -208,5 +208,545 @@
   "description": "Escreva um método `solve(nums, k)` que gire o array k passos para a direita (o último elemento vai para o início, k vezes).",
   "inputDescription": "Um array `nums` (pode estar vazio) e um inteiro `k` (0 <= k <= 1000000).",
   "outputDescription": "O array girado."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Escreva um método `solve(n)` que retorne true se n for divisível por 3, senão false.",
+  "inputDescription": "Um inteiro `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Escreva um método `solve(n)` que retorne o último dígito de n, ignorando o sinal.",
+  "inputDescription": "Um inteiro `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Um dígito de 0 a 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Escreva um método `solve(n)` que retorne quantos dígitos n tem, ignorando o sinal. Zero tem um dígito.",
+  "inputDescription": "Um inteiro `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "A quantidade de dígitos."
+ },
+ "GATE // SIGN READER": {
+  "description": "Escreva um método `solve(n)` que retorne \"positive\", \"negative\" ou \"zero\" conforme n.",
+  "inputDescription": "Um inteiro `n`.",
+  "outputDescription": "Uma das palavras positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Escreva um método `solve(a, b, c)` que retorne o maior dos três números.",
+  "inputDescription": "Três inteiros `a`, `b`, `c`.",
+  "outputDescription": "O maior valor."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Escreva um método `solve(n)` que retorne 1 + 2 + ... + n.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 10000).",
+  "outputDescription": "A soma (0 quando n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Escreva um método `solve(n)` que retorne 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 1000).",
+  "outputDescription": "A soma dos quadrados."
+ },
+ "GATE // POWER CELL": {
+  "description": "Escreva um método `solve(a, b)` que retorne a elevado a b.",
+  "inputDescription": "Inteiros `a` (-10 <= a <= 10) e `b` (0 <= b <= 9).",
+  "outputDescription": "a elevado a b (qualquer número elevado a 0 é 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Escreva um método `solve(n, lo, hi)` que limite n ao intervalo [lo, hi]: lo se n for menor, hi se n for maior, senão n.",
+  "inputDescription": "Inteiros `n`, `lo`, `hi` com lo <= hi.",
+  "outputDescription": "O valor limitado."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Escreva um método `solve(year)` que retorne true para um ano bissexto: divisível por 4, exceto anos divisíveis por 100 que não são divisíveis por 400.",
+  "inputDescription": "Um inteiro `year` (1 <= year <= 9999).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Escreva um método `solve(seconds)` que formate uma duração como \"M:SS\": minutos inteiros, dois-pontos e os segundos com dois dígitos.",
+  "inputDescription": "Um inteiro `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "Uma string como \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Escreva um método `solve(nums)` que retorne o produto de todos os números. O produto de um array vazio é 1.",
+  "inputDescription": "Um array de inteiros `nums` (valores pequenos, o resultado cabe em um int).",
+  "outputDescription": "O produto."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Escreva um método `solve(nums, k)` que retorne quantas vezes k aparece em nums.",
+  "inputDescription": "Um array `nums` (pode estar vazio) e um inteiro `k`.",
+  "outputDescription": "O número de ocorrências."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Escreva um método `solve(nums, k)` que retorne o índice da primeira ocorrência de k em nums, ou -1 se não estiver lá.",
+  "inputDescription": "Um array `nums` (pode estar vazio) e um inteiro `k`.",
+  "outputDescription": "Um índice ou -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Escreva um método `solve(nums)` que retorne true se o array contiver um zero.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Escreva um método `solve(nums)` que retorne a diferença entre o maior e o menor número.",
+  "inputDescription": "Um array não vazio de inteiros `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Escreva um método `solve(nums)` que retorne apenas os números pares, na ordem original.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O array de números pares."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Escreva um método `solve(nums)` que retorne a soma apenas dos números positivos.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "A soma dos números maiores que 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Escreva um método `solve(nums)` que retorne um novo array com cada número dobrado.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O array de valores dobrados."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Escreva um método `solve(nums)` que retorne um array com o primeiro e o último elemento de nums.",
+  "inputDescription": "Um array não vazio de inteiros `nums`.",
+  "outputDescription": "Um array [primeiro, último]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Escreva um método `solve(nums)` que retorne true se todos os números do array forem iguais. Um array vazio conta como igual.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Escreva um método `solve(nums, k)` que retorne quantos números são estritamente maiores que k.",
+  "inputDescription": "Um array `nums` (pode estar vazio) e um inteiro `k`.",
+  "outputDescription": "A quantidade."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Escreva um método `solve(nums)` que retorne o índice do maior número. Se ele aparecer várias vezes, retorne o primeiro índice.",
+  "inputDescription": "Um array não vazio de inteiros `nums`.",
+  "outputDescription": "Um índice."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Escreva um método `solve(s, c)` que retorne quantas vezes a string de uma letra c aparece em s.",
+  "inputDescription": "Uma string `s` (pode estar vazia) e uma string de um caractere `c`.",
+  "outputDescription": "O número de ocorrências."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Escreva um método `solve(s, prefix)` que retorne true se s começar com prefix.",
+  "inputDescription": "Strings `s` e `prefix` (qualquer uma pode estar vazia).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Escreva um método `solve(s, n)` que retorne s repetida n vezes.",
+  "inputDescription": "Uma string `s` e um inteiro `n` (0 <= n <= 20).",
+  "outputDescription": "A string repetida."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Escreva um método `solve(s)` que remova todos os espaços de s.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A string sem espaços."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Escreva um método `solve(s)` que conte as letras que não são vogais (a, e, i, o, u em maiúscula ou minúscula). Dígitos, espaços e símbolos não contam.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A quantidade de consoantes."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Escreva um método `solve(s)` que conte os caracteres de dígito 0-9 em s.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A quantidade de dígitos."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Escreva um método `solve(s)` que conte as letras maiúsculas A-Z em s.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A quantidade de maiúsculas."
+ },
+ "GATE // WORD LINK": {
+  "description": "Escreva um método `solve(words)` que junte as palavras em uma única string com um hífen entre elas.",
+  "inputDescription": "Um array de strings `words` (pode estar vazio).",
+  "outputDescription": "A string unida (vazia se não houver palavras)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Escreva um método `solve(words)` que retorne o comprimento da palavra mais longa, ou 0 se não houver nenhuma.",
+  "inputDescription": "Um array de strings `words` (pode estar vazio).",
+  "outputDescription": "O maior comprimento."
+ },
+ "GATE // INITIALS": {
+  "description": "Escreva um método `solve(text)` que retorne a primeira letra de cada palavra em maiúscula. As palavras são separadas por um único espaço.",
+  "inputDescription": "Uma string `text` com uma ou mais palavras.",
+  "outputDescription": "As iniciais, por exemplo \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Escreva um método `solve(s)` que retorne o caractere do meio de s, ou os dois do meio se o comprimento for par.",
+  "inputDescription": "Uma string não vazia `s`.",
+  "outputDescription": "Um ou dois caracteres."
+ },
+ "GATE // END SWAP": {
+  "description": "Escreva um método `solve(s)` que troque o primeiro e o último caractere de s. Strings com menos de 2 caracteres ficam iguais.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A string com as pontas trocadas."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Escreva um método `solve(s)` que duplique cada caractere: \"abc\" vira \"aabbcc\".",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A string com cada caractere duplicado."
+ },
+ "GATE // ODD SUM": {
+  "description": "Escreva um método `solve(nums)` que retorne a soma dos números ímpares.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "A soma dos ímpares."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Escreva um método `solve(n, k)` que conte os números de 1 a n divisíveis por k.",
+  "inputDescription": "Inteiros `n` (0 <= n <= 100000) e `k` (1 <= k <= 1000).",
+  "outputDescription": "A quantidade."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Escreva um método `solve(n)` que retorne o produto dos dígitos de n.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 100000000).",
+  "outputDescription": "O produto de todos os dígitos."
+ },
+ "GATE // COIN STACK": {
+  "description": "Escreva um método `solve(n)` que retorne o menor número de moedas de 5 e de 1 que somam n.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 100000).",
+  "outputDescription": "O número de moedas."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Escreva um método `solve(h)` que converta uma hora do relógio de 24 horas (0-23) para o de 12 horas (1-12).",
+  "inputDescription": "Um inteiro `h` (0 <= h <= 23).",
+  "outputDescription": "A hora de 1 a 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Escreva um método `solve(score)` que retorne \"A\" para 90 ou mais, \"B\" para 80-89, \"C\" para 70-79, \"D\" para 60-69 e \"F\" abaixo de 60.",
+  "inputDescription": "Um inteiro `score` (0 <= score <= 100).",
+  "outputDescription": "Uma nota em letra."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Escreva um método `solve(a, b, c)` que retorne true se os lados a, b e c puderem formar um triângulo: cada lado é menor que a soma dos outros dois.",
+  "inputDescription": "Três inteiros positivos `a`, `b`, `c` (até 10000).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Escreva um método `solve(a, b)` que retorne true se os dois arrays tiverem o mesmo comprimento e os mesmos números na mesma ordem.",
+  "inputDescription": "Dois arrays de inteiros `a` e `b` (podem estar vazios).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Escreva um método `solve(n)` que retorne com quantos zeros n termina.",
+  "inputDescription": "Um inteiro positivo `n` (1 <= n <= 1000000000).",
+  "outputDescription": "A quantidade de zeros finais."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Escreva um método `solve(a, b)` que junte dois arrays ordenados em um único array ordenado.",
+  "inputDescription": "Dois arrays `a` e `b`, ordenados em ordem crescente (podem estar vazios).",
+  "outputDescription": "Um array ordenado com todos os números."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Escreva um método `solve(nums)` que mova todos os zeros para o final, mantendo a ordem dos outros números.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O array reorganizado."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Escreva um método `solve(nums)` que retorne as somas acumuladas: o elemento i é nums[0] + ... + nums[i].",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O array de somas acumuladas."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Escreva um método `solve(nums, target)` que retorne o índice de target em um array ordenado sem repetições, ou -1. Tente a busca binária.",
+  "inputDescription": "Um array ordenado `nums` de inteiros distintos (pode estar vazio) e um inteiro `target`.",
+  "outputDescription": "Um índice ou -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Escreva um método `solve(nums, target)` que retorne o índice de target em um array ordenado, ou onde ele seria inserido para manter a ordem.",
+  "inputDescription": "Um array ordenado `nums` de inteiros distintos (pode estar vazio) e um inteiro `target`.",
+  "outputDescription": "Um índice de 0 até o comprimento do array."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Escreva um método `solve(nums, k)` que conte os pares de posições i < j com nums[i] + nums[j] == k.",
+  "inputDescription": "Um array `nums` (comprimento até 1000) e um inteiro `k`.",
+  "outputDescription": "A quantidade de pares."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Escreva um método `solve(s)` que retorne o índice do primeiro caractere que aparece só uma vez em s, ou -1.",
+  "inputDescription": "Uma string `s` de letras minúsculas (pode estar vazia).",
+  "outputDescription": "Um índice ou -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Escreva um método `solve(a, b)` que retorne true se a puder virar b trocando letras de forma consistente: cada letra é sempre trocada pela mesma, e duas letras diferentes nunca pela mesma.",
+  "inputDescription": "Duas strings `a` e `b` de letras minúsculas.",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Escreva um método `solve(pattern, words)` que retorne true se as palavras seguirem o padrão: cada letra representa uma palavra, e letras diferentes representam palavras diferentes.",
+  "inputDescription": "Uma string `pattern` de letras minúsculas e um array de strings `words`.",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Escreva um método `solve(s)` que inverta a ordem das vogais (a, e, i, o, u em maiúscula ou minúscula) de s e deixe os outros caracteres no lugar.",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "A string com as vogais invertidas."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Escreva um método `solve(text)` que inverta a ordem das palavras. As palavras são separadas por um único espaço.",
+  "inputDescription": "Uma string `text` com uma ou mais palavras.",
+  "outputDescription": "As palavras em ordem inversa, separadas por um único espaço."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Escreva um método `solve(nums)` que retorne quantos valores diferentes o array contém.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "A quantidade de valores distintos."
+ },
+ "GATE // OVERLAP": {
+  "description": "Escreva um método `solve(a, b)` que retorne os números presentes nos dois arrays, cada um uma só vez, em ordem crescente.",
+  "inputDescription": "Dois arrays de inteiros `a` e `b` (podem estar vazios).",
+  "outputDescription": "Um array ordenado sem repetições."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Escreva um método `solve(a, b)` que retorne os números que estão em exatamente um dos dois arrays, cada um uma só vez, em ordem crescente.",
+  "inputDescription": "Dois arrays de inteiros `a` e `b` (podem estar vazios).",
+  "outputDescription": "Um array ordenado sem repetições."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Escreva um método `solve(a, b)` que retorne true se b puder ser obtida girando a: movendo alguns caracteres do início de a para o final.",
+  "inputDescription": "Duas strings `a` e `b` (podem estar vazias).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Escreva um método `solve(nums)` que retorne true se o array subir estritamente até um único pico e depois descer estritamente. O pico não pode ser o primeiro nem o último elemento.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Escreva um método `solve(nums)` que retorne true se o array nunca descer, ou nunca subir (vizinhos iguais são permitidos).",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Escreva um método `solve(grid)` que retorne a soma de todos os números da grade.",
+  "inputDescription": "Uma grade `grid` (as linhas podem ter comprimentos diferentes, algumas vazias).",
+  "outputDescription": "O total."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Escreva um método `solve(grid)` que retorne o maior número de cada linha.",
+  "inputDescription": "Uma grade `grid` com linhas não vazias.",
+  "outputDescription": "Um array com o máximo de cada linha."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Escreva um método `solve(grid)` que retorne a transposta da grade: as linhas viram colunas.",
+  "inputDescription": "Uma grade retangular `grid` com pelo menos uma linha e uma coluna.",
+  "outputDescription": "A grade transposta."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Escreva um método `solve(grid)` que retorne a soma dos números na borda externa da grade (cada célula contada uma vez).",
+  "inputDescription": "Uma grade retangular `grid` com pelo menos uma linha e uma coluna.",
+  "outputDescription": "A soma das células da borda."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Escreva um método `solve(grid)` que conte os números negativos da grade.",
+  "inputDescription": "Uma grade `grid` (as linhas podem estar vazias).",
+  "outputDescription": "A quantidade de valores negativos."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Escreva um método `solve(ops)` que execute comandos de pilha: \"push X\" coloca o número X no topo, \"pop\" remove o topo (nada acontece se a pilha estiver vazia). Retorne a pilha de baixo para cima.",
+  "inputDescription": "Um array de comandos `ops` (pode estar vazio).",
+  "outputDescription": "Os números restantes, começando pelo de baixo."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Escreva um método `solve(ops)` que execute comandos de fila: \"enq X\" adiciona o número X no final, \"deq\" remove o da frente (nada acontece se a fila estiver vazia). Retorne a fila da frente para trás.",
+  "inputDescription": "Um array de comandos `ops` (pode estar vazio).",
+  "outputDescription": "Os números restantes, começando pelo da frente."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Escreva um método `solve(s)` que digite s em um teclado onde '#' é o backspace: apaga o caractere anterior, se houver. Retorne o texto final.",
+  "inputDescription": "Uma string `s` de letras e '#' (pode estar vazia).",
+  "outputDescription": "O texto digitado."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Escreva um método `solve(expr)` que calcule uma expressão de números inteiros não negativos ligados por + e - (sem espaços nem parênteses).",
+  "inputDescription": "Uma string `expr` como \"12+3-4\".",
+  "outputDescription": "O valor da expressão."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Escreva um método `solve(n)` que retorne true se n for um número feliz: substituindo o número várias vezes pela soma dos quadrados dos seus dígitos, chega-se a 1.",
+  "inputDescription": "Um inteiro positivo `n` (1 <= n <= 100000).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Escreva um método `solve(n)` que retorne true se n for uma potência de dois (1, 2, 4, 8, ...).",
+  "inputDescription": "Um inteiro `n`.",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Escreva um método `solve(n)` que conte os passos até chegar a 1: se n for par, divida por 2; senão, troque por 3n + 1.",
+  "inputDescription": "Um inteiro positivo `n` (1 <= n <= 10000).",
+  "outputDescription": "A quantidade de passos."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Escreva um método `solve(n)` que retorne true se n for um número perfeito: a soma dos seus divisores menores que n é igual a n (como 6 = 1 + 2 + 3).",
+  "inputDescription": "Um inteiro positivo `n` (1 <= n <= 100000).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Escreva um método `solve(a, b)` que retorne o mínimo múltiplo comum de a e b: o menor número positivo divisível pelos dois.",
+  "inputDescription": "Inteiros positivos `a` e `b` (1 <= a, b <= 10000).",
+  "outputDescription": "O mínimo múltiplo comum."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Escreva um método `solve(n)` que retorne quantos divisores positivos n tem.",
+  "inputDescription": "Um inteiro positivo `n` (1 <= n <= 1000000).",
+  "outputDescription": "A quantidade de divisores."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Escreva um método `solve(n, base)` que escreva n na base dada, usando os dígitos 0-9 e as letras maiúsculas A-F.",
+  "inputDescription": "Inteiros `n` (0 <= n <= 1000000) e `base` (2 <= base <= 16).",
+  "outputDescription": "O número escrito nessa base."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Escreva um método `solve(bits)` que converta uma string binária para o valor decimal.",
+  "inputDescription": "Uma string `bits` de 0 e 1 (de 1 a 30 caracteres).",
+  "outputDescription": "O valor decimal."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Escreva um método `solve(n)` que retorne quantos bits 1 a forma binária de n tem.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 2000000000).",
+  "outputDescription": "A quantidade de bits 1."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Escreva um método `solve(k)` que retorne a linha k do triângulo de Pascal (a linha 0 é [1], a linha 1 é [1, 1], a linha 2 é [1, 2, 1]).",
+  "inputDescription": "Um inteiro `k` (0 <= k <= 30).",
+  "outputDescription": "O array da linha k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Escreva um método `solve(n)` que retorne de quantas maneiras é possível subir n degraus dando passos de 1 ou 2.",
+  "inputDescription": "Um inteiro `n` (0 <= n <= 40).",
+  "outputDescription": "A quantidade de maneiras (1 para 0 degraus)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Escreva um método `solve(prices)` que retorne o melhor lucro comprando em um dia e vendendo em um dia posterior, ou 0 se não houver lucro possível.",
+  "inputDescription": "Um array `prices` de inteiros não negativos (pode estar vazio).",
+  "outputDescription": "O lucro máximo."
+ },
+ "GATE // RISING RUN": {
+  "description": "Escreva um método `solve(nums)` que retorne o comprimento da maior sequência de números vizinhos estritamente crescentes.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O comprimento da maior sequência crescente (0 para um array vazio)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Escreva um método `solve(nums)` que coloque primeiro todos os números pares e depois todos os ímpares, mantendo a ordem original dentro de cada grupo.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "O array reorganizado."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Escreva um método `solve(nums, k)` que retorne o k-ésimo maior número (k = 1 é o maior). Números iguais contam separadamente.",
+  "inputDescription": "Um array `nums` e um inteiro `k` (1 <= k <= comprimento).",
+  "outputDescription": "O k-ésimo maior valor."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Escreva um método `solve(nums)` que retorne o primeiro índice em que a soma dos números à esquerda é igual à soma dos números à direita, ou -1.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "Um índice ou -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Escreva um método `solve(s)` que retorne true se s contiver todas as letras do alfabeto inglês pelo menos uma vez (em maiúscula ou minúscula).",
+  "inputDescription": "Uma string `s` (pode estar vazia).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Escreva um método `solve(n)` que retorne true se n for igual à soma dos seus dígitos, cada um elevado ao número de dígitos (como 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Um inteiro não negativo `n` (0 <= n <= 100000000).",
+  "outputDescription": "Booleano true ou false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Escreva um método `solve(grid)` que retorne todos os números da grade em espiral: pela linha de cima, descendo pelo lado direito, voltando pela linha de baixo, subindo pelo lado esquerdo e assim por diante para dentro.",
+  "inputDescription": "Uma grade retangular `grid` com pelo menos uma linha e uma coluna.",
+  "outputDescription": "Os números em ordem de espiral."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Escreva um método `solve(grid)` que retorne a grade quadrada girada 90 graus no sentido horário.",
+  "inputDescription": "Uma grade quadrada `grid` (1 <= tamanho <= 50).",
+  "outputDescription": "A grade girada."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Escreva um método `solve(grid)` que conte as ilhas: grupos de 1 ligados para cima, para baixo, para a esquerda ou para a direita. 0 é água.",
+  "inputDescription": "Uma grade retangular `grid` de 0 e 1 (até 50 x 50).",
+  "outputDescription": "A quantidade de ilhas."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Escreva um método `solve(words)` que retorne o maior prefixo comum a todas as palavras, ou uma string vazia.",
+  "inputDescription": "Um array de strings `words` (pelo menos uma palavra).",
+  "outputDescription": "O prefixo comum."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Escreva um método `solve(s)` que retorne a maior substring de s que se lê igual de trás para frente. Se houver várias do mesmo tamanho, retorne a que começa primeiro.",
+  "inputDescription": "Uma string `s` de letras minúsculas (comprimento até 1000, pode estar vazia).",
+  "outputDescription": "A maior substring palíndroma."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Escreva um método `solve(a, b)` que retorne o menor número de inserções, remoções ou substituições de um caractere que transformam a em b.",
+  "inputDescription": "Duas strings `a` e `b` (comprimento até 500, podem estar vazias).",
+  "outputDescription": "A distância de edição."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Escreva um método `solve(a, b)` que retorne o comprimento da maior subsequência comum: caracteres que aparecem nas duas strings na mesma ordem, não necessariamente lado a lado.",
+  "inputDescription": "Duas strings `a` e `b` (comprimento até 1000, podem estar vazias).",
+  "outputDescription": "O comprimento da maior subsequência comum."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Escreva um método `solve(coins, amount)` que retorne o menor número de moedas para formar o valor (cada moeda pode ser usada quantas vezes quiser), ou -1 se for impossível.",
+  "inputDescription": "Um array `coins` de valores positivos e um inteiro `amount` (0 <= amount <= 10000).",
+  "outputDescription": "O menor número de moedas, ou -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Escreva um método `solve(nums)` que retorne a maior soma que se pode tirar do array sem pegar dois números vizinhos.",
+  "inputDescription": "Um array de inteiros não negativos `nums` (pode estar vazio).",
+  "outputDescription": "A maior soma possível."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Escreva um método `solve(ranges)` que junte os intervalos [start, end] que se sobrepõem (os que se tocam também) e os retorne ordenados pelo início.",
+  "inputDescription": "Um array de intervalos `ranges`, cada um [start, end] com start <= end (pelo menos um intervalo).",
+  "outputDescription": "Os intervalos unidos."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Escreva um método `solve(nums, k)` que retorne os k números mais frequentes, o mais frequente primeiro. Números com a mesma frequência vão do menor para o maior.",
+  "inputDescription": "Um array `nums` e um inteiro `k` (1 <= k <= quantidade de valores distintos).",
+  "outputDescription": "Um array de k números."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Escreva um método `solve(nums)` que retorne a próxima permutação dos números em ordem lexicográfica. Se nums já for a última, retorne a primeira (em ordem crescente).",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio).",
+  "outputDescription": "A próxima permutação."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Escreva um método `solve(grid)` que retorne a menor soma de um caminho da célula superior esquerda até a inferior direita, movendo-se só para a direita ou para baixo.",
+  "inputDescription": "Uma grade retangular `grid` de inteiros não negativos (pelo menos uma célula).",
+  "outputDescription": "A menor soma de caminho."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Escreva um método `solve(grid)` que conte os caminhos da célula superior esquerda até a inferior direita movendo-se só para a direita ou para baixo. Células com 1 são paredes; 0 é livre.",
+  "inputDescription": "Uma grade retangular `grid` de 0 e 1 (até 15 x 15).",
+  "outputDescription": "A quantidade de caminhos."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Letras são codificadas como números: A = 1, B = 2, ..., Z = 26. Escreva um método `solve(s)` que retorne de quantas maneiras a string de dígitos s pode ser decodificada de volta em letras.",
+  "inputDescription": "Uma string não vazia `s` de dígitos (comprimento até 30).",
+  "outputDescription": "A quantidade de decodificações (0 se não houver)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Escreva um método `solve(tokens)` que calcule uma expressão em notação polonesa reversa: os números vão para a pilha e +, -, * ou / pegam os dois últimos valores. A divisão trunca em direção a zero.",
+  "inputDescription": "Um array de strings `tokens` que forma uma expressão válida.",
+  "outputDescription": "O valor da expressão."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Escreva um método `solve(temps)` que retorne, para cada dia, quantos dias é preciso esperar por uma temperatura mais quente, ou 0 se ela nunca vier.",
+  "inputDescription": "Um array de temperaturas diárias `temps` (pode estar vazio).",
+  "outputDescription": "Um array de tempos de espera."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Escreva um método `solve(nums)` que retorne o comprimento da maior sequência de números inteiros consecutivos (como 4, 5, 6, 7) presentes em qualquer lugar do array, em qualquer ordem.",
+  "inputDescription": "Um array de inteiros `nums` (pode estar vazio e ter repetições).",
+  "outputDescription": "O comprimento da maior sequência."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Escreva um método `solve(s, words)` que retorne true se s puder ser dividida em pedaços que estejam todos na lista de palavras (as palavras podem ser reutilizadas).",
+  "inputDescription": "Uma string `s` e um array de strings não vazias `words`.",
+  "outputDescription": "Booleano true ou false."
  }
 }

@@ -208,5 +208,545 @@
   "description": "`solve(nums, k)` әдісін жазыңыз: массивті оңға k қадам бұрсын (соңғы элемент басына k рет ауысады).",
   "inputDescription": "Массив `nums` (бос болуы мүмкін) және бүтін сан `k` (0 <= k <= 1000000).",
   "outputDescription": "Бұрылған массив."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "`solve(n)` әдісін жазыңыз: n 3-ке бөлінсе true, әйтпесе false қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "`solve(n)` әдісін жазыңыз: таңбасын ескермей, n-нің соңғы цифрын қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (-100000 <= n <= 100000).",
+  "outputDescription": "0-ден 9-ға дейінгі цифр."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "`solve(n)` әдісін жазыңыз: таңбасын ескермей, n-де неше цифр бар екенін қайтарсын. Нөлде бір цифр бар.",
+  "inputDescription": "Бүтін сан `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "Цифрлар саны."
+ },
+ "GATE // SIGN READER": {
+  "description": "`solve(n)` әдісін жазыңыз: n-ге қарай \"positive\", \"negative\" немесе \"zero\" қайтарсын.",
+  "inputDescription": "Бүтін сан `n`.",
+  "outputDescription": "positive, negative, zero сөздерінің бірі."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "`solve(a, b, c)` әдісін жазыңыз: үш санның ең үлкенін қайтарсын.",
+  "inputDescription": "Үш бүтін сан `a`, `b`, `c`.",
+  "outputDescription": "Ең үлкен мән."
+ },
+ "GATE // RANGE SUM": {
+  "description": "`solve(n)` әдісін жазыңыз: 1 + 2 + ... + n қосындысын қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 10000).",
+  "outputDescription": "Қосынды (n = 0 болса, 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "`solve(n)` әдісін жазыңыз: 1*1 + 2*2 + ... + n*n қосындысын қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 1000).",
+  "outputDescription": "Квадраттар қосындысы."
+ },
+ "GATE // POWER CELL": {
+  "description": "`solve(a, b)` әдісін жазыңыз: a-ның b дәрежесін қайтарсын.",
+  "inputDescription": "Бүтін сандар `a` (-10 <= a <= 10) және `b` (0 <= b <= 9).",
+  "outputDescription": "a-ның b дәрежесі (кез келген санның 0 дәрежесі 1-ге тең)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "`solve(n, lo, hi)` әдісін жазыңыз: n-ді [lo, hi] аралығымен шектесін: n кіші болса lo, үлкен болса hi, әйтпесе n.",
+  "inputDescription": "Бүтін сандар `n`, `lo`, `hi`, мұнда lo <= hi.",
+  "outputDescription": "Шектелген мән."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "`solve(year)` әдісін жазыңыз: кібісе жыл үшін true қайтарсын: 4-ке бөлінеді, бірақ 100-ге бөлініп, 400-ге бөлінбейтін жылдар кірмейді.",
+  "inputDescription": "Бүтін сан `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "`solve(seconds)` әдісін жазыңыз: ұзақтықты \"M:SS\" түрінде жазсын: толық минуттар, қос нүкте және екі цифрлы секундтар.",
+  "inputDescription": "Бүтін сан `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "\"2:05\" сияқты жол."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "`solve(nums)` әдісін жазыңыз: барлық сандардың көбейтіндісін қайтарсын. Бос массивтің көбейтіндісі 1.",
+  "inputDescription": "Бүтін сандар массиві `nums` (кіші мәндер, нәтиже int-ке сыяды).",
+  "outputDescription": "Көбейтінді."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: nums ішінде k неше рет кездесетінін қайтарсын.",
+  "inputDescription": "Массив `nums` (бос болуы мүмкін) және бүтін сан `k`.",
+  "outputDescription": "Кездесу саны."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: nums ішінде k-ның алғашқы кездесу индексін, ал жоқ болса -1 қайтарсын.",
+  "inputDescription": "Массив `nums` (бос болуы мүмкін) және бүтін сан `k`.",
+  "outputDescription": "Индекс немесе -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "`solve(nums)` әдісін жазыңыз: массивте нөл болса true қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "`solve(nums)` әдісін жазыңыз: ең үлкен және ең кіші сандардың айырмасын қайтарсын.",
+  "inputDescription": "Бос емес бүтін сандар массиві `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "`solve(nums)` әдісін жазыңыз: тек жұп сандарды бастапқы ретімен қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Жұп сандар массиві."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "`solve(nums)` әдісін жазыңыз: тек оң сандардың қосындысын қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "0-ден үлкен сандардың қосындысы."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "`solve(nums)` әдісін жазыңыз: әр сан екі еселенген жаңа массив қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Екі еселенген мәндер массиві."
+ },
+ "GATE // BOOKENDS": {
+  "description": "`solve(nums)` әдісін жазыңыз: nums-тың бірінші және соңғы элементінен тұратын массив қайтарсын.",
+  "inputDescription": "Бос емес бүтін сандар массиві `nums`.",
+  "outputDescription": "[бірінші, соңғы] массиві."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "`solve(nums)` әдісін жазыңыз: массивтегі барлық сандар тең болса true қайтарсын. Бос массив те тең деп саналады.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: k-дан қатаң үлкен сандар санын қайтарсын.",
+  "inputDescription": "Массив `nums` (бос болуы мүмкін) және бүтін сан `k`.",
+  "outputDescription": "Саны."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "`solve(nums)` әдісін жазыңыз: ең үлкен санның индексін қайтарсын. Ол бірнеше рет кездессе, бірінші индексті қайтарыңыз.",
+  "inputDescription": "Бос емес бүтін сандар массиві `nums`.",
+  "outputDescription": "Индекс."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "`solve(s, c)` әдісін жазыңыз: бір таңбалы c жолы s ішінде неше рет кездесетінін қайтарсын.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін) және бір таңбалы жол `c`.",
+  "outputDescription": "Кездесу саны."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "`solve(s, prefix)` әдісін жазыңыз: s prefix-тен басталса true қайтарсын.",
+  "inputDescription": "Жолдар `s` және `prefix` (кез келгені бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "`solve(s, n)` әдісін жазыңыз: s-ті n рет қайталап қайтарсын.",
+  "inputDescription": "Жол `s` және бүтін сан `n` (0 <= n <= 20).",
+  "outputDescription": "Қайталанған жол."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішіндегі барлық бос орындарды өшірсін.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Бос орынсыз жол."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "`solve(s)` әдісін жазыңыз: дауысты емес әріптерді санасын (a, e, i, o, u кез келген регистрде). Цифрлар, бос орындар және белгілер саналмайды.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Дауыссыздар саны."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішіндегі 0-9 цифр таңбаларын санасын.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Цифрлар саны."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішіндегі A-Z бас әріптерін санасын.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Бас әріптер саны."
+ },
+ "GATE // WORD LINK": {
+  "description": "`solve(words)` әдісін жазыңыз: сөздерді сызықша арқылы бір жолға біріктірсін.",
+  "inputDescription": "Жолдар массиві `words` (бос болуы мүмкін).",
+  "outputDescription": "Біріктірілген жол (сөз болмаса бос)."
+ },
+ "GATE // LONG WORD": {
+  "description": "`solve(words)` әдісін жазыңыз: ең ұзын сөздің ұзындығын, ал сөз болмаса 0 қайтарсын.",
+  "inputDescription": "Жолдар массиві `words` (бос болуы мүмкін).",
+  "outputDescription": "Ең үлкен ұзындық."
+ },
+ "GATE // INITIALS": {
+  "description": "`solve(text)` әдісін жазыңыз: әр сөздің бірінші әрпін бас әріппен қайтарсын. Сөздер бір бос орынмен бөлінген.",
+  "inputDescription": "Бір немесе бірнеше сөзден тұратын жол `text`.",
+  "outputDescription": "Инициалдар, мысалы \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "`solve(s)` әдісін жазыңыз: s-тің ортаңғы таңбасын, ал ұзындығы жұп болса ортаңғы екі таңбасын қайтарсын.",
+  "inputDescription": "Бос емес жол `s`.",
+  "outputDescription": "Бір немесе екі таңба."
+ },
+ "GATE // END SWAP": {
+  "description": "`solve(s)` әдісін жазыңыз: s-тің бірінші және соңғы таңбаларының орнын ауыстырсын. 2-ден қысқа жолдар өзгермейді.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Шеттері ауыстырылған жол."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "`solve(s)` әдісін жазыңыз: әр таңбаны екі еселесін: \"abc\" \"aabbcc\" болады.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Әр таңбасы екі еселенген жол."
+ },
+ "GATE // ODD SUM": {
+  "description": "`solve(nums)` әдісін жазыңыз: тақ сандардың қосындысын қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Тақ сандардың қосындысы."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "`solve(n, k)` әдісін жазыңыз: 1-ден n-ге дейінгі k-ға бөлінетін сандарды санасын.",
+  "inputDescription": "Бүтін сандар `n` (0 <= n <= 100000) және `k` (1 <= k <= 1000).",
+  "outputDescription": "Саны."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "`solve(n)` әдісін жазыңыз: n цифрларының көбейтіндісін қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 100000000).",
+  "outputDescription": "Барлық цифрлардың көбейтіндісі."
+ },
+ "GATE // COIN STACK": {
+  "description": "`solve(n)` әдісін жазыңыз: қосындысы n болатын 5 және 1 тиындардың ең аз санын қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 100000).",
+  "outputDescription": "Тиындар саны."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "`solve(h)` әдісін жазыңыз: сағатты 24 сағаттық форматтан (0-23) 12 сағаттыққа (1-12) айналдырсын.",
+  "inputDescription": "Бүтін сан `h` (0 <= h <= 23).",
+  "outputDescription": "1-ден 12-ге дейінгі сағат."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "`solve(score)` әдісін жазыңыз: 90 және одан жоғары үшін \"A\", 80-89 үшін \"B\", 70-79 үшін \"C\", 60-69 үшін \"D\", 60-тан төмен үшін \"F\" қайтарсын.",
+  "inputDescription": "Бүтін сан `score` (0 <= score <= 100).",
+  "outputDescription": "Әріптік баға."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "`solve(a, b, c)` әдісін жазыңыз: a, b және c қабырғаларынан үшбұрыш құруға болса true қайтарсын: әр қабырға қалған екеуінің қосындысынан қысқа.",
+  "inputDescription": "Үш оң бүтін сан `a`, `b`, `c` (10000-ға дейін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "`solve(a, b)` әдісін жазыңыз: екі массивтің ұзындығы бірдей және сандары сол ретпен бірдей болса true қайтарсын.",
+  "inputDescription": "Бүтін сандардың екі массиві `a` және `b` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "`solve(n)` әдісін жазыңыз: n неше нөлмен аяқталатынын қайтарсын.",
+  "inputDescription": "Оң бүтін сан `n` (1 <= n <= 1000000000).",
+  "outputDescription": "Соңындағы нөлдер саны."
+ },
+ "GATE // MERGE LINE": {
+  "description": "`solve(a, b)` әдісін жазыңыз: екі сұрыпталған массивті бір сұрыпталған массивке біріктірсін.",
+  "inputDescription": "Өсу ретімен сұрыпталған екі массив `a` және `b` (бос болуы мүмкін).",
+  "outputDescription": "Барлық сандары бар бір сұрыпталған массив."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "`solve(nums)` әдісін жазыңыз: барлық нөлдерді соңына жылжытсын, қалған сандардың ретін сақтап.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Қайта орналастырылған массив."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "`solve(nums)` әдісін жазыңыз: жинақталған қосындыларды қайтарсын: i элемент nums[0] + ... + nums[i] тең.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Жинақталған қосындылар массиві."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "`solve(nums, target)` әдісін жазыңыз: қайталанусыз сұрыпталған массивтегі target индексін немесе -1 қайтарсын. Бинарлы іздеуді қолданып көріңіз.",
+  "inputDescription": "Әртүрлі бүтін сандардың сұрыпталған массиві `nums` (бос болуы мүмкін) және бүтін сан `target`.",
+  "outputDescription": "Индекс немесе -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "`solve(nums, target)` әдісін жазыңыз: сұрыпталған массивтегі target индексін немесе рет сақталатындай оны қоятын орынды қайтарсын.",
+  "inputDescription": "Әртүрлі бүтін сандардың сұрыпталған массиві `nums` (бос болуы мүмкін) және бүтін сан `target`.",
+  "outputDescription": "0-ден массив ұзындығына дейінгі индекс."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: nums[i] + nums[j] == k болатын i < j позиция жұптарын санасын.",
+  "inputDescription": "Массив `nums` (ұзындығы 1000-ға дейін) және бүтін сан `k`.",
+  "outputDescription": "Жұптар саны."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішінде тек бір рет кездесетін бірінші таңбаның индексін немесе -1 қайтарсын.",
+  "inputDescription": "Кіші латын әріптерінен тұратын жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Индекс немесе -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "`solve(a, b)` әдісін жазыңыз: әріптерді бірізді ауыстыру арқылы a-ны b-ға айналдыруға болса true қайтарсын: әр әріп әрқашан бір әріпке ауысады және екі әртүрлі әріп бір әріпке ауыспайды.",
+  "inputDescription": "Кіші латын әріптерінен тұратын екі жол `a` және `b`.",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "`solve(pattern, words)` әдісін жазыңыз: сөздер үлгіге сәйкес келсе true қайтарсын: әр әріп бір сөзді білдіреді, әртүрлі әріптер әртүрлі сөздерді білдіреді.",
+  "inputDescription": "Кіші әріптерден тұратын жол `pattern` және жолдар массиві `words`.",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішіндегі дауыстылардың (a, e, i, o, u кез келген регистрде) ретін кері айналдырсын, басқа таңбалар орнында қалсын.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Дауыстылары кері айналдырылған жол."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "`solve(text)` әдісін жазыңыз: сөздердің ретін кері айналдырсын. Сөздер бір бос орынмен бөлінген.",
+  "inputDescription": "Бір немесе бірнеше сөзден тұратын жол `text`.",
+  "outputDescription": "Кері ретпен, бір бос орынмен бөлінген сөздер."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "`solve(nums)` әдісін жазыңыз: массивте неше әртүрлі мән бар екенін қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Әртүрлі мәндер саны."
+ },
+ "GATE // OVERLAP": {
+  "description": "`solve(a, b)` әдісін жазыңыз: екі массивте де бар сандарды әрқайсысын бір реттен, өсу ретімен қайтарсын.",
+  "inputDescription": "Бүтін сандардың екі массиві `a` және `b` (бос болуы мүмкін).",
+  "outputDescription": "Қайталанусыз сұрыпталған массив."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "`solve(a, b)` әдісін жазыңыз: екі массивтің дәл біреуінде ғана бар сандарды әрқайсысын бір реттен, өсу ретімен қайтарсын.",
+  "inputDescription": "Бүтін сандардың екі массиві `a` және `b` (бос болуы мүмкін).",
+  "outputDescription": "Қайталанусыз сұрыпталған массив."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "`solve(a, b)` әдісін жазыңыз: b-ны a-ны айналдыру арқылы алуға болса true қайтарсын: a-ның басынан бірнеше таңба соңына көшіріледі.",
+  "inputDescription": "Екі жол `a` және `b` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "`solve(nums)` әдісін жазыңыз: массив бір шыңға дейін қатаң өсіп, содан кейін қатаң кемісе true қайтарсын. Шың бірінші немесе соңғы элемент бола алмайды.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ONE WAY": {
+  "description": "`solve(nums)` әдісін жазыңыз: массив ешқашан кемімесе немесе ешқашан өспесе true қайтарсын (тең көршілерге рұқсат).",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "`solve(grid)` әдісін жазыңыз: кестедегі барлық сандардың қосындысын қайтарсын.",
+  "inputDescription": "Кесте `grid` (жолдардың ұзындығы әртүрлі болуы, кейбірі бос болуы мүмкін).",
+  "outputDescription": "Жалпы қосынды."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "`solve(grid)` әдісін жазыңыз: әр жолдың ең үлкен санын қайтарсын.",
+  "inputDescription": "Жолдары бос емес кесте `grid`.",
+  "outputDescription": "Әр жолдың максимумы бар массив."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "`solve(grid)` әдісін жазыңыз: транспонирленген кестені қайтарсын: жолдар бағанға айналады.",
+  "inputDescription": "Кемінде бір жолы және бір бағаны бар тікбұрышты кесте `grid`.",
+  "outputDescription": "Транспонирленген кесте."
+ },
+ "GATE // BORDER SUM": {
+  "description": "`solve(grid)` әдісін жазыңыз: кестенің сыртқы шетіндегі сандардың қосындысын қайтарсын (әр ұяшық бір рет саналады).",
+  "inputDescription": "Кемінде бір жолы және бір бағаны бар тікбұрышты кесте `grid`.",
+  "outputDescription": "Шет ұяшықтарының қосындысы."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "`solve(grid)` әдісін жазыңыз: кестедегі теріс сандарды санасын.",
+  "inputDescription": "Кесте `grid` (жолдар бос болуы мүмкін).",
+  "outputDescription": "Теріс мәндер саны."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "`solve(ops)` әдісін жазыңыз: стек командаларын орындасын: \"push X\" X санын үстіне қояды, \"pop\" үстіңгісін алады (стек бос болса, ештеңе болмайды). Стекті астынан үстіне қарай қайтарыңыз.",
+  "inputDescription": "Командалар массиві `ops` (бос болуы мүмкін).",
+  "outputDescription": "Қалған сандар, астыңғысынан бастап."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "`solve(ops)` әдісін жазыңыз: кезек командаларын орындасын: \"enq X\" X санын соңына қосады, \"deq\" алдыңғысын алады (кезек бос болса, ештеңе болмайды). Кезекті басынан соңына қарай қайтарыңыз.",
+  "inputDescription": "Командалар массиві `ops` (бос болуы мүмкін).",
+  "outputDescription": "Қалған сандар, алдыңғысынан бастап."
+ },
+ "GATE // BACKSPACE": {
+  "description": "`solve(s)` әдісін жазыңыз: s-ті '#' Backspace болатын пернетақтада терсін: ол алдыңғы таңбаны (бар болса) өшіреді. Соңғы мәтінді қайтарыңыз.",
+  "inputDescription": "Әріптер мен '#' таңбасынан тұратын жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Терілген мәтін."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "`solve(expr)` әдісін жазыңыз: + және - арқылы біріктірілген теріс емес бүтін сандардан тұратын өрнекті есептесін (бос орынсыз, жақшасыз).",
+  "inputDescription": "\"12+3-4\" сияқты жол `expr`.",
+  "outputDescription": "Өрнектің мәні."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "`solve(n)` әдісін жазыңыз: n бақытты сан болса true қайтарсын: санды цифрларының квадраттарының қосындысымен қайта-қайта ауыстырсаңыз, соңында 1 шығады.",
+  "inputDescription": "Оң бүтін сан `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "`solve(n)` әдісін жазыңыз: n екінің дәрежесі болса (1, 2, 4, 8, ...) true қайтарсын.",
+  "inputDescription": "Бүтін сан `n`.",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "`solve(n)` әдісін жазыңыз: 1-ге жеткенге дейінгі қадамдарды санасын: n жұп болса оны 2-ге бөліңіз, әйтпесе 3n + 1-мен ауыстырыңыз.",
+  "inputDescription": "Оң бүтін сан `n` (1 <= n <= 10000).",
+  "outputDescription": "Қадамдар саны."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "`solve(n)` әдісін жазыңыз: n кемел сан болса true қайтарсын: n-нен кіші бөлгіштерінің қосындысы n-ге тең (6 = 1 + 2 + 3 сияқты).",
+  "inputDescription": "Оң бүтін сан `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "`solve(a, b)` әдісін жазыңыз: a мен b-ның ең кіші ортақ еселігін қайтарсын: екеуіне де бөлінетін ең кіші оң сан.",
+  "inputDescription": "Оң бүтін сандар `a` және `b` (1 <= a, b <= 10000).",
+  "outputDescription": "Ең кіші ортақ еселік."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "`solve(n)` әдісін жазыңыз: n-нің оң бөлгіштерінің санын қайтарсын.",
+  "inputDescription": "Оң бүтін сан `n` (1 <= n <= 1000000).",
+  "outputDescription": "Бөлгіштер саны."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "`solve(n, base)` әдісін жазыңыз: n-ді берілген санау жүйесінде 0-9 цифрлары мен A-F бас әріптерімен жазсын.",
+  "inputDescription": "Бүтін сандар `n` (0 <= n <= 1000000) және `base` (2 <= base <= 16).",
+  "outputDescription": "Сол жүйеде жазылған сан."
+ },
+ "GATE // BIT DECODER": {
+  "description": "`solve(bits)` әдісін жазыңыз: екілік жолды ондық мәнге айналдырсын.",
+  "inputDescription": "0 мен 1-ден тұратын жол `bits` (1-ден 30 таңбаға дейін).",
+  "outputDescription": "Ондық мән."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "`solve(n)` әдісін жазыңыз: n-нің екілік жазбасында неше 1 бит бар екенін қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 2000000000).",
+  "outputDescription": "1 биттер саны."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "`solve(k)` әдісін жазыңыз: Паскаль үшбұрышының k жолын қайтарсын (0 жол — [1], 1 жол — [1, 1], 2 жол — [1, 2, 1]).",
+  "inputDescription": "Бүтін сан `k` (0 <= k <= 30).",
+  "outputDescription": "k жолының массиві."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "`solve(n)` әдісін жазыңыз: бір мезетте 1 немесе 2 баспалдақпен n баспалдаққа неше тәсілмен көтерілуге болатынын қайтарсын.",
+  "inputDescription": "Бүтін сан `n` (0 <= n <= 40).",
+  "outputDescription": "Тәсілдер саны (0 баспалдақ үшін 1 тәсіл)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "`solve(prices)` әдісін жазыңыз: бір күні сатып алып, кейінгі күні сатудан түсетін ең жақсы пайданы, ал пайда мүмкін болмаса 0 қайтарсын.",
+  "inputDescription": "Теріс емес бүтін сандар массиві `prices` (бос болуы мүмкін).",
+  "outputDescription": "Ең үлкен пайда."
+ },
+ "GATE // RISING RUN": {
+  "description": "`solve(nums)` әдісін жазыңыз: қатаң өсетін көрші сандардың ең ұзын тізбегінің ұзындығын қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Ең ұзын өсу тізбегінің ұзындығы (бос массив үшін 0)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "`solve(nums)` әдісін жазыңыз: алдымен барлық жұп, содан кейін барлық тақ сандарды қойсын, әр топ ішінде бастапқы ретті сақтап.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Қайта орналастырылған массив."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: k-шы ең үлкен санды қайтарсын (k = 1 — ең үлкені). Тең сандар бөлек саналады.",
+  "inputDescription": "Массив `nums` және бүтін сан `k` (1 <= k <= ұзындығы).",
+  "outputDescription": "k-шы ең үлкен мән."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "`solve(nums)` әдісін жазыңыз: сол жағындағы сандардың қосындысы оң жағындағылардың қосындысына тең болатын бірінші индексті немесе -1 қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Индекс немесе -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "`solve(s)` әдісін жазыңыз: s ішінде ағылшын әліпбиінің әр әрпі кемінде бір рет (кез келген регистрде) болса true қайтарсын.",
+  "inputDescription": "Жол `s` (бос болуы мүмкін).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "`solve(n)` әдісін жазыңыз: n өз цифрларының цифр санына тең дәрежелерінің қосындысына тең болса true қайтарсын (153 = 1^3 + 5^3 + 3^3 сияқты).",
+  "inputDescription": "Теріс емес бүтін сан `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean: true немесе false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "`solve(grid)` әдісін жазыңыз: кестенің барлық сандарын спираль бойымен қайтарсын: жоғарғы жол бойымен, оң жақ шетпен төмен, төменгі жол бойымен кері, сол жақ шетпен жоғары және солай ішке қарай.",
+  "inputDescription": "Кемінде бір жолы және бір бағаны бар тікбұрышты кесте `grid`.",
+  "outputDescription": "Спираль ретіндегі сандар."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "`solve(grid)` әдісін жазыңыз: шаршы кестені сағат тілімен 90 градусқа бұрып қайтарсын.",
+  "inputDescription": "Шаршы кесте `grid` (1 <= өлшемі <= 50).",
+  "outputDescription": "Бұрылған кесте."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "`solve(grid)` әдісін жазыңыз: аралдарды санасын: жоғары, төмен, солға немесе оңға жалғасқан 1-лер топтары. 0 — су.",
+  "inputDescription": "0 мен 1-ден тұратын тікбұрышты кесте `grid` (50 x 50-ге дейін).",
+  "outputDescription": "Аралдар саны."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "`solve(words)` әдісін жазыңыз: барлық сөздерге ортақ ең ұзын префиксті немесе бос жолды қайтарсын.",
+  "inputDescription": "Жолдар массиві `words` (кемінде бір сөз).",
+  "outputDescription": "Ортақ префикс."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "`solve(s)` әдісін жазыңыз: s-тің екі жағынан бірдей оқылатын ең ұзын ішкі жолын қайтарсын. Ұзындығы бірдей бірнешеуі болса, ертерек басталатынын қайтарыңыз.",
+  "inputDescription": "Кіші латын әріптерінен тұратын жол `s` (ұзындығы 1000-ға дейін, бос болуы мүмкін).",
+  "outputDescription": "Ең ұзын палиндром ішкі жол."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "`solve(a, b)` әдісін жазыңыз: a-ны b-ға айналдыратын бір таңбалы кірістіру, өшіру немесе ауыстырулардың ең аз санын қайтарсын.",
+  "inputDescription": "Екі жол `a` және `b` (ұзындығы 500-ге дейін, бос болуы мүмкін).",
+  "outputDescription": "Өңдеу қашықтығы."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "`solve(a, b)` әдісін жазыңыз: ең ұзын ортақ ішкі тізбектің ұзындығын қайтарсын: екі жолда да сол ретпен кездесетін, бірақ міндетті түрде қатар тұрмайтын таңбалар.",
+  "inputDescription": "Екі жол `a` және `b` (ұзындығы 1000-ға дейін, бос болуы мүмкін).",
+  "outputDescription": "Ең ұзын ортақ ішкі тізбектің ұзындығы."
+ },
+ "GATE // COIN VAULT": {
+  "description": "`solve(coins, amount)` әдісін жазыңыз: amount сомасын құрайтын тиындардың ең аз санын (әр номиналды кез келген рет қолдануға болады), ал мүмкін болмаса -1 қайтарсын.",
+  "inputDescription": "Оң номиналдар массиві `coins` және бүтін сан `amount` (0 <= amount <= 10000).",
+  "outputDescription": "Тиындардың ең аз саны немесе -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "`solve(nums)` әдісін жазыңыз: екі көрші санды алмай, массивтен алуға болатын ең үлкен қосындыны қайтарсын.",
+  "inputDescription": "Теріс емес бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Мүмкін болатын ең үлкен қосынды."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "`solve(ranges)` әдісін жазыңыз: қиылысатын [start, end] аралықтарын біріктірсін (жанасатындар да бірігеді) және оларды басы бойынша сұрыптап қайтарсын.",
+  "inputDescription": "Аралықтар массиві `ranges`, әрқайсысы [start, end], мұнда start <= end (кемінде бір аралық).",
+  "outputDescription": "Біріктірілген аралықтар."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "`solve(nums, k)` әдісін жазыңыз: ең жиі кездесетін k санды, ең жиісінен бастап қайтарсын. Жиілігі бірдей сандар кішісінен үлкеніне қарай жүреді.",
+  "inputDescription": "Массив `nums` және бүтін сан `k` (1 <= k <= әртүрлі мәндер саны).",
+  "outputDescription": "k саннан тұратын массив."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "`solve(nums)` әдісін жазыңыз: сандардың сөздік ретіндегі келесі орналасуын қайтарсын. nums соңғы орналасу болса, біріншісін (өсу ретімен) қайтарыңыз.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы мүмкін).",
+  "outputDescription": "Келесі орналасу."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "`solve(grid)` әдісін жазыңыз: тек оңға немесе төмен жүріп, сол жақ жоғарғы ұяшықтан оң жақ төменгі ұяшыққа дейінгі жолдың ең кіші қосындысын қайтарсын.",
+  "inputDescription": "Теріс емес бүтін сандардан тұратын тікбұрышты кесте `grid` (кемінде бір ұяшық).",
+  "outputDescription": "Жолдың ең кіші қосындысы."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "`solve(grid)` әдісін жазыңыз: тек оңға немесе төмен жүріп, сол жақ жоғарғы ұяшықтан оң жақ төменгі ұяшыққа дейінгі жолдарды санасын. 1 бар ұяшықтар — қабырға, 0 — бос.",
+  "inputDescription": "0 мен 1-ден тұратын тікбұрышты кесте `grid` (15 x 15-ке дейін).",
+  "outputDescription": "Жолдар саны."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Әріптер сандармен кодталады: A = 1, B = 2, ..., Z = 26. `solve(s)` әдісін жазыңыз: s цифрлар жолын әріптерге неше тәсілмен кері ашуға болатынын қайтарсын.",
+  "inputDescription": "Цифрлардан тұратын бос емес жол `s` (ұзындығы 30-ға дейін).",
+  "outputDescription": "Ашу тәсілдерінің саны (болмаса 0)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "`solve(tokens)` әдісін жазыңыз: кері поляк жазбасындағы өрнекті есептесін: сандар стекке салынады, ал +, -, * немесе / соңғы екі мәнді алады. Бөлу нөлге қарай қиылады.",
+  "inputDescription": "Дұрыс өрнек құрайтын жолдар массиві `tokens`.",
+  "outputDescription": "Өрнектің мәні."
+ },
+ "GATE // WARM FRONT": {
+  "description": "`solve(temps)` әдісін жазыңыз: әр күн үшін жылырақ температураны неше күн күту керек екенін, ал ол келмесе 0 қайтарсын.",
+  "inputDescription": "Күндік температуралар массиві `temps` (бос болуы мүмкін).",
+  "outputDescription": "Күту уақыттарының массиві."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "`solve(nums)` әдісін жазыңыз: массивтің кез келген жерінде, кез келген ретпен табылған қатарлас бүтін сандардың (мысалы 4, 5, 6, 7) ең ұзын тізбегінің ұзындығын қайтарсын.",
+  "inputDescription": "Бүтін сандар массиві `nums` (бос болуы, сандар қайталануы мүмкін).",
+  "outputDescription": "Ең ұзын тізбектің ұзындығы."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "`solve(s, words)` әдісін жазыңыз: s-ті әрқайсысы сөздер тізімінде бар бөліктерге бөлуге болса true қайтарсын (сөздерді қайта қолдануға болады).",
+  "inputDescription": "Жол `s` және бос емес жолдар массиві `words`.",
+  "outputDescription": "Boolean: true немесе false."
  }
 }

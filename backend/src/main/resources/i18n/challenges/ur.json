@@ -208,5 +208,545 @@
   "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو ارے کو k قدم دائیں گھمائے (آخری عنصر سب سے آگے آتا ہے، k بار)۔",
   "inputDescription": "ارے `nums` (خالی ہو سکتی ہے) اور ایک عدد صحیح `k` (0 <= k <= 1000000)۔",
   "outputDescription": "گھمائی گئی ارے۔"
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو اگر n تین پر تقسیم ہو تو true لوٹائے، ورنہ false۔",
+  "inputDescription": "عدد صحیح `n` (-10000 <= n <= 10000)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // LAST DIGIT": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو علامت کو نظرانداز کرکے n کا آخری ہندسہ لوٹائے۔",
+  "inputDescription": "عدد صحیح `n` (-100000 <= n <= 100000)۔",
+  "outputDescription": "0 سے 9 تک ایک ہندسہ۔"
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو علامت کو نظرانداز کرکے n کے ہندسوں کی تعداد لوٹائے۔ صفر کا ایک ہندسہ ہوتا ہے۔",
+  "inputDescription": "عدد صحیح `n` (-1000000 <= n <= 1000000)۔",
+  "outputDescription": "ہندسوں کی تعداد۔"
+ },
+ "GATE // SIGN READER": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو n کے مطابق \"positive\"، \"negative\" یا \"zero\" لوٹائے۔",
+  "inputDescription": "عدد صحیح `n`۔",
+  "outputDescription": "positive، negative، zero میں سے ایک لفظ۔"
+ },
+ "GATE // MAX OF THREE": {
+  "description": "ایک میتھڈ `solve(a, b, c)` لکھیں جو تینوں اعداد میں سب سے بڑا لوٹائے۔",
+  "inputDescription": "تین عدد صحیح `a`، `b`، `c`۔",
+  "outputDescription": "سب سے بڑی قدر۔"
+ },
+ "GATE // RANGE SUM": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو 1 + 2 + ... + n لوٹائے۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 10000)۔",
+  "outputDescription": "مجموعہ (n = 0 ہو تو 0)۔"
+ },
+ "GATE // SQUARE SUM": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو 1*1 + 2*2 + ... + n*n لوٹائے۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 1000)۔",
+  "outputDescription": "مربعوں کا مجموعہ۔"
+ },
+ "GATE // POWER CELL": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو a کی طاقت b لوٹائے۔",
+  "inputDescription": "عدد صحیح `a` (-10 <= a <= 10) اور `b` (0 <= b <= 9)۔",
+  "outputDescription": "a کی طاقت b (کسی بھی عدد کی طاقت 0 کا جواب 1 ہے)۔"
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "ایک میتھڈ `solve(n, lo, hi)` لکھیں جو n کو حد [lo, hi] میں رکھے: n چھوٹا ہو تو lo، بڑا ہو تو hi، ورنہ n۔",
+  "inputDescription": "عدد صحیح `n`، `lo`، `hi` جہاں lo <= hi۔",
+  "outputDescription": "محدود کی گئی قدر۔"
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "ایک میتھڈ `solve(year)` لکھیں جو لیپ سال کے لیے true لوٹائے۔ لیپ سال 4 پر تقسیم ہوتا ہے، سوائے ان سالوں کے جو 100 پر تقسیم ہوں مگر 400 پر نہ ہوں۔",
+  "inputDescription": "عدد صحیح `year` (1 <= year <= 9999)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "ایک میتھڈ `solve(seconds)` لکھیں جو مدت کو \"M:SS\" شکل میں لکھے: پورے منٹ، کولن، پھر دو ہندسوں میں سیکنڈ۔",
+  "inputDescription": "عدد صحیح `seconds` (0 <= seconds <= 100000)۔",
+  "outputDescription": "\"2:05\" جیسی اسٹرنگ۔"
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو تمام اعداد کا حاصل ضرب لوٹائے۔ خالی ایرے کا حاصل ضرب 1 ہے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (چھوٹی قدریں، نتیجہ int میں آتا ہے)۔",
+  "outputDescription": "حاصل ضرب۔"
+ },
+ "GATE // TARGET COUNT": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو لوٹائے کہ nums میں k کتنی بار آتا ہے۔",
+  "inputDescription": "ایرے `nums` (خالی ہو سکتا ہے) اور عدد صحیح `k`۔",
+  "outputDescription": "آنے کی تعداد۔"
+ },
+ "GATE // FIRST TRACE": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو nums میں k کے پہلی بار آنے کا انڈیکس لوٹائے، یا نہ ہو تو -1۔",
+  "inputDescription": "ایرے `nums` (خالی ہو سکتا ہے) اور عدد صحیح `k`۔",
+  "outputDescription": "انڈیکس یا -1۔"
+ },
+ "GATE // ZERO DETECT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو اگر ایرے میں صفر ہو تو true لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو سب سے بڑے اور سب سے چھوٹے عدد کا فرق لوٹائے۔",
+  "inputDescription": "عدد صحیح کا غیر خالی ایرے `nums`۔",
+  "outputDescription": "max - min۔"
+ },
+ "GATE // EVEN FILTER": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو صرف جفت اعداد ان کی اصل ترتیب میں لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "جفت اعداد کا ایرے۔"
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو صرف مثبت اعداد کا مجموعہ لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "0 سے بڑے اعداد کا مجموعہ۔"
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو ایک نیا ایرے لوٹائے جس میں ہر عدد دگنا ہو۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "دگنی قدروں کا ایرے۔"
+ },
+ "GATE // BOOKENDS": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو nums کے پہلے اور آخری عنصر والا ایرے لوٹائے۔",
+  "inputDescription": "عدد صحیح کا غیر خالی ایرے `nums`۔",
+  "outputDescription": "ایرے [پہلا, آخری]۔"
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو اگر ایرے کے تمام اعداد برابر ہوں تو true لوٹائے۔ خالی ایرے کو برابر مانا جاتا ہے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو لوٹائے کہ کتنے اعداد k سے سختی سے بڑے ہیں۔",
+  "inputDescription": "ایرے `nums` (خالی ہو سکتا ہے) اور عدد صحیح `k`۔",
+  "outputDescription": "تعداد۔"
+ },
+ "GATE // PEAK INDEX": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو سب سے بڑے عدد کا انڈیکس لوٹائے۔ اگر وہ کئی بار آئے تو پہلا انڈیکس لوٹائیں۔",
+  "inputDescription": "عدد صحیح کا غیر خالی ایرے `nums`۔",
+  "outputDescription": "ایک انڈیکس۔"
+ },
+ "GATE // CHAR COUNT": {
+  "description": "ایک میتھڈ `solve(s, c)` لکھیں جو لوٹائے کہ ایک حرف والی اسٹرنگ c، s میں کتنی بار آتی ہے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے) اور ایک حرف والی اسٹرنگ `c`۔",
+  "outputDescription": "آنے کی تعداد۔"
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "ایک میتھڈ `solve(s, prefix)` لکھیں جو اگر s، prefix سے شروع ہو تو true لوٹائے۔",
+  "inputDescription": "اسٹرنگز `s` اور `prefix` (کوئی بھی خالی ہو سکتی ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ECHO LOOP": {
+  "description": "ایک میتھڈ `solve(s, n)` لکھیں جو s کو n بار دہرا کر لوٹائے۔",
+  "inputDescription": "اسٹرنگ `s` اور عدد صحیح `n` (0 <= n <= 20)۔",
+  "outputDescription": "دہرائی گئی اسٹرنگ۔"
+ },
+ "GATE // SPACE PURGE": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s سے ہر اسپیس ہٹا دے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "بغیر اسپیس کی اسٹرنگ۔"
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو ان حروف کو گنے جو حروفِ علت نہیں (a، e، i، o، u کسی بھی کیس میں)۔ ہندسے، اسپیس اور علامات نہیں گنی جاتیں۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "حروفِ صحیح کی تعداد۔"
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s میں 0-9 ہندسوں والے کیریکٹر گنے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "ہندسوں کی تعداد۔"
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s میں بڑے حروف A-Z گنے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "بڑے حروف کی تعداد۔"
+ },
+ "GATE // WORD LINK": {
+  "description": "ایک میتھڈ `solve(words)` لکھیں جو الفاظ کو درمیان میں ڈیش لگا کر ایک اسٹرنگ میں جوڑے۔",
+  "inputDescription": "اسٹرنگز کا ایرے `words` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "جوڑی گئی اسٹرنگ (الفاظ نہ ہوں تو خالی)۔"
+ },
+ "GATE // LONG WORD": {
+  "description": "ایک میتھڈ `solve(words)` لکھیں جو سب سے لمبے لفظ کی لمبائی لوٹائے، یا الفاظ نہ ہوں تو 0۔",
+  "inputDescription": "اسٹرنگز کا ایرے `words` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "سب سے بڑی لمبائی۔"
+ },
+ "GATE // INITIALS": {
+  "description": "ایک میتھڈ `solve(text)` لکھیں جو ہر لفظ کا پہلا حرف بڑے حرف میں لوٹائے۔ الفاظ ایک ایک اسپیس سے الگ ہیں۔",
+  "inputDescription": "ایک یا زیادہ الفاظ والی اسٹرنگ `text`۔",
+  "outputDescription": "ابتدائی حروف، مثلاً \"NGC\"۔"
+ },
+ "GATE // CORE CHAR": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s کا درمیانی کیریکٹر لوٹائے، یا لمبائی جفت ہو تو درمیانی دو کیریکٹر۔",
+  "inputDescription": "غیر خالی اسٹرنگ `s`۔",
+  "outputDescription": "ایک یا دو کیریکٹر۔"
+ },
+ "GATE // END SWAP": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s کے پہلے اور آخری کیریکٹر کی جگہ بدلے۔ 2 سے چھوٹی اسٹرنگز ویسی ہی رہتی ہیں۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "سرے بدلی ہوئی اسٹرنگ۔"
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو ہر کیریکٹر کو دگنا کرے: \"abc\" بن جاتا ہے \"aabbcc\"۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "ہر کیریکٹر دگنا کی ہوئی اسٹرنگ۔"
+ },
+ "GATE // ODD SUM": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو طاق اعداد کا مجموعہ لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "طاق اعداد کا مجموعہ۔"
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "ایک میتھڈ `solve(n, k)` لکھیں جو 1 سے n تک ان اعداد کو گنے جو k پر تقسیم ہوں۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 100000) اور `k` (1 <= k <= 1000)۔",
+  "outputDescription": "تعداد۔"
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو n کے ہندسوں کا حاصل ضرب لوٹائے۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 100000000)۔",
+  "outputDescription": "تمام ہندسوں کا حاصل ضرب۔"
+ },
+ "GATE // COIN STACK": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو 5 اور 1 کے سکوں کی سب سے کم تعداد لوٹائے جن کا مجموعہ n ہو۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 100000)۔",
+  "outputDescription": "سکوں کی تعداد۔"
+ },
+ "GATE // CLOCK FACE": {
+  "description": "ایک میتھڈ `solve(h)` لکھیں جو 24 گھنٹے کی گھڑی (0-23) کے گھنٹے کو 12 گھنٹے کی گھڑی (1-12) میں بدلے۔",
+  "inputDescription": "عدد صحیح `h` (0 <= h <= 23)۔",
+  "outputDescription": "1 سے 12 تک کا گھنٹہ۔"
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "ایک میتھڈ `solve(score)` لکھیں جو 90 اور اوپر کے لیے \"A\"، 80-89 کے لیے \"B\"، 70-79 کے لیے \"C\"، 60-69 کے لیے \"D\" اور 60 سے کم کے لیے \"F\" لوٹائے۔",
+  "inputDescription": "عدد صحیح `score` (0 <= score <= 100)۔",
+  "outputDescription": "حرفی گریڈ۔"
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "ایک میتھڈ `solve(a, b, c)` لکھیں جو اگر اضلاع a، b اور c سے مثلث بن سکے تو true لوٹائے۔ ہر ضلع باقی دو کے مجموعے سے چھوٹا ہونا چاہیے۔",
+  "inputDescription": "تین مثبت عدد صحیح `a`، `b`، `c` (10000 تک)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو اگر دونوں ایرے کی لمبائی برابر ہو اور ان میں ایک جیسے اعداد ایک ہی ترتیب میں ہوں تو true لوٹائے۔",
+  "inputDescription": "عدد صحیح کے دو ایرے `a` اور `b` (خالی ہو سکتے ہیں)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ZERO TAIL": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو لوٹائے کہ n کتنے صفروں پر ختم ہوتا ہے۔",
+  "inputDescription": "مثبت عدد صحیح `n` (1 <= n <= 1000000000)۔",
+  "outputDescription": "آخر کے صفروں کی تعداد۔"
+ },
+ "GATE // MERGE LINE": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو دو ترتیب شدہ ایرے کو ایک ترتیب شدہ ایرے میں ملائے۔",
+  "inputDescription": "صعودی ترتیب والے دو ایرے `a` اور `b` (خالی ہو سکتے ہیں)۔",
+  "outputDescription": "تمام اعداد والا ایک ترتیب شدہ ایرے۔"
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو باقی اعداد کی ترتیب برقرار رکھتے ہوئے تمام صفر آخر میں لے جائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "دوبارہ ترتیب دیا گیا ایرے۔"
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو جاری مجموعے لوٹائے: عنصر i ہوگا nums[0] + ... + nums[i]۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "جاری مجموعوں کا ایرے۔"
+ },
+ "GATE // BINARY PROBE": {
+  "description": "ایک میتھڈ `solve(nums, target)` لکھیں جو بغیر تکرار والے ترتیب شدہ ایرے میں target کا انڈیکس لوٹائے، یا -1۔ بائنری سرچ آزمائیں۔",
+  "inputDescription": "مختلف عدد صحیح کا ترتیب شدہ ایرے `nums` (خالی ہو سکتا ہے) اور عدد صحیح `target`۔",
+  "outputDescription": "انڈیکس یا -1۔"
+ },
+ "GATE // INSERT SLOT": {
+  "description": "ایک میتھڈ `solve(nums, target)` لکھیں جو ترتیب شدہ ایرے میں target کا انڈیکس لوٹائے، یا وہ جگہ جہاں اسے ڈالنے سے ترتیب برقرار رہے۔",
+  "inputDescription": "مختلف عدد صحیح کا ترتیب شدہ ایرے `nums` (خالی ہو سکتا ہے) اور عدد صحیح `target`۔",
+  "outputDescription": "0 سے ایرے کی لمبائی تک کا انڈیکس۔"
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو ان مقامات کے جوڑوں i < j کو گنے جن میں nums[i] + nums[j] == k۔",
+  "inputDescription": "ایرے `nums` (لمبائی 1000 تک) اور عدد صحیح `k`۔",
+  "outputDescription": "جوڑوں کی تعداد۔"
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s میں صرف ایک بار آنے والے پہلے کیریکٹر کا انڈیکس لوٹائے، یا -1۔",
+  "inputDescription": "چھوٹے حروف کی اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "انڈیکس یا -1۔"
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو اگر حروف کو یکساں طریقے سے بدل کر a کو b بنایا جا سکے تو true لوٹائے۔ ہر حرف ہمیشہ ایک ہی حرف سے بدلتا ہے، اور دو مختلف حروف ایک ہی حرف سے نہیں بدلتے۔",
+  "inputDescription": "چھوٹے حروف کی دو اسٹرنگز `a` اور `b`۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "ایک میتھڈ `solve(pattern, words)` لکھیں جو اگر الفاظ پیٹرن کی پیروی کریں تو true لوٹائے۔ ہر حرف ایک لفظ کی نمائندگی کرتا ہے، اور مختلف حروف مختلف الفاظ کی۔",
+  "inputDescription": "چھوٹے حروف کی اسٹرنگ `pattern` اور اسٹرنگز کا ایرے `words`۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s میں حروفِ علت (a، e، i، o، u کسی بھی کیس میں) کی ترتیب الٹے اور باقی کیریکٹر اپنی جگہ رہنے دے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "حروفِ علت الٹی ہوئی اسٹرنگ۔"
+ },
+ "GATE // WORD REVERSE": {
+  "description": "ایک میتھڈ `solve(text)` لکھیں جو الفاظ کی ترتیب الٹے۔ الفاظ ایک ایک اسپیس سے الگ ہیں۔",
+  "inputDescription": "ایک یا زیادہ الفاظ والی اسٹرنگ `text`۔",
+  "outputDescription": "الٹی ترتیب میں الفاظ، ایک ایک اسپیس سے الگ۔"
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو لوٹائے کہ ایرے میں کتنی مختلف قدریں ہیں۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "مختلف قدروں کی تعداد۔"
+ },
+ "GATE // OVERLAP": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو دونوں ایرے میں موجود اعداد، ہر ایک ایک بار، صعودی ترتیب میں لوٹائے۔",
+  "inputDescription": "عدد صحیح کے دو ایرے `a` اور `b` (خالی ہو سکتے ہیں)۔",
+  "outputDescription": "بغیر تکرار کا ترتیب شدہ ایرے۔"
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو وہ اعداد جو دونوں میں سے بالکل ایک ایرے میں ہوں، ہر ایک ایک بار، صعودی ترتیب میں لوٹائے۔",
+  "inputDescription": "عدد صحیح کے دو ایرے `a` اور `b` (خالی ہو سکتے ہیں)۔",
+  "outputDescription": "بغیر تکرار کا ترتیب شدہ ایرے۔"
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو اگر b کو a گھما کر بنایا جا سکے تو true لوٹائے۔ گھمانے کا مطلب ہے a کے شروع سے کچھ کیریکٹر اس کے آخر میں لے جانا۔",
+  "inputDescription": "دو اسٹرنگز `a` اور `b` (خالی ہو سکتی ہیں)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو اگر ایرے سختی سے ایک ہی چوٹی تک بڑھے اور پھر سختی سے گھٹے تو true لوٹائے۔ چوٹی پہلا یا آخری عنصر نہیں ہو سکتی۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ONE WAY": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو اگر ایرے کبھی نہ گھٹے، یا کبھی نہ بڑھے تو true لوٹائے۔ برابر پڑوسیوں کی اجازت ہے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // GRID TOTAL": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو گرڈ کے تمام اعداد کا مجموعہ لوٹائے۔",
+  "inputDescription": "گرڈ `grid` (قطاروں کی لمبائی مختلف ہو سکتی ہے، کچھ خالی ہو سکتی ہیں)۔",
+  "outputDescription": "کل مجموعہ۔"
+ },
+ "GATE // ROW PEAKS": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو ہر قطار کا سب سے بڑا عدد لوٹائے۔",
+  "inputDescription": "غیر خالی قطاروں والا گرڈ `grid`۔",
+  "outputDescription": "ہر قطار کی زیادہ سے زیادہ قدر کا ایرے۔"
+ },
+ "GATE // TRANSPOSE": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو گرڈ کا ٹرانسپوز لوٹائے: قطاریں کالم بن جاتی ہیں۔",
+  "inputDescription": "کم از کم ایک قطار اور ایک کالم والا مستطیل گرڈ `grid`۔",
+  "outputDescription": "ٹرانسپوز کیا گیا گرڈ۔"
+ },
+ "GATE // BORDER SUM": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو گرڈ کے بیرونی کنارے کے اعداد کا مجموعہ لوٹائے (ہر خانہ ایک بار گنا جائے)۔",
+  "inputDescription": "کم از کم ایک قطار اور ایک کالم والا مستطیل گرڈ `grid`۔",
+  "outputDescription": "کنارے کے خانوں کا مجموعہ۔"
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو گرڈ میں منفی اعداد گنے۔",
+  "inputDescription": "گرڈ `grid` (قطاریں خالی ہو سکتی ہیں)۔",
+  "outputDescription": "منفی قدروں کی تعداد۔"
+ },
+ "GATE // STACK MACHINE": {
+  "description": "ایک میتھڈ `solve(ops)` لکھیں جو اسٹیک کمانڈز چلائے۔ \"push X\" عدد X کو اوپر رکھتا ہے، \"pop\" سب سے اوپر والا ہٹاتا ہے (اسٹیک خالی ہو تو کچھ نہیں ہوتا)۔ اسٹیک نیچے سے اوپر کی ترتیب میں لوٹائیں۔",
+  "inputDescription": "کمانڈز کا ایرے `ops` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "باقی اعداد، سب سے نیچے والا پہلے۔"
+ },
+ "GATE // QUEUE LINE": {
+  "description": "ایک میتھڈ `solve(ops)` لکھیں جو قطار کی کمانڈز چلائے۔ \"enq X\" عدد X کو پیچھے شامل کرتا ہے، \"deq\" سب سے آگے والا ہٹاتا ہے (قطار خالی ہو تو کچھ نہیں ہوتا)۔ قطار آگے سے پیچھے کی ترتیب میں لوٹائیں۔",
+  "inputDescription": "کمانڈز کا ایرے `ops` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "باقی اعداد، سب سے آگے والا پہلے۔"
+ },
+ "GATE // BACKSPACE": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s کو ایسے کی بورڈ پر ٹائپ کرے جہاں '#' بیک اسپیس ہے۔ یہ پچھلا کیریکٹر مٹاتا ہے، اگر ہو۔ آخری متن لوٹائیں۔",
+  "inputDescription": "حروف اور '#' کی اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "ٹائپ کیا گیا متن۔"
+ },
+ "GATE // PLUS MINUS": {
+  "description": "ایک میتھڈ `solve(expr)` لکھیں جو + اور - سے جڑے غیر منفی پورے اعداد والے اظہار کی قدر نکالے (بغیر اسپیس، بغیر قوسین)۔",
+  "inputDescription": "\"12+3-4\" جیسی اسٹرنگ `expr`۔",
+  "outputDescription": "اظہار کی قدر۔"
+ },
+ "GATE // HAPPY CORE": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو اگر n ایک ہیپی نمبر ہو تو true لوٹائے۔ یعنی عدد کو بار بار اس کے ہندسوں کے مربعوں کے مجموعے سے بدلنے پر آخر میں 1 ملتا ہے۔",
+  "inputDescription": "مثبت عدد صحیح `n` (1 <= n <= 100000)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // POWER OF TWO": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو اگر n دو کی طاقت ہو (1، 2، 4، 8، ...) تو true لوٹائے۔",
+  "inputDescription": "عدد صحیح `n`۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو 1 تک پہنچنے کے مراحل گنے۔ اگر n جفت ہو تو اسے 2 سے تقسیم کریں، ورنہ اسے 3n + 1 سے بدلیں۔",
+  "inputDescription": "مثبت عدد صحیح `n` (1 <= n <= 10000)۔",
+  "outputDescription": "مراحل کی تعداد۔"
+ },
+ "GATE // PERFECT FORM": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو اگر n ایک کامل عدد ہو تو true لوٹائے۔ یعنی n سے چھوٹے اس کے مقسوم علیہ کا مجموعہ n کے برابر ہو (جیسے 6 = 1 + 2 + 3)۔",
+  "inputDescription": "مثبت عدد صحیح `n` (1 <= n <= 100000)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو a اور b کا ذواضعافِ اقل لوٹائے: سب سے چھوٹا مثبت عدد جو دونوں پر تقسیم ہو۔",
+  "inputDescription": "مثبت عدد صحیح `a` اور `b` (1 <= a, b <= 10000)۔",
+  "outputDescription": "ذواضعافِ اقل۔"
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو n کے مثبت مقسوم علیہ کی تعداد لوٹائے۔",
+  "inputDescription": "مثبت عدد صحیح `n` (1 <= n <= 1000000)۔",
+  "outputDescription": "مقسوم علیہ کی تعداد۔"
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "ایک میتھڈ `solve(n, base)` لکھیں جو n کو دی گئی اساس میں ہندسوں 0-9 اور بڑے حروف A-F سے لکھے۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 1000000) اور `base` (2 <= base <= 16)۔",
+  "outputDescription": "اس اساس میں لکھا گیا عدد۔"
+ },
+ "GATE // BIT DECODER": {
+  "description": "ایک میتھڈ `solve(bits)` لکھیں جو بائنری اسٹرنگ کو اس کی اعشاری قدر میں بدلے۔",
+  "inputDescription": "0 اور 1 کی اسٹرنگ `bits` (1 سے 30 کیریکٹر)۔",
+  "outputDescription": "اعشاری قدر۔"
+ },
+ "GATE // BIT COUNTER": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو لوٹائے کہ n کی بائنری شکل میں کتنے 1 بٹ ہیں۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 2000000000)۔",
+  "outputDescription": "1 بٹ کی تعداد۔"
+ },
+ "GATE // PASCAL ROW": {
+  "description": "ایک میتھڈ `solve(k)` لکھیں جو پاسکل مثلث کی قطار k لوٹائے۔ قطار 0 ہے [1]، قطار 1 ہے [1, 1]، قطار 2 ہے [1, 2, 1]۔",
+  "inputDescription": "عدد صحیح `k` (0 <= k <= 30)۔",
+  "outputDescription": "قطار k کا ایرے۔"
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو لوٹائے کہ ایک وقت میں 1 یا 2 سیڑھیاں چڑھ کر n سیڑھیاں کتنے طریقوں سے چڑھی جا سکتی ہیں۔",
+  "inputDescription": "عدد صحیح `n` (0 <= n <= 40)۔",
+  "outputDescription": "طریقوں کی تعداد (0 سیڑھیوں کے لیے 1 طریقہ)۔"
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "ایک میتھڈ `solve(prices)` لکھیں جو ایک دن خرید کر بعد کے کسی دن بیچنے سے ملنے والا بہترین منافع لوٹائے، یا منافع ممکن نہ ہو تو 0۔",
+  "inputDescription": "غیر منفی عدد صحیح کا ایرے `prices` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "زیادہ سے زیادہ منافع۔"
+ },
+ "GATE // RISING RUN": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو سختی سے بڑھتے پڑوسی اعداد کے سب سے لمبے سلسلے کی لمبائی لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "سب سے لمبے بڑھتے سلسلے کی لمبائی (خالی ایرے کے لیے 0)۔"
+ },
+ "GATE // PARITY SORT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو پہلے تمام جفت اعداد اور پھر تمام طاق اعداد رکھے۔ ہر گروپ کے اندر اصل ترتیب برقرار رہے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "دوبارہ ترتیب دیا گیا ایرے۔"
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو k-واں سب سے بڑا عدد لوٹائے (k = 1 سب سے بڑا ہے)۔ برابر اعداد الگ الگ گنے جاتے ہیں۔",
+  "inputDescription": "ایرے `nums` اور عدد صحیح `k` (1 <= k <= لمبائی)۔",
+  "outputDescription": "k-واں سب سے بڑا عدد۔"
+ },
+ "GATE // BALANCE POINT": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو وہ پہلا انڈیکس لوٹائے جہاں اس کے بائیں طرف کے اعداد کا مجموعہ دائیں طرف کے اعداد کے مجموعے کے برابر ہو، یا -1۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "انڈیکس یا -1۔"
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو اگر s میں انگریزی حروفِ تہجی کا ہر حرف کم از کم ایک بار (کسی بھی کیس میں) ہو تو true لوٹائے۔",
+  "inputDescription": "اسٹرنگ `s` (خالی ہو سکتی ہے)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "ایک میتھڈ `solve(n)` لکھیں جو اگر n اپنے ہندسوں کے مجموعے کے برابر ہو، جہاں ہر ہندسے کی طاقت ہندسوں کی تعداد ہے، تو true لوٹائے۔ جیسے 153 = 1^3 + 5^3 + 3^3۔",
+  "inputDescription": "غیر منفی عدد صحیح `n` (0 <= n <= 100000000)۔",
+  "outputDescription": "Boolean true یا false۔"
+ },
+ "GATE // SPIRAL READ": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو گرڈ کے تمام اعداد مرغولہ ترتیب میں لوٹائے۔ اوپری قطار کے ساتھ، دائیں طرف نیچے، نچلی قطار کے ساتھ واپس، بائیں طرف اوپر، اور اسی طرح اندر کی طرف۔",
+  "inputDescription": "کم از کم ایک قطار اور ایک کالم والا مستطیل گرڈ `grid`۔",
+  "outputDescription": "مرغولہ ترتیب میں اعداد۔"
+ },
+ "GATE // ROTOR TURN": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو مربع گرڈ کو گھڑی کی سمت میں 90 ڈگری گھما کر لوٹائے۔",
+  "inputDescription": "مربع گرڈ `grid` (1 <= سائز <= 50)۔",
+  "outputDescription": "گھمایا گیا گرڈ۔"
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو جزیرے گنے۔ جزیرہ اوپر، نیچے، بائیں یا دائیں جڑے 1 کا گروپ ہے۔ 0 پانی ہے۔",
+  "inputDescription": "0 اور 1 کا مستطیل گرڈ `grid` (50 x 50 تک)۔",
+  "outputDescription": "جزیروں کی تعداد۔"
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "ایک میتھڈ `solve(words)` لکھیں جو تمام الفاظ میں مشترک سب سے لمبا سابقہ لوٹائے، یا خالی اسٹرنگ۔",
+  "inputDescription": "اسٹرنگز کا ایرے `words` (کم از کم ایک لفظ)۔",
+  "outputDescription": "مشترک سابقہ۔"
+ },
+ "GATE // MIRROR CORE": {
+  "description": "ایک میتھڈ `solve(s)` لکھیں جو s کی وہ سب سے لمبی ذیلی اسٹرنگ لوٹائے جو الٹی پڑھنے پر بھی وہی ہو۔ اگر ایک جیسی لمبائی کی کئی ہوں تو سب سے پہلے شروع ہونے والی لوٹائیں۔",
+  "inputDescription": "چھوٹے حروف کی اسٹرنگ `s` (لمبائی 1000 تک، خالی ہو سکتی ہے)۔",
+  "outputDescription": "سب سے لمبی پیلنڈروم ذیلی اسٹرنگ۔"
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو a کو b میں بدلنے کے لیے ایک ایک کیریکٹر ڈالنے، ہٹانے یا بدلنے کی سب سے کم تعداد لوٹائے۔",
+  "inputDescription": "دو اسٹرنگز `a` اور `b` (لمبائی 500 تک، خالی ہو سکتی ہیں)۔",
+  "outputDescription": "ایڈٹ ڈسٹنس۔"
+ },
+ "GATE // COMMON THREAD": {
+  "description": "ایک میتھڈ `solve(a, b)` لکھیں جو سب سے لمبی مشترک ذیلی ترتیب کی لمبائی لوٹائے۔ یعنی وہ کیریکٹر جو دونوں اسٹرنگز میں ایک ہی ترتیب سے آتے ہیں، ضروری نہیں کہ ساتھ ساتھ ہوں۔",
+  "inputDescription": "دو اسٹرنگز `a` اور `b` (لمبائی 1000 تک، خالی ہو سکتی ہیں)۔",
+  "outputDescription": "سب سے لمبی مشترک ذیلی ترتیب کی لمبائی۔"
+ },
+ "GATE // COIN VAULT": {
+  "description": "ایک میتھڈ `solve(coins, amount)` لکھیں جو رقم بنانے کے لیے سب سے کم سکے لوٹائے، یا ناممکن ہو تو -1۔ ہر سکے کی قیمت کتنی بھی بار استعمال ہو سکتی ہے۔",
+  "inputDescription": "مثبت قیمتوں کا ایرے `coins` اور عدد صحیح `amount` (0 <= amount <= 10000)۔",
+  "outputDescription": "سب سے کم سکے، یا -1۔"
+ },
+ "GATE // VAULT RAID": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو دو پڑوسی اعداد لیے بغیر ایرے سے لیا جا سکنے والا سب سے بڑا مجموعہ لوٹائے۔",
+  "inputDescription": "غیر منفی عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "سب سے بڑا ممکنہ مجموعہ۔"
+ },
+ "GATE // RANGE FUSION": {
+  "description": "ایک میتھڈ `solve(ranges)` لکھیں جو ایک دوسرے پر چڑھی ہوئی حدود [start, end] کو ملائے (چھونے والی بھی ملتی ہیں) اور انہیں آغاز کے مطابق ترتیب دے کر لوٹائے۔",
+  "inputDescription": "حدود کا ایرے `ranges`، ہر ایک [start, end] جہاں start <= end (کم از کم ایک حد)۔",
+  "outputDescription": "ملائی گئی حدود۔"
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "ایک میتھڈ `solve(nums, k)` لکھیں جو سب سے زیادہ آنے والے k اعداد لوٹائے، سب سے زیادہ والا پہلے۔ ایک جیسی تکرار والے اعداد چھوٹے سے بڑے کی ترتیب میں۔",
+  "inputDescription": "ایرے `nums` اور عدد صحیح `k` (1 <= k <= مختلف قدروں کی تعداد)۔",
+  "outputDescription": "k اعداد کا ایرے۔"
+ },
+ "GATE // NEXT ORDER": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو اعداد کی لغوی ترتیب میں اگلی ترتیب لوٹائے۔ اگر nums پہلے سے آخری ترتیب ہو تو پہلی (صعودی ترتیب) لوٹائیں۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "اگلی ترتیب۔"
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو صرف دائیں یا نیچے چلتے ہوئے اوپری بائیں خانے سے نچلے دائیں خانے تک کے راستے کا سب سے چھوٹا مجموعہ لوٹائے۔",
+  "inputDescription": "غیر منفی عدد صحیح کا مستطیل گرڈ `grid` (کم از کم ایک خانہ)۔",
+  "outputDescription": "راستے کا سب سے چھوٹا مجموعہ۔"
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "ایک میتھڈ `solve(grid)` لکھیں جو صرف دائیں یا نیچے چلتے ہوئے اوپری بائیں خانے سے نچلے دائیں خانے تک کے راستے گنے۔ 1 والے خانے دیواریں ہیں؛ 0 خالی ہے۔",
+  "inputDescription": "0 اور 1 کا مستطیل گرڈ `grid` (15 x 15 تک)۔",
+  "outputDescription": "راستوں کی تعداد۔"
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "حروف کو اعداد میں کوڈ کیا جاتا ہے: A = 1، B = 2، ...، Z = 26۔ ایک میتھڈ `solve(s)` لکھیں جو لوٹائے کہ ہندسوں کی اسٹرنگ s کو حروف میں کتنے طریقوں سے واپس ڈی کوڈ کیا جا سکتا ہے۔",
+  "inputDescription": "ہندسوں کی غیر خالی اسٹرنگ `s` (لمبائی 30 تک)۔",
+  "outputDescription": "ڈی کوڈ کرنے کے طریقوں کی تعداد (نہ ہو تو 0)۔"
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "ایک میتھڈ `solve(tokens)` لکھیں جو ریورس پولش نوٹیشن میں لکھے اظہار کی قدر نکالے۔ اعداد اسٹیک میں جاتے ہیں، اور +، -، * یا / آخری دو قدریں لیتے ہیں۔ تقسیم صفر کی طرف کاٹی جاتی ہے۔",
+  "inputDescription": "درست اظہار بنانے والی اسٹرنگز کا ایرے `tokens`۔",
+  "outputDescription": "اظہار کی قدر۔"
+ },
+ "GATE // WARM FRONT": {
+  "description": "ایک میتھڈ `solve(temps)` لکھیں جو ہر دن کے لیے لوٹائے کہ زیادہ گرم درجہ حرارت کے لیے کتنے دن انتظار کرنا ہوگا، یا کبھی نہ آئے تو 0۔",
+  "inputDescription": "روزانہ درجہ حرارت کا ایرے `temps` (خالی ہو سکتا ہے)۔",
+  "outputDescription": "انتظار کے دنوں کا ایرے۔"
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "ایک میتھڈ `solve(nums)` لکھیں جو ایرے میں کہیں بھی، کسی بھی ترتیب میں موجود مسلسل پورے اعداد (جیسے 4، 5، 6، 7) کے سب سے لمبے سلسلے کی لمبائی لوٹائے۔",
+  "inputDescription": "عدد صحیح کا ایرے `nums` (خالی ہو سکتا ہے، تکرار ہو سکتی ہے)۔",
+  "outputDescription": "سب سے لمبے سلسلے کی لمبائی۔"
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "ایک میتھڈ `solve(s, words)` لکھیں جو اگر s کو ایسے ٹکڑوں میں بانٹا جا سکے جو سب الفاظ کی فہرست میں ہوں تو true لوٹائے۔ الفاظ دوبارہ استعمال ہو سکتے ہیں۔",
+  "inputDescription": "اسٹرنگ `s` اور غیر خالی اسٹرنگز کا ایرے `words`۔",
+  "outputDescription": "Boolean true یا false۔"
  }
 }

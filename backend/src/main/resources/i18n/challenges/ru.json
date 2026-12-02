@@ -208,5 +208,545 @@
   "description": "Напишите метод `solve(nums, k)`, который сдвигает массив на k шагов вправо (последний элемент переходит в начало, k раз).",
   "inputDescription": "Массив `nums` (может быть пустым) и целое число `k` (0 <= k <= 1000000).",
   "outputDescription": "Сдвинутый массив."
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "Напишите метод `solve(n)`, который возвращает true, если n делится на 3, иначе false.",
+  "inputDescription": "Целое число `n` (-10000 <= n <= 10000).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // LAST DIGIT": {
+  "description": "Напишите метод `solve(n)`, который возвращает последнюю цифру n без учёта знака.",
+  "inputDescription": "Целое число `n` (-100000 <= n <= 100000).",
+  "outputDescription": "Цифра от 0 до 9."
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "Напишите метод `solve(n)`, который возвращает количество цифр в n без учёта знака. У нуля одна цифра.",
+  "inputDescription": "Целое число `n` (-1000000 <= n <= 1000000).",
+  "outputDescription": "Количество цифр."
+ },
+ "GATE // SIGN READER": {
+  "description": "Напишите метод `solve(n)`, который возвращает \"positive\", \"negative\" или \"zero\" в зависимости от n.",
+  "inputDescription": "Целое число `n`.",
+  "outputDescription": "Одно из слов positive, negative, zero."
+ },
+ "GATE // MAX OF THREE": {
+  "description": "Напишите метод `solve(a, b, c)`, который возвращает наибольшее из трёх чисел.",
+  "inputDescription": "Три целых числа `a`, `b`, `c`.",
+  "outputDescription": "Наибольшее значение."
+ },
+ "GATE // RANGE SUM": {
+  "description": "Напишите метод `solve(n)`, который возвращает 1 + 2 + ... + n.",
+  "inputDescription": "Целое число `n` (0 <= n <= 10000).",
+  "outputDescription": "Сумма (0, если n = 0)."
+ },
+ "GATE // SQUARE SUM": {
+  "description": "Напишите метод `solve(n)`, который возвращает 1*1 + 2*2 + ... + n*n.",
+  "inputDescription": "Целое число `n` (0 <= n <= 1000).",
+  "outputDescription": "Сумма квадратов."
+ },
+ "GATE // POWER CELL": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает a в степени b.",
+  "inputDescription": "Целые числа `a` (-10 <= a <= 10) и `b` (0 <= b <= 9).",
+  "outputDescription": "a в степени b (любое число в степени 0 равно 1)."
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "Напишите метод `solve(n, lo, hi)`, который ограничивает n диапазоном [lo, hi]: lo, если n меньше, hi, если n больше, иначе n.",
+  "inputDescription": "Целые числа `n`, `lo`, `hi`, где lo <= hi.",
+  "outputDescription": "Ограниченное значение."
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "Напишите метод `solve(year)`, который возвращает true для високосного года: делится на 4, кроме годов, делящихся на 100, но не на 400.",
+  "inputDescription": "Целое число `year` (1 <= year <= 9999).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "Напишите метод `solve(seconds)`, который записывает длительность как \"M:SS\": целые минуты, двоеточие и секунды двумя цифрами.",
+  "inputDescription": "Целое число `seconds` (0 <= seconds <= 100000).",
+  "outputDescription": "Строка вида \"2:05\"."
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "Напишите метод `solve(nums)`, который возвращает произведение всех чисел. Произведение пустого массива равно 1.",
+  "inputDescription": "Массив целых чисел `nums` (небольшие значения, результат помещается в int).",
+  "outputDescription": "Произведение."
+ },
+ "GATE // TARGET COUNT": {
+  "description": "Напишите метод `solve(nums, k)`, который возвращает, сколько раз k встречается в nums.",
+  "inputDescription": "Массив `nums` (может быть пустым) и целое число `k`.",
+  "outputDescription": "Количество вхождений."
+ },
+ "GATE // FIRST TRACE": {
+  "description": "Напишите метод `solve(nums, k)`, который возвращает индекс первого вхождения k в nums или -1, если его нет.",
+  "inputDescription": "Массив `nums` (может быть пустым) и целое число `k`.",
+  "outputDescription": "Индекс или -1."
+ },
+ "GATE // ZERO DETECT": {
+  "description": "Напишите метод `solve(nums)`, который возвращает true, если в массиве есть ноль.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "Напишите метод `solve(nums)`, который возвращает разницу между наибольшим и наименьшим числом.",
+  "inputDescription": "Непустой массив целых чисел `nums`.",
+  "outputDescription": "max - min."
+ },
+ "GATE // EVEN FILTER": {
+  "description": "Напишите метод `solve(nums)`, который возвращает только чётные числа в исходном порядке.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Массив чётных чисел."
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "Напишите метод `solve(nums)`, который возвращает сумму только положительных чисел.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Сумма чисел больше 0."
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "Напишите метод `solve(nums)`, который возвращает новый массив, где каждое число удвоено.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Массив удвоенных значений."
+ },
+ "GATE // BOOKENDS": {
+  "description": "Напишите метод `solve(nums)`, который возвращает массив из первого и последнего элемента nums.",
+  "inputDescription": "Непустой массив целых чисел `nums`.",
+  "outputDescription": "Массив [первый, последний]."
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "Напишите метод `solve(nums)`, который возвращает true, если все числа в массиве равны. Пустой массив тоже считается.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "Напишите метод `solve(nums, k)`, который возвращает, сколько чисел строго больше k.",
+  "inputDescription": "Массив `nums` (может быть пустым) и целое число `k`.",
+  "outputDescription": "Количество."
+ },
+ "GATE // PEAK INDEX": {
+  "description": "Напишите метод `solve(nums)`, который возвращает индекс наибольшего числа. Если их несколько, верните первый индекс.",
+  "inputDescription": "Непустой массив целых чисел `nums`.",
+  "outputDescription": "Индекс."
+ },
+ "GATE // CHAR COUNT": {
+  "description": "Напишите метод `solve(s, c)`, который возвращает, сколько раз строка из одного символа c встречается в s.",
+  "inputDescription": "Строка `s` (может быть пустой) и строка из одного символа `c`.",
+  "outputDescription": "Количество вхождений."
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "Напишите метод `solve(s, prefix)`, который возвращает true, если s начинается с prefix.",
+  "inputDescription": "Строки `s` и `prefix` (любая может быть пустой).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ECHO LOOP": {
+  "description": "Напишите метод `solve(s, n)`, который возвращает s, повторённую n раз.",
+  "inputDescription": "Строка `s` и целое число `n` (0 <= n <= 20).",
+  "outputDescription": "Повторённая строка."
+ },
+ "GATE // SPACE PURGE": {
+  "description": "Напишите метод `solve(s)`, который удаляет из s все пробелы.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Строка без пробелов."
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "Напишите метод `solve(s)`, который считает буквы, не являющиеся гласными (a, e, i, o, u в любом регистре). Цифры, пробелы и символы не считаются.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Количество согласных."
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "Напишите метод `solve(s)`, который считает символы-цифры 0-9 в s.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Количество цифр."
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "Напишите метод `solve(s)`, который считает заглавные буквы A-Z в s.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Количество заглавных букв."
+ },
+ "GATE // WORD LINK": {
+  "description": "Напишите метод `solve(words)`, который соединяет слова в одну строку через дефис.",
+  "inputDescription": "Массив строк `words` (может быть пустым).",
+  "outputDescription": "Соединённая строка (пустая, если слов нет)."
+ },
+ "GATE // LONG WORD": {
+  "description": "Напишите метод `solve(words)`, который возвращает длину самого длинного слова или 0, если слов нет.",
+  "inputDescription": "Массив строк `words` (может быть пустым).",
+  "outputDescription": "Наибольшая длина."
+ },
+ "GATE // INITIALS": {
+  "description": "Напишите метод `solve(text)`, который возвращает первую букву каждого слова заглавной. Слова разделены одним пробелом.",
+  "inputDescription": "Строка `text` из одного или нескольких слов.",
+  "outputDescription": "Инициалы, например \"NGC\"."
+ },
+ "GATE // CORE CHAR": {
+  "description": "Напишите метод `solve(s)`, который возвращает средний символ s или два средних символа, если длина чётная.",
+  "inputDescription": "Непустая строка `s`.",
+  "outputDescription": "Один или два символа."
+ },
+ "GATE // END SWAP": {
+  "description": "Напишите метод `solve(s)`, который меняет местами первый и последний символ s. Строки короче 2 символов не меняются.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Строка с переставленными концами."
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "Напишите метод `solve(s)`, который удваивает каждый символ: \"abc\" превращается в \"aabbcc\".",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Строка с удвоенными символами."
+ },
+ "GATE // ODD SUM": {
+  "description": "Напишите метод `solve(nums)`, который возвращает сумму нечётных чисел.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Сумма нечётных чисел."
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "Напишите метод `solve(n, k)`, который считает числа от 1 до n, делящиеся на k.",
+  "inputDescription": "Целые числа `n` (0 <= n <= 100000) и `k` (1 <= k <= 1000).",
+  "outputDescription": "Количество."
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "Напишите метод `solve(n)`, который возвращает произведение цифр n.",
+  "inputDescription": "Целое число `n` (0 <= n <= 100000000).",
+  "outputDescription": "Произведение всех цифр."
+ },
+ "GATE // COIN STACK": {
+  "description": "Напишите метод `solve(n)`, который возвращает наименьшее количество монет по 5 и по 1, дающих в сумме n.",
+  "inputDescription": "Целое число `n` (0 <= n <= 100000).",
+  "outputDescription": "Количество монет."
+ },
+ "GATE // CLOCK FACE": {
+  "description": "Напишите метод `solve(h)`, который переводит час из 24-часового формата (0-23) в 12-часовой (1-12).",
+  "inputDescription": "Целое число `h` (0 <= h <= 23).",
+  "outputDescription": "Час от 1 до 12."
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "Напишите метод `solve(score)`, который возвращает \"A\" для 90 и выше, \"B\" для 80-89, \"C\" для 70-79, \"D\" для 60-69 и \"F\" ниже 60.",
+  "inputDescription": "Целое число `score` (0 <= score <= 100).",
+  "outputDescription": "Буквенная оценка."
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "Напишите метод `solve(a, b, c)`, который возвращает true, если из сторон a, b и c можно составить треугольник: каждая сторона меньше суммы двух других.",
+  "inputDescription": "Три положительных целых числа `a`, `b`, `c` (до 10000).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает true, если у массивов одинаковая длина и одинаковые числа в том же порядке.",
+  "inputDescription": "Два массива целых чисел `a` и `b` (могут быть пустыми).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ZERO TAIL": {
+  "description": "Напишите метод `solve(n)`, который возвращает, сколькими нулями заканчивается n.",
+  "inputDescription": "Положительное целое число `n` (1 <= n <= 1000000000).",
+  "outputDescription": "Количество нулей в конце."
+ },
+ "GATE // MERGE LINE": {
+  "description": "Напишите метод `solve(a, b)`, который сливает два отсортированных массива в один отсортированный.",
+  "inputDescription": "Два массива `a` и `b`, отсортированных по возрастанию (могут быть пустыми).",
+  "outputDescription": "Один отсортированный массив со всеми числами."
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "Напишите метод `solve(nums)`, который переносит все нули в конец, сохраняя порядок остальных чисел.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Переставленный массив."
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "Напишите метод `solve(nums)`, который возвращает накопленные суммы: элемент i равен nums[0] + ... + nums[i].",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Массив накопленных сумм."
+ },
+ "GATE // BINARY PROBE": {
+  "description": "Напишите метод `solve(nums, target)`, который возвращает индекс target в отсортированном массиве без повторов или -1. Попробуйте бинарный поиск.",
+  "inputDescription": "Отсортированный массив `nums` из разных целых чисел (может быть пустым) и целое число `target`.",
+  "outputDescription": "Индекс или -1."
+ },
+ "GATE // INSERT SLOT": {
+  "description": "Напишите метод `solve(nums, target)`, который возвращает индекс target в отсортированном массиве или место, куда его нужно вставить, чтобы порядок сохранился.",
+  "inputDescription": "Отсортированный массив `nums` из разных целых чисел (может быть пустым) и целое число `target`.",
+  "outputDescription": "Индекс от 0 до длины массива."
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "Напишите метод `solve(nums, k)`, который считает пары позиций i < j, где nums[i] + nums[j] == k.",
+  "inputDescription": "Массив `nums` (длина до 1000) и целое число `k`.",
+  "outputDescription": "Количество пар."
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "Напишите метод `solve(s)`, который возвращает индекс первого символа, встречающегося в s ровно один раз, или -1.",
+  "inputDescription": "Строка `s` из строчных латинских букв (может быть пустой).",
+  "outputDescription": "Индекс или -1."
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает true, если a можно превратить в b согласованной заменой букв: каждая буква всегда заменяется одной и той же, и две разные буквы не заменяются одинаково.",
+  "inputDescription": "Две строки `a` и `b` из строчных латинских букв.",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "Напишите метод `solve(pattern, words)`, который возвращает true, если слова следуют шаблону: каждая буква обозначает одно слово, а разные буквы — разные слова.",
+  "inputDescription": "Строка `pattern` из строчных букв и массив строк `words`.",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "Напишите метод `solve(s)`, который переворачивает порядок гласных (a, e, i, o, u в любом регистре) в s, оставляя остальные символы на месте.",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Строка с перевёрнутыми гласными."
+ },
+ "GATE // WORD REVERSE": {
+  "description": "Напишите метод `solve(text)`, который переворачивает порядок слов. Слова разделены одним пробелом.",
+  "inputDescription": "Строка `text` из одного или нескольких слов.",
+  "outputDescription": "Слова в обратном порядке через один пробел."
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "Напишите метод `solve(nums)`, который возвращает количество различных значений в массиве.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Количество различных значений."
+ },
+ "GATE // OVERLAP": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает числа, есть в обоих массивах, каждое по одному разу, по возрастанию.",
+  "inputDescription": "Два массива целых чисел `a` и `b` (могут быть пустыми).",
+  "outputDescription": "Отсортированный массив без повторов."
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает числа, которые есть ровно в одном из двух массивов, каждое по одному разу, по возрастанию.",
+  "inputDescription": "Два массива целых чисел `a` и `b` (могут быть пустыми).",
+  "outputDescription": "Отсортированный массив без повторов."
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает true, если b получается вращением a: несколько символов из начала a переносятся в конец.",
+  "inputDescription": "Две строки `a` и `b` (могут быть пустыми).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "Напишите метод `solve(nums)`, который возвращает true, если массив строго растёт до одной вершины, а затем строго убывает. Вершина не может быть первым или последним элементом.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ONE WAY": {
+  "description": "Напишите метод `solve(nums)`, который возвращает true, если массив нигде не убывает или нигде не возрастает (равные соседи допускаются).",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // GRID TOTAL": {
+  "description": "Напишите метод `solve(grid)`, который возвращает сумму всех чисел в таблице.",
+  "inputDescription": "Таблица `grid` (строки могут быть разной длины, некоторые пустыми).",
+  "outputDescription": "Общая сумма."
+ },
+ "GATE // ROW PEAKS": {
+  "description": "Напишите метод `solve(grid)`, который возвращает наибольшее число каждой строки.",
+  "inputDescription": "Таблица `grid` с непустыми строками.",
+  "outputDescription": "Массив максимумов строк."
+ },
+ "GATE // TRANSPOSE": {
+  "description": "Напишите метод `solve(grid)`, который возвращает транспонированную таблицу: строки становятся столбцами.",
+  "inputDescription": "Прямоугольная таблица `grid` хотя бы с одной строкой и одним столбцом.",
+  "outputDescription": "Транспонированная таблица."
+ },
+ "GATE // BORDER SUM": {
+  "description": "Напишите метод `solve(grid)`, который возвращает сумму чисел на внешней границе таблицы (каждая клетка считается один раз).",
+  "inputDescription": "Прямоугольная таблица `grid` хотя бы с одной строкой и одним столбцом.",
+  "outputDescription": "Сумма клеток границы."
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "Напишите метод `solve(grid)`, который считает отрицательные числа в таблице.",
+  "inputDescription": "Таблица `grid` (строки могут быть пустыми).",
+  "outputDescription": "Количество отрицательных значений."
+ },
+ "GATE // STACK MACHINE": {
+  "description": "Напишите метод `solve(ops)`, который выполняет команды стека: \"push X\" кладёт число X наверх, \"pop\" снимает верхнее (если стек пуст, ничего не происходит). Верните стек снизу вверх.",
+  "inputDescription": "Массив команд `ops` (может быть пустым).",
+  "outputDescription": "Оставшиеся числа, начиная с нижнего."
+ },
+ "GATE // QUEUE LINE": {
+  "description": "Напишите метод `solve(ops)`, который выполняет команды очереди: \"enq X\" добавляет число X в конец, \"deq\" убирает первое (если очередь пуста, ничего не происходит). Верните очередь от начала к концу.",
+  "inputDescription": "Массив команд `ops` (может быть пустым).",
+  "outputDescription": "Оставшиеся числа, начиная с первого."
+ },
+ "GATE // BACKSPACE": {
+  "description": "Напишите метод `solve(s)`, который набирает s на клавиатуре, где '#' — это Backspace: он стирает предыдущий символ, если он есть. Верните итоговый текст.",
+  "inputDescription": "Строка `s` из букв и '#' (может быть пустой).",
+  "outputDescription": "Набранный текст."
+ },
+ "GATE // PLUS MINUS": {
+  "description": "Напишите метод `solve(expr)`, который вычисляет выражение из неотрицательных целых чисел, соединённых + и - (без пробелов и скобок).",
+  "inputDescription": "Строка `expr`, например \"12+3-4\".",
+  "outputDescription": "Значение выражения."
+ },
+ "GATE // HAPPY CORE": {
+  "description": "Напишите метод `solve(n)`, который возвращает true, если n — счастливое число: если снова и снова заменять число суммой квадратов его цифр, в итоге получится 1.",
+  "inputDescription": "Положительное целое число `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // POWER OF TWO": {
+  "description": "Напишите метод `solve(n)`, который возвращает true, если n — степень двойки (1, 2, 4, 8, ...).",
+  "inputDescription": "Целое число `n`.",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "Напишите метод `solve(n)`, который считает шаги до 1: если n чётное, разделите его на 2, иначе замените на 3n + 1.",
+  "inputDescription": "Положительное целое число `n` (1 <= n <= 10000).",
+  "outputDescription": "Количество шагов."
+ },
+ "GATE // PERFECT FORM": {
+  "description": "Напишите метод `solve(n)`, который возвращает true, если n — совершенное число: сумма его делителей, меньших n, равна n (как 6 = 1 + 2 + 3).",
+  "inputDescription": "Положительное целое число `n` (1 <= n <= 100000).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает наименьшее общее кратное a и b: наименьшее положительное число, делящееся на оба.",
+  "inputDescription": "Положительные целые числа `a` и `b` (1 <= a, b <= 10000).",
+  "outputDescription": "Наименьшее общее кратное."
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "Напишите метод `solve(n)`, который возвращает количество положительных делителей n.",
+  "inputDescription": "Положительное целое число `n` (1 <= n <= 1000000).",
+  "outputDescription": "Количество делителей."
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "Напишите метод `solve(n, base)`, который записывает n в заданной системе счисления цифрами 0-9 и заглавными буквами A-F.",
+  "inputDescription": "Целые числа `n` (0 <= n <= 1000000) и `base` (2 <= base <= 16).",
+  "outputDescription": "Число в этой системе счисления."
+ },
+ "GATE // BIT DECODER": {
+  "description": "Напишите метод `solve(bits)`, который переводит двоичную строку в десятичное число.",
+  "inputDescription": "Строка `bits` из 0 и 1 (от 1 до 30 символов).",
+  "outputDescription": "Десятичное значение."
+ },
+ "GATE // BIT COUNTER": {
+  "description": "Напишите метод `solve(n)`, который возвращает количество единичных битов в двоичной записи n.",
+  "inputDescription": "Целое число `n` (0 <= n <= 2000000000).",
+  "outputDescription": "Количество единиц."
+ },
+ "GATE // PASCAL ROW": {
+  "description": "Напишите метод `solve(k)`, который возвращает строку k треугольника Паскаля (строка 0 — [1], строка 1 — [1, 1], строка 2 — [1, 2, 1]).",
+  "inputDescription": "Целое число `k` (0 <= k <= 30).",
+  "outputDescription": "Массив строки k."
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "Напишите метод `solve(n)`, который возвращает, сколькими способами можно подняться на n ступенек, шагая на 1 или 2 за раз.",
+  "inputDescription": "Целое число `n` (0 <= n <= 40).",
+  "outputDescription": "Количество способов (для 0 ступенек — 1 способ)."
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "Напишите метод `solve(prices)`, который возвращает наибольшую прибыль от покупки в один день и продажи в один из следующих, или 0, если прибыль невозможна.",
+  "inputDescription": "Массив `prices` из неотрицательных целых чисел (может быть пустым).",
+  "outputDescription": "Наибольшая прибыль."
+ },
+ "GATE // RISING RUN": {
+  "description": "Напишите метод `solve(nums)`, который возвращает длину самой длинной серии соседних чисел, строго возрастающих.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Длина самой длинной возрастающей серии (0 для пустого массива)."
+ },
+ "GATE // PARITY SORT": {
+  "description": "Напишите метод `solve(nums)`, который ставит все чётные числа в начало, а нечётные — после них, сохраняя исходный порядок внутри каждой группы.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Переставленный массив."
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "Напишите метод `solve(nums, k)`, который возвращает k-е по величине число (k = 1 — наибольшее). Равные числа считаются отдельно.",
+  "inputDescription": "Массив `nums` и целое число `k` (1 <= k <= длина).",
+  "outputDescription": "k-е по величине значение."
+ },
+ "GATE // BALANCE POINT": {
+  "description": "Напишите метод `solve(nums)`, который возвращает первый индекс, где сумма чисел слева равна сумме чисел справа, или -1.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Индекс или -1."
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "Напишите метод `solve(s)`, который возвращает true, если в s есть каждая буква английского алфавита хотя бы один раз (в любом регистре).",
+  "inputDescription": "Строка `s` (может быть пустой).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "Напишите метод `solve(n)`, который возвращает true, если n равно сумме своих цифр, каждая из которых возведена в степень, равную количеству цифр (как 153 = 1^3 + 5^3 + 3^3).",
+  "inputDescription": "Неотрицательное целое число `n` (0 <= n <= 100000000).",
+  "outputDescription": "Boolean: true или false."
+ },
+ "GATE // SPIRAL READ": {
+  "description": "Напишите метод `solve(grid)`, который возвращает все числа таблицы по спирали: по верхней строке, вниз по правому краю, обратно по нижней строке, вверх по левому краю и так далее внутрь.",
+  "inputDescription": "Прямоугольная таблица `grid` хотя бы с одной строкой и одним столбцом.",
+  "outputDescription": "Числа в порядке спирали."
+ },
+ "GATE // ROTOR TURN": {
+  "description": "Напишите метод `solve(grid)`, который возвращает квадратную таблицу, повёрнутую на 90 градусов по часовой стрелке.",
+  "inputDescription": "Квадратная таблица `grid` (1 <= размер <= 50).",
+  "outputDescription": "Повёрнутая таблица."
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "Напишите метод `solve(grid)`, который считает острова: группы единиц, соединённых сверху, снизу, слева или справа. 0 — это вода.",
+  "inputDescription": "Прямоугольная таблица `grid` из 0 и 1 (до 50 x 50).",
+  "outputDescription": "Количество островов."
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "Напишите метод `solve(words)`, который возвращает самый длинный общий префикс всех слов или пустую строку.",
+  "inputDescription": "Массив строк `words` (хотя бы одно слово).",
+  "outputDescription": "Общий префикс."
+ },
+ "GATE // MIRROR CORE": {
+  "description": "Напишите метод `solve(s)`, который возвращает самую длинную подстроку s, читающуюся одинаково в обе стороны. Если таких несколько одинаковой длины, верните ту, что начинается раньше.",
+  "inputDescription": "Строка `s` из строчных латинских букв (длина до 1000, может быть пустой).",
+  "outputDescription": "Самая длинная подстрока-палиндром."
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает наименьшее количество вставок, удалений или замен одного символа, превращающих a в b.",
+  "inputDescription": "Две строки `a` и `b` (длина до 500, могут быть пустыми).",
+  "outputDescription": "Редакционное расстояние."
+ },
+ "GATE // COMMON THREAD": {
+  "description": "Напишите метод `solve(a, b)`, который возвращает длину наибольшей общей подпоследовательности: символов, которые есть в обеих строках в том же порядке, но не обязательно подряд.",
+  "inputDescription": "Две строки `a` и `b` (длина до 1000, могут быть пустыми).",
+  "outputDescription": "Длина наибольшей общей подпоследовательности."
+ },
+ "GATE // COIN VAULT": {
+  "description": "Напишите метод `solve(coins, amount)`, который возвращает наименьшее количество монет, дающих сумму amount (каждый номинал можно использовать сколько угодно раз), или -1, если это невозможно.",
+  "inputDescription": "Массив `coins` положительных номиналов и целое число `amount` (0 <= amount <= 10000).",
+  "outputDescription": "Наименьшее количество монет или -1."
+ },
+ "GATE // VAULT RAID": {
+  "description": "Напишите метод `solve(nums)`, который возвращает наибольшую сумму, которую можно взять из массива, не беря два соседних числа.",
+  "inputDescription": "Массив неотрицательных целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Наибольшая возможная сумма."
+ },
+ "GATE // RANGE FUSION": {
+  "description": "Напишите метод `solve(ranges)`, который объединяет пересекающиеся отрезки [start, end] (касающиеся тоже объединяются) и возвращает их, отсортированными по началу.",
+  "inputDescription": "Массив отрезков `ranges`, каждый [start, end], где start <= end (хотя бы один отрезок).",
+  "outputDescription": "Объединённые отрезки."
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "Напишите метод `solve(nums, k)`, который возвращает k самых частых чисел, начиная с самого частого. Числа с одинаковой частотой идут от меньшего к большему.",
+  "inputDescription": "Массив `nums` и целое число `k` (1 <= k <= количество различных значений).",
+  "outputDescription": "Массив из k чисел."
+ },
+ "GATE // NEXT ORDER": {
+  "description": "Напишите метод `solve(nums)`, который возвращает следующую перестановку чисел в лексикографическом порядке. Если nums уже последняя перестановка, верните первую (по возрастанию).",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым).",
+  "outputDescription": "Следующая перестановка."
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "Напишите метод `solve(grid)`, который возвращает наименьшую сумму пути из левой верхней клетки в правую нижнюю, двигаясь только вправо или вниз.",
+  "inputDescription": "Прямоугольная таблица `grid` из неотрицательных целых чисел (хотя бы одна клетка).",
+  "outputDescription": "Наименьшая сумма пути."
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "Напишите метод `solve(grid)`, который считает пути из левой верхней клетки в правую нижнюю, двигаясь только вправо или вниз. Клетки с 1 — стены, 0 — свободно.",
+  "inputDescription": "Прямоугольная таблица `grid` из 0 и 1 (до 15 x 15).",
+  "outputDescription": "Количество путей."
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "Буквы кодируются числами: A = 1, B = 2, ..., Z = 26. Напишите метод `solve(s)`, который возвращает, сколькими способами строку цифр s можно расшифровать обратно в буквы.",
+  "inputDescription": "Непустая строка цифр `s` (длина до 30).",
+  "outputDescription": "Количество расшифровок (0, если их нет)."
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "Напишите метод `solve(tokens)`, который вычисляет выражение в обратной польской записи: числа кладутся в стек, а +, -, * или / берут два последних значения. Деление отбрасывает дробную часть (к нулю).",
+  "inputDescription": "Массив строк `tokens`, образующих корректное выражение.",
+  "outputDescription": "Значение выражения."
+ },
+ "GATE // WARM FRONT": {
+  "description": "Напишите метод `solve(temps)`, который для каждого дня возвращает, сколько дней ждать более тёплой погоды, или 0, если она не наступит.",
+  "inputDescription": "Массив дневных температур `temps` (может быть пустым).",
+  "outputDescription": "Массив времён ожидания."
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "Напишите метод `solve(nums)`, который возвращает длину самой длинной цепочки последовательных целых чисел (например 4, 5, 6, 7), найденных в массиве в любом порядке.",
+  "inputDescription": "Массив целых чисел `nums` (может быть пустым, числа могут повторяться).",
+  "outputDescription": "Длина самой длинной цепочки."
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "Напишите метод `solve(s, words)`, который возвращает true, если s можно разрезать на части, каждая из которых есть в списке слов (слова можно использовать повторно).",
+  "inputDescription": "Строка `s` и массив непустых строк `words`.",
+  "outputDescription": "Boolean: true или false."
  }
 }

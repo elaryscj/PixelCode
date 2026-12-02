@@ -208,5 +208,545 @@
   "description": "配列を右に k ステップ回転させるメソッド `solve(nums, k)` を書いてください（最後の要素を先頭に移す操作を k 回）。",
   "inputDescription": "配列 `nums`（空の場合あり）と整数 `k`（0 <= k <= 1000000）。",
   "outputDescription": "回転させた配列。"
+ },
+ "GATE // TRIPLE CHECK": {
+  "description": "n が 3 で割り切れれば true、そうでなければ false を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（-10000 <= n <= 10000）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // LAST DIGIT": {
+  "description": "符号を無視して n の最後の桁を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（-100000 <= n <= 100000）。",
+  "outputDescription": "0 から 9 の数字。"
+ },
+ "GATE // DIGIT COUNT": {
+  "description": "符号を無視して n の桁数を返すメソッド `solve(n)` を書いてください。0 は 1 桁です。",
+  "inputDescription": "整数 `n`（-1000000 <= n <= 1000000）。",
+  "outputDescription": "桁数。"
+ },
+ "GATE // SIGN READER": {
+  "description": "n に応じて \"positive\"、\"negative\"、\"zero\" のいずれかを返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`。",
+  "outputDescription": "positive、negative、zero のいずれかの単語。"
+ },
+ "GATE // MAX OF THREE": {
+  "description": "3 つの数のうち最大のものを返すメソッド `solve(a, b, c)` を書いてください。",
+  "inputDescription": "3 つの整数 `a`、`b`、`c`。",
+  "outputDescription": "最大値。"
+ },
+ "GATE // RANGE SUM": {
+  "description": "1 + 2 + ... + n を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 10000）。",
+  "outputDescription": "合計（n = 0 のときは 0）。"
+ },
+ "GATE // SQUARE SUM": {
+  "description": "1*1 + 2*2 + ... + n*n を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 1000）。",
+  "outputDescription": "平方の合計。"
+ },
+ "GATE // POWER CELL": {
+  "description": "a の b 乗を返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "整数 `a`（-10 <= a <= 10）と `b`（0 <= b <= 9）。",
+  "outputDescription": "a の b 乗（どんな数も 0 乗は 1）。"
+ },
+ "GATE // CLAMP FIELD": {
+  "description": "n を範囲 [lo, hi] に収める（n が小さければ lo、大きければ hi、それ以外は n を返す）メソッド `solve(n, lo, hi)` を書いてください。",
+  "inputDescription": "整数 `n`、`lo`、`hi`（lo <= hi）。",
+  "outputDescription": "範囲に収めた値。"
+ },
+ "GATE // LEAP CYCLE": {
+  "description": "うるう年なら true を返すメソッド `solve(year)` を書いてください。うるう年は 4 で割り切れる年です。ただし 100 で割り切れて 400 で割り切れない年は除きます。",
+  "inputDescription": "整数 `year`（1 <= year <= 9999）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // TIMER DISPLAY": {
+  "description": "時間を \"M:SS\" 形式（分、コロン、2 桁の秒）に整形するメソッド `solve(seconds)` を書いてください。",
+  "inputDescription": "整数 `seconds`（0 <= seconds <= 100000）。",
+  "outputDescription": "\"2:05\" のような文字列。"
+ },
+ "GATE // ARRAY PRODUCT": {
+  "description": "すべての数の積を返すメソッド `solve(nums)` を書いてください。空の配列の積は 1 です。",
+  "inputDescription": "整数の配列 `nums`（値は小さく、結果は int に収まる）。",
+  "outputDescription": "積。"
+ },
+ "GATE // TARGET COUNT": {
+  "description": "nums に k が何回現れるかを返すメソッド `solve(nums, k)` を書いてください。",
+  "inputDescription": "配列 `nums`（空の場合あり）と整数 `k`。",
+  "outputDescription": "出現回数。"
+ },
+ "GATE // FIRST TRACE": {
+  "description": "nums で k が最初に現れるインデックスを返す（なければ -1）メソッド `solve(nums, k)` を書いてください。",
+  "inputDescription": "配列 `nums`（空の場合あり）と整数 `k`。",
+  "outputDescription": "インデックスまたは -1。"
+ },
+ "GATE // ZERO DETECT": {
+  "description": "配列に 0 が含まれていれば true を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // SIGNAL SPREAD": {
+  "description": "最大の数と最小の数の差を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "空でない整数の配列 `nums`。",
+  "outputDescription": "max - min。"
+ },
+ "GATE // EVEN FILTER": {
+  "description": "偶数だけを元の順序で返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "偶数の配列。"
+ },
+ "GATE // POSITIVE SUM": {
+  "description": "正の数だけの合計を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "0 より大きい数の合計。"
+ },
+ "GATE // DOUBLE POWER": {
+  "description": "各数を 2 倍にした新しい配列を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "2 倍にした値の配列。"
+ },
+ "GATE // BOOKENDS": {
+  "description": "nums の最初と最後の要素からなる配列を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "空でない整数の配列 `nums`。",
+  "outputDescription": "配列 [最初, 最後]。"
+ },
+ "GATE // UNIFORM CHECK": {
+  "description": "配列のすべての数が等しければ true を返すメソッド `solve(nums)` を書いてください。空の配列も等しいとみなします。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ABOVE THRESHOLD": {
+  "description": "k より真に大きい数がいくつあるかを返すメソッド `solve(nums, k)` を書いてください。",
+  "inputDescription": "配列 `nums`（空の場合あり）と整数 `k`。",
+  "outputDescription": "個数。"
+ },
+ "GATE // PEAK INDEX": {
+  "description": "最大の数のインデックスを返すメソッド `solve(nums)` を書いてください。複数ある場合は最初のインデックスを返してください。",
+  "inputDescription": "空でない整数の配列 `nums`。",
+  "outputDescription": "インデックス。"
+ },
+ "GATE // CHAR COUNT": {
+  "description": "1 文字の文字列 c が s に何回現れるかを返すメソッド `solve(s, c)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）と 1 文字の文字列 `c`。",
+  "outputDescription": "出現回数。"
+ },
+ "GATE // PREFIX LOCK": {
+  "description": "s が prefix で始まれば true を返すメソッド `solve(s, prefix)` を書いてください。",
+  "inputDescription": "文字列 `s` と `prefix`（どちらも空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ECHO LOOP": {
+  "description": "s を n 回繰り返した文字列を返すメソッド `solve(s, n)` を書いてください。",
+  "inputDescription": "文字列 `s` と整数 `n`（0 <= n <= 20）。",
+  "outputDescription": "繰り返した文字列。"
+ },
+ "GATE // SPACE PURGE": {
+  "description": "s からすべての空白文字を取り除くメソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "空白のない文字列。"
+ },
+ "GATE // CONSONANT SCAN": {
+  "description": "母音（大文字小文字を問わず a、e、i、o、u）でない英字を数えるメソッド `solve(s)` を書いてください。数字、空白、記号は数えません。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "子音の数。"
+ },
+ "GATE // DIGIT SCAN": {
+  "description": "s に含まれる数字 0-9 の文字を数えるメソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "数字の数。"
+ },
+ "GATE // CAPITAL SCAN": {
+  "description": "s に含まれる大文字 A-Z を数えるメソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "大文字の数。"
+ },
+ "GATE // WORD LINK": {
+  "description": "単語をハイフンでつないで 1 つの文字列にするメソッド `solve(words)` を書いてください。",
+  "inputDescription": "文字列の配列 `words`（空の場合あり）。",
+  "outputDescription": "つないだ文字列（単語がなければ空）。"
+ },
+ "GATE // LONG WORD": {
+  "description": "最も長い単語の長さを返す（単語がなければ 0）メソッド `solve(words)` を書いてください。",
+  "inputDescription": "文字列の配列 `words`（空の場合あり）。",
+  "outputDescription": "最大の長さ。"
+ },
+ "GATE // INITIALS": {
+  "description": "各単語の最初の文字を大文字で返すメソッド `solve(text)` を書いてください。単語は 1 つの空白で区切られています。",
+  "inputDescription": "1 つ以上の単語からなる文字列 `text`。",
+  "outputDescription": "頭文字（例: \"NGC\"）。"
+ },
+ "GATE // CORE CHAR": {
+  "description": "s の真ん中の文字を返す（長さが偶数なら真ん中の 2 文字）メソッド `solve(s)` を書いてください。",
+  "inputDescription": "空でない文字列 `s`。",
+  "outputDescription": "1 文字または 2 文字。"
+ },
+ "GATE // END SWAP": {
+  "description": "s の最初と最後の文字を入れ替えるメソッド `solve(s)` を書いてください。長さが 2 未満の文字列はそのままです。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "両端を入れ替えた文字列。"
+ },
+ "GATE // DOUBLE TAP": {
+  "description": "各文字を 2 回ずつ並べる（\"abc\" は \"aabbcc\" になる）メソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "各文字を 2 回ずつ並べた文字列。"
+ },
+ "GATE // ODD SUM": {
+  "description": "奇数の合計を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "奇数の合計。"
+ },
+ "GATE // MULTIPLE RADAR": {
+  "description": "1 から n までの数のうち k で割り切れるものを数えるメソッド `solve(n, k)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000）と `k`（1 <= k <= 1000）。",
+  "outputDescription": "個数。"
+ },
+ "GATE // DIGIT PRODUCT": {
+  "description": "n の各桁の積を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000000）。",
+  "outputDescription": "すべての桁の積。"
+ },
+ "GATE // COIN STACK": {
+  "description": "合計が n になる 5 と 1 の硬貨の最小枚数を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 100000）。",
+  "outputDescription": "硬貨の枚数。"
+ },
+ "GATE // CLOCK FACE": {
+  "description": "24 時間制（0-23）の時を 12 時間制（1-12）に変換するメソッド `solve(h)` を書いてください。",
+  "inputDescription": "整数 `h`（0 <= h <= 23）。",
+  "outputDescription": "1 から 12 の時。"
+ },
+ "GATE // GRADE SCANNER": {
+  "description": "90 以上なら \"A\"、80-89 なら \"B\"、70-79 なら \"C\"、60-69 なら \"D\"、60 未満なら \"F\" を返すメソッド `solve(score)` を書いてください。",
+  "inputDescription": "整数 `score`（0 <= score <= 100）。",
+  "outputDescription": "文字による成績。"
+ },
+ "GATE // TRIANGLE FRAME": {
+  "description": "辺 a、b、c で三角形が作れれば true を返すメソッド `solve(a, b, c)` を書いてください。各辺が他の 2 辺の和より短い必要があります。",
+  "inputDescription": "3 つの正の整数 `a`、`b`、`c`（10000 まで）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ARRAY MATCH": {
+  "description": "2 つの配列の長さが同じで、同じ数が同じ順に並んでいれば true を返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "2 つの整数の配列 `a` と `b`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ZERO TAIL": {
+  "description": "n の末尾に 0 がいくつ続くかを返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "正の整数 `n`（1 <= n <= 1000000000）。",
+  "outputDescription": "末尾の 0 の数。"
+ },
+ "GATE // MERGE LINE": {
+  "description": "2 つのソート済み配列を 1 つのソート済み配列にマージするメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "昇順にソートされた 2 つの配列 `a` と `b`（空の場合あり）。",
+  "outputDescription": "すべての数を含む 1 つのソート済み配列。"
+ },
+ "GATE // ZERO SHIFT": {
+  "description": "他の数の順序を保ったまま、すべての 0 を末尾に移動するメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "並べ替えた配列。"
+ },
+ "GATE // RUNNING TOTAL": {
+  "description": "累積和を返す（要素 i は nums[0] + ... + nums[i]）メソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "累積和の配列。"
+ },
+ "GATE // BINARY PROBE": {
+  "description": "重複のないソート済み配列で target のインデックスを返す（なければ -1）メソッド `solve(nums, target)` を書いてください。二分探索を使ってみましょう。",
+  "inputDescription": "異なる整数からなるソート済み配列 `nums`（空の場合あり）と整数 `target`。",
+  "outputDescription": "インデックスまたは -1。"
+ },
+ "GATE // INSERT SLOT": {
+  "description": "ソート済み配列で target のインデックス、またはソート順を保つために挿入すべき位置を返すメソッド `solve(nums, target)` を書いてください。",
+  "inputDescription": "異なる整数からなるソート済み配列 `nums`（空の場合あり）と整数 `target`。",
+  "outputDescription": "0 から配列の長さまでのインデックス。"
+ },
+ "GATE // PAIR COUNTER": {
+  "description": "nums[i] + nums[j] == k となる位置の組 i < j を数えるメソッド `solve(nums, k)` を書いてください。",
+  "inputDescription": "配列 `nums`（長さ 1000 まで）と整数 `k`。",
+  "outputDescription": "組の数。"
+ },
+ "GATE // LONE SIGNAL": {
+  "description": "s で 1 回だけ現れる最初の文字のインデックスを返す（なければ -1）メソッド `solve(s)` を書いてください。",
+  "inputDescription": "英小文字からなる文字列 `s`（空の場合あり）。",
+  "outputDescription": "インデックスまたは -1。"
+ },
+ "GATE // SHAPE CIPHER": {
+  "description": "文字を一貫して置き換えることで a を b にできれば true を返すメソッド `solve(a, b)` を書いてください。各文字は常に同じ文字に置き換えられ、異なる 2 文字が同じ文字になることはありません。",
+  "inputDescription": "英小文字からなる 2 つの文字列 `a` と `b`。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // PATTERN LOCK": {
+  "description": "単語がパターンに従っていれば true を返すメソッド `solve(pattern, words)` を書いてください。各文字は 1 つの単語を表し、異なる文字は異なる単語を表します。",
+  "inputDescription": "英小文字の文字列 `pattern` と文字列の配列 `words`。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // VOWEL SWAP": {
+  "description": "s の母音（大文字小文字を問わず a、e、i、o、u）の順序を逆にし、他の文字はそのままにするメソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "母音を逆順にした文字列。"
+ },
+ "GATE // WORD REVERSE": {
+  "description": "単語の順序を逆にするメソッド `solve(text)` を書いてください。単語は 1 つの空白で区切られています。",
+  "inputDescription": "1 つ以上の単語からなる文字列 `text`。",
+  "outputDescription": "1 つの空白で区切った逆順の単語。"
+ },
+ "GATE // DISTINCT COUNT": {
+  "description": "配列に含まれる異なる値の数を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "異なる値の数。"
+ },
+ "GATE // OVERLAP": {
+  "description": "両方の配列にある数を、それぞれ 1 回だけ昇順で返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "2 つの整数の配列 `a` と `b`（空の場合あり）。",
+  "outputDescription": "重複のないソート済み配列。"
+ },
+ "GATE // EXCLUSIVE SET": {
+  "description": "2 つの配列のちょうど一方にだけある数を、それぞれ 1 回だけ昇順で返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "2 つの整数の配列 `a` と `b`（空の場合あり）。",
+  "outputDescription": "重複のないソート済み配列。"
+ },
+ "GATE // ROTATION CHECK": {
+  "description": "a を回転させて b が作れれば true を返すメソッド `solve(a, b)` を書いてください。回転とは a の先頭の何文字かを末尾に移すことです。",
+  "inputDescription": "2 つの文字列 `a` と `b`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // MOUNTAIN RIDGE": {
+  "description": "配列が 1 つの頂点まで真に増加し、その後真に減少していれば true を返すメソッド `solve(nums)` を書いてください。頂点は最初や最後の要素であってはいけません。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ONE WAY": {
+  "description": "配列が一度も減少しない、または一度も増加しないなら true を返すメソッド `solve(nums)` を書いてください。等しい隣同士は許されます。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // GRID TOTAL": {
+  "description": "グリッド内のすべての数の合計を返すメソッド `solve(grid)` を書いてください。",
+  "inputDescription": "グリッド `grid`（行の長さは異なってよく、空の行もありうる）。",
+  "outputDescription": "合計。"
+ },
+ "GATE // ROW PEAKS": {
+  "description": "各行の最大の数を返すメソッド `solve(grid)` を書いてください。",
+  "inputDescription": "空でない行からなるグリッド `grid`。",
+  "outputDescription": "各行の最大値の配列。"
+ },
+ "GATE // TRANSPOSE": {
+  "description": "グリッドの転置を返す（行が列になる）メソッド `solve(grid)` を書いてください。",
+  "inputDescription": "少なくとも 1 行 1 列ある長方形のグリッド `grid`。",
+  "outputDescription": "転置したグリッド。"
+ },
+ "GATE // BORDER SUM": {
+  "description": "グリッドの外周にある数の合計を返す（各セルは 1 回だけ数える）メソッド `solve(grid)` を書いてください。",
+  "inputDescription": "少なくとも 1 行 1 列ある長方形のグリッド `grid`。",
+  "outputDescription": "外周のセルの合計。"
+ },
+ "GATE // NEGATIVE GRID": {
+  "description": "グリッド内の負の数を数えるメソッド `solve(grid)` を書いてください。",
+  "inputDescription": "グリッド `grid`（空の行もありうる）。",
+  "outputDescription": "負の値の数。"
+ },
+ "GATE // STACK MACHINE": {
+  "description": "スタックのコマンドを実行するメソッド `solve(ops)` を書いてください。\"push X\" は数 X を一番上に置き、\"pop\" は一番上を取り除きます（スタックが空なら何もしない）。スタックを下から上の順で返してください。",
+  "inputDescription": "コマンドの配列 `ops`（空の場合あり）。",
+  "outputDescription": "残った数（下から順）。"
+ },
+ "GATE // QUEUE LINE": {
+  "description": "キューのコマンドを実行するメソッド `solve(ops)` を書いてください。\"enq X\" は数 X を末尾に追加し、\"deq\" は先頭を取り除きます（キューが空なら何もしない）。キューを先頭から末尾の順で返してください。",
+  "inputDescription": "コマンドの配列 `ops`（空の場合あり）。",
+  "outputDescription": "残った数（先頭から順）。"
+ },
+ "GATE // BACKSPACE": {
+  "description": "'#' がバックスペースのキーボードで s を入力するメソッド `solve(s)` を書いてください。'#' は直前の文字があれば消します。最終的なテキストを返してください。",
+  "inputDescription": "英字と '#' からなる文字列 `s`（空の場合あり）。",
+  "outputDescription": "入力されたテキスト。"
+ },
+ "GATE // PLUS MINUS": {
+  "description": "+ と - でつながれた 0 以上の整数からなる式を計算する（空白や括弧なし）メソッド `solve(expr)` を書いてください。",
+  "inputDescription": "\"12+3-4\" のような文字列 `expr`。",
+  "outputDescription": "式の値。"
+ },
+ "GATE // HAPPY CORE": {
+  "description": "n がハッピー数なら true を返すメソッド `solve(n)` を書いてください。数を各桁の 2 乗の和で何度も置き換えると、最終的に 1 になる数です。",
+  "inputDescription": "正の整数 `n`（1 <= n <= 100000）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // POWER OF TWO": {
+  "description": "n が 2 のべき乗（1、2、4、8、...）なら true を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // COLLATZ RUN": {
+  "description": "1 になるまでの手順の数を数えるメソッド `solve(n)` を書いてください。n が偶数なら 2 で割り、奇数なら 3n + 1 に置き換えます。",
+  "inputDescription": "正の整数 `n`（1 <= n <= 10000）。",
+  "outputDescription": "手順の数。"
+ },
+ "GATE // PERFECT FORM": {
+  "description": "n が完全数なら true を返すメソッド `solve(n)` を書いてください。完全数とは、n より小さい約数の和が n に等しい数です（6 = 1 + 2 + 3 など）。",
+  "inputDescription": "正の整数 `n`（1 <= n <= 100000）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // COMMON CYCLE": {
+  "description": "a と b の最小公倍数（両方で割り切れる最小の正の数）を返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "正の整数 `a` と `b`（1 <= a, b <= 10000）。",
+  "outputDescription": "最小公倍数。"
+ },
+ "GATE // DIVISOR COUNT": {
+  "description": "n の正の約数の個数を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "正の整数 `n`（1 <= n <= 1000000）。",
+  "outputDescription": "約数の個数。"
+ },
+ "GATE // BASE SHIFTER": {
+  "description": "数字 0-9 と大文字 A-F を使って、n を指定された基数で表すメソッド `solve(n, base)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 1000000）と `base`（2 <= base <= 16）。",
+  "outputDescription": "その基数で書いた数。"
+ },
+ "GATE // BIT DECODER": {
+  "description": "2 進数の文字列を 10 進数の値に変換するメソッド `solve(bits)` を書いてください。",
+  "inputDescription": "0 と 1 からなる文字列 `bits`（1 から 30 文字）。",
+  "outputDescription": "10 進数の値。"
+ },
+ "GATE // BIT COUNTER": {
+  "description": "n の 2 進表現に含まれる 1 のビット数を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 2000000000）。",
+  "outputDescription": "1 のビット数。"
+ },
+ "GATE // PASCAL ROW": {
+  "description": "パスカルの三角形の k 行目を返すメソッド `solve(k)` を書いてください。0 行目は [1]、1 行目は [1, 1]、2 行目は [1, 2, 1] です。",
+  "inputDescription": "整数 `k`（0 <= k <= 30）。",
+  "outputDescription": "k 行目の配列。"
+ },
+ "GATE // STAIR CLIMB": {
+  "description": "1 段または 2 段ずつ上るとき、n 段の階段を上る方法の数を返すメソッド `solve(n)` を書いてください。",
+  "inputDescription": "整数 `n`（0 <= n <= 40）。",
+  "outputDescription": "方法の数（0 段なら 1 通り）。"
+ },
+ "GATE // TRADE WINDOW": {
+  "description": "ある日に買って後の日に売るときの最大の利益を返す（利益が出なければ 0）メソッド `solve(prices)` を書いてください。",
+  "inputDescription": "0 以上の整数の配列 `prices`（空の場合あり）。",
+  "outputDescription": "最大の利益。"
+ },
+ "GATE // RISING RUN": {
+  "description": "隣り合う数が真に増加し続ける最長の連続部分の長さを返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "最長の増加部分の長さ（空の配列なら 0）。"
+ },
+ "GATE // PARITY SORT": {
+  "description": "まずすべての偶数、次にすべての奇数を並べるメソッド `solve(nums)` を書いてください。各グループ内では元の順序を保ちます。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "並べ替えた配列。"
+ },
+ "GATE // KTH SIGNAL": {
+  "description": "k 番目に大きい数を返す（k = 1 が最大）メソッド `solve(nums, k)` を書いてください。等しい数は別々に数えます。",
+  "inputDescription": "配列 `nums` と整数 `k`（1 <= k <= 長さ）。",
+  "outputDescription": "k 番目に大きい値。"
+ },
+ "GATE // BALANCE POINT": {
+  "description": "左側の数の和と右側の数の和が等しくなる最初のインデックスを返す（なければ -1）メソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "インデックスまたは -1。"
+ },
+ "GATE // PANGRAM SCAN": {
+  "description": "s に英語のアルファベットの全文字が（大文字小文字を問わず）少なくとも 1 回ずつ含まれていれば true を返すメソッド `solve(s)` を書いてください。",
+  "inputDescription": "文字列 `s`（空の場合あり）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // ARMSTRONG CORE": {
+  "description": "n が各桁を桁数乗した和に等しければ true を返すメソッド `solve(n)` を書いてください。例: 153 = 1^3 + 5^3 + 3^3。",
+  "inputDescription": "0 以上の整数 `n`（0 <= n <= 100000000）。",
+  "outputDescription": "Boolean の true または false。"
+ },
+ "GATE // SPIRAL READ": {
+  "description": "グリッドのすべての数を渦巻き順で返すメソッド `solve(grid)` を書いてください。上の行に沿って進み、右端を下り、下の行を戻り、左端を上り、これを内側へ繰り返します。",
+  "inputDescription": "少なくとも 1 行 1 列ある長方形のグリッド `grid`。",
+  "outputDescription": "渦巻き順の数。"
+ },
+ "GATE // ROTOR TURN": {
+  "description": "正方形のグリッドを時計回りに 90 度回転して返すメソッド `solve(grid)` を書いてください。",
+  "inputDescription": "正方形のグリッド `grid`（1 <= サイズ <= 50）。",
+  "outputDescription": "回転したグリッド。"
+ },
+ "GATE // ISLAND RADAR": {
+  "description": "島の数を数えるメソッド `solve(grid)` を書いてください。島とは上下左右につながった 1 のまとまりです。0 は水です。",
+  "inputDescription": "0 と 1 からなる長方形のグリッド `grid`（50 x 50 まで）。",
+  "outputDescription": "島の数。"
+ },
+ "GATE // SHARED PREFIX": {
+  "description": "すべての単語に共通する最長の接頭辞を返す（なければ空文字列）メソッド `solve(words)` を書いてください。",
+  "inputDescription": "文字列の配列 `words`（少なくとも 1 単語）。",
+  "outputDescription": "共通の接頭辞。"
+ },
+ "GATE // MIRROR CORE": {
+  "description": "s の部分文字列のうち、逆から読んでも同じになる最長のものを返すメソッド `solve(s)` を書いてください。同じ長さのものが複数あれば、最も早く始まるものを返してください。",
+  "inputDescription": "英小文字からなる文字列 `s`（長さ 1000 まで、空の場合あり）。",
+  "outputDescription": "最長の回文部分文字列。"
+ },
+ "GATE // EDIT DISTANCE": {
+  "description": "a を b に変える 1 文字の挿入・削除・置換の最小回数を返すメソッド `solve(a, b)` を書いてください。",
+  "inputDescription": "2 つの文字列 `a` と `b`（長さ 500 まで、空の場合あり）。",
+  "outputDescription": "編集距離。"
+ },
+ "GATE // COMMON THREAD": {
+  "description": "最長共通部分列の長さを返すメソッド `solve(a, b)` を書いてください。両方の文字列に同じ順序で現れる文字のことで、隣り合っている必要はありません。",
+  "inputDescription": "2 つの文字列 `a` と `b`（長さ 1000 まで、空の場合あり）。",
+  "outputDescription": "最長共通部分列の長さ。"
+ },
+ "GATE // COIN VAULT": {
+  "description": "金額 amount を作るのに必要な硬貨の最小枚数を返す（不可能なら -1）メソッド `solve(coins, amount)` を書いてください。各硬貨は何回でも使えます。",
+  "inputDescription": "正の額面の配列 `coins` と整数 `amount`（0 <= amount <= 10000）。",
+  "outputDescription": "最小枚数または -1。"
+ },
+ "GATE // VAULT RAID": {
+  "description": "隣り合う 2 つの数を取らずに、配列から取れる最大の合計を返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "0 以上の整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "可能な最大の合計。"
+ },
+ "GATE // RANGE FUSION": {
+  "description": "重なる区間 [start, end]（接しているものも含む）を結合し、開始位置の順に並べて返すメソッド `solve(ranges)` を書いてください。",
+  "inputDescription": "区間の配列 `ranges`、各区間は [start, end]（start <= end、少なくとも 1 つ）。",
+  "outputDescription": "結合した区間。"
+ },
+ "GATE // TOP SIGNALS": {
+  "description": "出現回数が多い順に k 個の数を返すメソッド `solve(nums, k)` を書いてください。回数が同じ数は小さい順に並べます。",
+  "inputDescription": "配列 `nums` と整数 `k`（1 <= k <= 異なる値の数）。",
+  "outputDescription": "k 個の数の配列。"
+ },
+ "GATE // NEXT ORDER": {
+  "description": "辞書順で次の並びを返すメソッド `solve(nums)` を書いてください。nums がすでに最後の並びなら、最初の並び（昇順）を返してください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり）。",
+  "outputDescription": "次の並び。"
+ },
+ "GATE // CHEAP ROUTE": {
+  "description": "右か下にだけ移動して、左上のセルから右下のセルまで行く経路の最小の合計を返すメソッド `solve(grid)` を書いてください。",
+  "inputDescription": "0 以上の整数からなる長方形のグリッド `grid`（少なくとも 1 セル）。",
+  "outputDescription": "経路の最小の合計。"
+ },
+ "GATE // BLOCKED PATHS": {
+  "description": "右か下にだけ移動して、左上のセルから右下のセルまで行く経路の数を数えるメソッド `solve(grid)` を書いてください。1 のセルは壁、0 は通れます。",
+  "inputDescription": "0 と 1 からなる長方形のグリッド `grid`（15 x 15 まで）。",
+  "outputDescription": "経路の数。"
+ },
+ "GATE // SIGNAL DECODE": {
+  "description": "文字は数字で符号化されます: A = 1、B = 2、...、Z = 26。数字の文字列 s を文字に復号する方法の数を返すメソッド `solve(s)` を書いてください。",
+  "inputDescription": "数字からなる空でない文字列 `s`（長さ 30 まで）。",
+  "outputDescription": "復号の方法の数（なければ 0）。"
+ },
+ "GATE // STACK CALCULATOR": {
+  "description": "逆ポーランド記法の式を計算するメソッド `solve(tokens)` を書いてください。数はスタックに積まれ、+、-、*、/ は最後の 2 つの値を使います。割り算は 0 方向に切り捨てます。",
+  "inputDescription": "正しい式を表す文字列の配列 `tokens`。",
+  "outputDescription": "式の値。"
+ },
+ "GATE // WARM FRONT": {
+  "description": "各日について、より暖かい日まで何日待つかを返す（来なければ 0）メソッド `solve(temps)` を書いてください。",
+  "inputDescription": "日ごとの気温の配列 `temps`（空の場合あり）。",
+  "outputDescription": "待ち日数の配列。"
+ },
+ "GATE // CHAIN LENGTH": {
+  "description": "配列のどこかに任意の順序で含まれる連続した整数（4、5、6、7 など）の最長の長さを返すメソッド `solve(nums)` を書いてください。",
+  "inputDescription": "整数の配列 `nums`（空の場合あり、重複あり）。",
+  "outputDescription": "最長の連なりの長さ。"
+ },
+ "GATE // WORD SPLITTER": {
+  "description": "s を単語リストにある部分だけに分割できれば true を返すメソッド `solve(s, words)` を書いてください。単語は何度使ってもかまいません。",
+  "inputDescription": "文字列 `s` と空でない文字列の配列 `words`。",
+  "outputDescription": "Boolean の true または false。"
  }
 }

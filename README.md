@@ -71,7 +71,7 @@ You need **Java 21**, **Node.js 20+** and **PostgreSQL 16+** (on macOS the easie
    cd backend
    ADMIN_USERNAMES=admin ./mvnw spring-boot:run      # Windows: set ADMIN_USERNAMES=admin && mvnw spring-boot:run
    ```
-   Check: http://localhost:8080/api/health answers `{"status":"ok"}`. Tables and the 42 built-in challenges are created automatically.
+   Check: http://localhost:8080/api/health answers `{"status":"ok"}`. Tables and the 150 built-in challenges are created automatically.
 3. In a second terminal start the frontend:
    ```bash
    cd frontend
@@ -107,7 +107,7 @@ All secrets live in environment variables (never in the code). Copy `.env.exampl
 cd backend && ./mvnw test        # 54 tests; needs the local database "pixelcode_test"
 cd frontend && npm run typecheck # TypeScript check of the whole frontend
 ```
-The backend tests cover the code sandbox, all 42 catalog challenges (each reference solution must pass), map geometry, the bot's pathfinding, store purchases under concurrency, the payment flow, lessons, access rules for replays and profiles, the tournament calendar and the translations.
+The backend tests cover the code sandbox, all 150 catalog challenges (each reference solution must pass), map geometry, the bot's pathfinding, store purchases under concurrency, the payment flow, lessons, access rules for replays and profiles, the tournament calendar and the translations.
 
 ## Project documents
 
@@ -129,4 +129,4 @@ The backend tests cover the code sandbox, all 42 catalog challenges (each refere
 
 **Freeze date: Friday, 4 December 2026, 23:59 (Almaty time)** (moved from Monday, 23 November). From then on only bug fixes for issues already logged in GitHub Issues are merged; each fix needs a pull request, a review by another member and a retest on staging before it goes to production. Release notes: [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md).
 
-**Releases:** `v0.9-beta` (24 November 2026, the frozen version), `v0.9.1-beta` (24 November 2026, an exception after the freeze: solid floors, rebuilt maps and the new arena look; retested on staging and production), `v0.9.2-beta` (24 November 2026: screens fit the window, sounds, door animation, first-practice tutorial, rival mini-map) `v0.9.3-beta` (24 November 2026: fix I-05, a door reachable from the start), `v0.9.4-beta` (25 November 2026: soft e-mail confirmation, hair no longer cut off in lifted poses) and `v0.9.5-beta` (2 December 2026: game feel — variable jump, teleport respawn, ceiling impact, parallax and lights, race music, new icicles; fix: respawn loop under icicles). See the release notes.
+**Releases:** `v0.9-beta` (24 November 2026, the frozen version), `v0.9.1-beta` (24 November 2026, an exception after the freeze: solid floors, rebuilt maps and the new arena look; retested on staging and production), `v0.9.2-beta` (24 November 2026: screens fit the window, sounds, door animation, first-practice tutorial, rival mini-map) `v0.9.3-beta` (24 November 2026: fix I-05, a door reachable from the start), `v0.9.4-beta` (25 November 2026: soft e-mail confirmation, hair no longer cut off in lifted poses), `v0.9.5-beta` (2 December 2026: game feel — variable jump, teleport respawn, ceiling impact, parallax and lights, race music, new icicles; fix: respawn loop under icicles) and `v0.9.6-beta` (2 December 2026: 108 new challenges, 150 in total, translated into all 14 languages; recently met challenges are not repeated). See the release notes.
