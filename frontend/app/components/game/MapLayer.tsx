@@ -135,6 +135,42 @@ function Track({ p, mirror }: { p: PlatformDef; mirror: boolean }) {
   );
 }
 
+/** Frost crust with small stalactites on the ceiling an icicle drops from, so it never hangs in mid-air. */
+function IceAnchor({ map, h, mirror }: { map: MapDef; h: HazardDef; mirror: boolean }) {
+  const top = h.y + (h.h ?? DEFAULT_HAZARD_H.icicle);
+  let ceil = Infinity;
+  for (const p of map.platforms) {
+    if (!isSolidBlock(p) || p.x > h.x + h.w || p.x + p.w < h.x) continue;
+    const b = blockBottom(p);
+    if (b >= top - 0.5 && b < ceil) ceil = b;
+  }
+  if (!Number.isFinite(ceil)) return null;
+  const w = h.w + 3;
+  const x = h.x - 1.5;
+  const gap = Math.max(0, ceil - top);
+  return (
+    <div
+      className="absolute pointer-events-none"
+      style={{ left: `${mirror ? 100 - x - w : x}%`, bottom: `${ceil - gap - 0.6}%`, width: `${w}%`, height: `${gap + 0.6}%`, filter: "drop-shadow(0 0 3px rgba(125,211,252,0.45))" }}
+    >
+      <svg className="absolute inset-0 w-full h-full" viewBox="0 0 30 20" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id={`frost-${h.x}-${h.y}`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f0f9ff" stopOpacity="0.95" />
+            <stop offset="1" stopColor="#7dd3fc" stopOpacity="0.35" />
+          </linearGradient>
+        </defs>
+        {/* crust stuck to the underside, thinning into a few short stalactites and a frozen trail */}
+        <path
+          d="M0 0 H30 V2.4 Q27 3.6 25.5 2.6 L24 7 L22.6 2.8 Q20 4 18.5 3 L16.8 20 L15 3 Q12 4.2 10.5 3 L9 9 L7.6 3 Q5 4 3.5 2.8 L2.2 5 L1 2.6 Q0.4 2.8 0 2.4 Z"
+          fill={`url(#frost-${h.x}-${h.y})`}
+        />
+        <path d="M0 0 H30 V1 H0 Z" fill="#ffffff" opacity="0.7" />
+      </svg>
+    </div>
+  );
+}
+
 function HazardView({ h, i, mirror }: { h: HazardDef; i: number; mirror: boolean }) {
   const mx = (x: number, w = 0) => (mirror ? 100 - x - w : x);
   const kind = h.kind ?? "spikes";
@@ -167,12 +203,40 @@ function HazardView({ h, i, mirror }: { h: HazardDef; i: number; mirror: boolean
     );
   }
   if (kind === "icicle") {
+    // a hanging cluster of ice: frosted cap, one long spike and two short ones, lit from the left,
+    // with a glint sliding down and a drop of melt water falling from the tip
+    const gid = `ice-${mirror ? "m" : "n"}-${i}`;
     return (
-      <div data-haz={dyn} className="absolute pointer-events-none flex items-start justify-center" style={base}>
-        <div
-          className="w-full h-full bg-gradient-to-b from-white to-sky-300 shadow-[0_0_8px_rgba(186,230,253,0.9)]"
-          style={{ clipPath: "polygon(0% 0%, 100% 0%, 50% 100%)" }}
-        />
+      <div data-haz={dyn} className="absolute pointer-events-none" style={{ ...base, filter: "drop-shadow(0 0 3px rgba(125,211,252,0.55))" }}>
+        <svg className="absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 20 40" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id={`${gid}-body`} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#e0f2fe" stopOpacity="0.95" />
+              <stop offset="0.45" stopColor="#7dd3fc" stopOpacity="0.8" />
+              <stop offset="1" stopColor="#0284c7" stopOpacity="0.55" />
+            </linearGradient>
+            <linearGradient id={`${gid}-shade`} x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stopColor="#ffffff" stopOpacity="0.5" />
+              <stop offset="0.45" stopColor="#ffffff" stopOpacity="0" />
+              <stop offset="1" stopColor="#0c4a6e" stopOpacity="0.45" />
+            </linearGradient>
+          </defs>
+          {/* side spikes (behind) */}
+          <polygon points="1,3 7,3 3.6,19" fill={`url(#${gid}-body)`} opacity="0.85" />
+          <polygon points="13,3 19.5,3 16.8,25" fill={`url(#${gid}-body)`} opacity="0.85" />
+          <polygon points="1,3 7,3 3.6,19" fill={`url(#${gid}-shade)`} />
+          <polygon points="13,3 19.5,3 16.8,25" fill={`url(#${gid}-shade)`} />
+          {/* main spike */}
+          <polygon points="4.5,3 15.5,3 10.4,40" fill={`url(#${gid}-body)`} />
+          <polygon points="4.5,3 15.5,3 10.4,40" fill={`url(#${gid}-shade)`} />
+          <polyline points="7,5 9.9,33" stroke="#ffffff" strokeOpacity="0.85" strokeWidth="0.7" fill="none" />
+          <polyline points="12.6,6 11,27" stroke="#ffffff" strokeOpacity="0.25" strokeWidth="0.5" fill="none" />
+          {/* frosted cap where it grows from the ceiling */}
+          <path d="M0 0 H20 V3 Q18 5.2 15.5 3.6 Q13 6 10 4.2 Q7 6.2 4.5 3.8 Q2 5.4 0 3.2 Z" fill="#f0f9ff" />
+          <path d="M0 0 H20 V1.2 H0 Z" fill="#bae6fd" opacity="0.6" />
+        </svg>
+        <div className="pc-ice-glint absolute left-[38%] top-[8%] w-[2px] h-[18%] bg-white rounded-full" />
+        <div className="pc-ice-drip absolute left-1/2 top-full w-[2px] h-[3px] -ml-px bg-sky-200 rounded-full" />
       </div>
     );
   }
@@ -252,6 +316,21 @@ export function MapLayer({
         const src = isUnlocked ? "/doors/door-open.png" : isActive ? "/doors/door-active.png" : "/doors/door-locked.png";
         return (
           <div key={cp.num} className="pointer-events-none">
+            {/* the door lights the wall and floor around it: red while sealed, amber with a task open, cyan once open */}
+            <div
+              className="absolute transition-[background] duration-700"
+              style={{
+                left: `${mx(cp.x + DOOR_W / 2)}%`,
+                bottom: `${cp.y - 1}%`,
+                width: "22%",
+                height: "16%",
+                transform: "translateX(-50%)",
+                background: `radial-gradient(ellipse 50% 70% at 50% 100%, ${
+                  isUnlocked ? "rgba(1,228,255,0.2)" : isActive ? "rgba(250,204,21,0.2)" : "rgba(255,42,133,0.16)"
+                }, transparent 70%)`,
+                mixBlendMode: "screen",
+              }}
+            />
             <img
               src={src}
               alt=""
@@ -328,6 +407,9 @@ export function MapLayer({
         );
       })}
 
+      {map.hazards.map((h, i) =>
+        h.kind === "icicle" ? <IceAnchor key={`ia${map.id}-${i}`} map={map} h={h} mirror={mirror} /> : null,
+      )}
       {map.hazards.map((h, i) => (
         <HazardView key={`${map.id}-${i}`} h={h} i={i} mirror={mirror} />
       ))}

@@ -1,4 +1,5 @@
-import { before, feel, newFeel, spriteTransform } from "~/game/feel";
+import { raceTension, useTension } from "~/lib/tension";
+import { before, doorHitStop, feel, newFeel, spriteTransform, stage, teleportBack } from "~/game/feel";
 // app/routes/game.tsx
 // Real-time duel: physics run in the browser, but doors, timers, finish and rating are decided by the server.
 import { useServerLabel } from "~/lib/serverRegion";
@@ -43,7 +44,6 @@ import {
   createPlayer,
   doorRespawn,
   floorOf,
-  respawn,
   stepPlayer,
   type CrumbleState,
 } from "~/game/physics";
@@ -166,6 +166,7 @@ function GameScreen() {
   const [nearCheckpoint, setNearCheckpoint] = useState<number | null>(null);
 
   const gameOver = result !== null;
+  useTension(raceTension(unlockedCps.length, opponentUnlockedCps.length, DOORS, gameOver));
   const myId = me?.id ?? -1;
 
   // Refs so the 60fps loop and the event handlers always see the latest values
@@ -249,6 +250,7 @@ function GameScreen() {
     c.me.add(cpNum);
     if (!c.loaded) return;
     const at = doorCenter(cpNum);
+    doorHitStop(myArenaRef.current, playerState.current);
     if (at) {
       doorOpenFx(myArenaRef.current, at.x, at.y - 5, "#01E4FF");
       burst(myArenaRef.current, at.x, at.y, { color: "#01E4FF", count: 14, spread: 70 });
@@ -473,14 +475,12 @@ function GameScreen() {
   };
 
   const triggerRespawn = () => {
-    const p = playerState.current;
-    burst(myArenaRef.current, p.x + CHAR_W / 2, p.y + 4, { color: "#FE2C96", count: 22, spread: 60 });
     shake(arenaWrapRef.current, 10);
     sfx.hazard();
     navigator.vibrate?.(60);
     setHazardHit(true);
     setTimeout(() => setHazardHit(false), 400);
-    respawn(playerState.current);
+    teleportBack(myArenaRef.current, playerSpriteRef.current, playerState.current);
   };
 
   // US-16: ask the server for the challenge; this also starts the door timer
@@ -628,6 +628,7 @@ function GameScreen() {
         if (res.atExit) void reachExit();
 
         animateMap(myArenaRef.current, map, t, false, crumbleRef.current);
+        stage(myArenaRef.current, p);
         animateMap(oppArenaRef.current, map, t, true, null);
 
         if (playerDomRef.current) {

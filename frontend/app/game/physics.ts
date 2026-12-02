@@ -30,6 +30,12 @@ export const SIDE_INSET = 1.2;
  * slid sideways past it instead of being stopped, so jumping up through a gap never snags on its rim.
  */
 export const CORNER_NUDGE = 2.2;
+/** Letting go of jump while still rising caps the upward speed: tap = short hop (~4.5), hold = full jump. */
+export const JUMP_CUT_VY = 0.58;
+/** A jump pressed this many frames before landing still happens on landing. */
+export const JUMP_BUFFER = 7;
+/** Frames the player is frozen while being teleported back after a hazard. */
+export const RESPAWN_FREEZE = 27;
 export const DOOR_W = 6.5;
 export const DOOR_H = 10;
 export const BARRIER_H = 18; // taller than a jump, so a locked door cannot be hopped over
@@ -52,6 +58,12 @@ export interface PlayerState {
   surface: PlatformDef | null;
   bounced: number; // frames since the last bounce-pad launch (for a tiny squash effect)
   bumped: number; // frames since the head last hit a ceiling (cosmetic squash)
+  landed: number; // frames since a hard landing (cosmetic squash)
+  landPow: number; // 0..1 how hard that landing was
+  jumpHeld: boolean; // a player jump is rising and the key is still down (variable jump height)
+  jumpPrev: boolean; // jump key state last frame (to see a fresh press)
+  jumpBuf: number; // frames left in which a fresh press still counts (jump buffering)
+  frozen: number; // frames of no control left (respawn teleport, door hit-stop)
 }
 
 export function createPlayer(map: MapDef): PlayerState {
@@ -69,6 +81,12 @@ export function createPlayer(map: MapDef): PlayerState {
     surface: null,
     bounced: 99,
     bumped: 99,
+    landed: 99,
+    landPow: 0,
+    jumpHeld: false,
+    jumpPrev: false,
+    jumpBuf: 0,
+    frozen: 0,
   };
 }
 
@@ -121,6 +139,14 @@ export function stepPlayer(
 ): StepResult {
   const plats = map.platforms;
 
+  // 0. Frozen (being teleported back, or a door hit-stop): nothing moves, nothing hits
+  if (p.frozen > 0) {
+    p.frozen = Math.max(0, p.frozen - dt);
+    p.jumpPrev = input.jump;
+    p.vx = 0;
+    return { hitHazard: false, bumpedHead: false, bumpSpeed: 0, bumpBlock: -1, nudged: 0, nearDoor: null, atExit: false };
+  }
+
   // 1. Carried by the platform we stood on (moving blocks, lifts) and pushed by belts
   if (p.riding >= 0 && p.isGrounded) {
     const rp = plats[p.riding];
@@ -144,11 +170,23 @@ export function stepPlayer(
     p.vx += accel * dt;
     p.facingLeft = false;
   }
-  if (input.jump && (p.isGrounded || p.coyote > 0)) {
+  const fresh = input.jump && !p.jumpPrev;
+  p.jumpPrev = input.jump;
+  if (fresh) p.jumpBuf = JUMP_BUFFER;
+  else p.jumpBuf = Math.max(0, p.jumpBuf - dt);
+  if ((input.jump || p.jumpBuf > 0) && (p.isGrounded || p.coyote > 0)) {
     p.vy = JUMP_FORCE;
     p.isGrounded = false;
     p.coyote = 0;
+    p.jumpBuf = 0;
+    p.jumpHeld = true;
   }
+  // variable height: released while still rising -> cut the jump short (once)
+  if (p.jumpHeld && !input.jump) {
+    if (p.vy > JUMP_CUT_VY) p.vy = JUMP_CUT_VY;
+    p.jumpHeld = false;
+  }
+  if (p.vy <= 0) p.jumpHeld = false;
 
   p.vx *= Math.pow(onIce ? ICE_FRICTION : FRICTION, dt);
   if (onIce) p.vx = Math.max(-ICE_MAX_SPEED, Math.min(ICE_MAX_SPEED, p.vx));
@@ -239,6 +277,8 @@ export function stepPlayer(
   }
 
   // 4b. Land on the top edge of any platform when falling (lifts, blinking and crumbling ones stay one-way)
+  const wasGrounded = p.isGrounded;
+  const fallSpeed = -p.vy;
   p.isGrounded = false;
   p.riding = -1;
   let standingOn: PlatformDef | null = null;
@@ -264,6 +304,11 @@ export function stepPlayer(
     p.vy = 0;
     p.isGrounded = true;
   }
+  p.landed += dt;
+  if (p.isGrounded && !wasGrounded && fallSpeed > 0.45) {
+    p.landed = 0;
+    p.landPow = Math.min(1, (fallSpeed - 0.45) / 1.2);
+  }
   if (p.y > 92) {
     p.y = 92;
     p.vy = Math.min(p.vy, 0);
@@ -277,6 +322,7 @@ export function stepPlayer(
     p.isGrounded = false;
     p.riding = -1;
     p.bounced = 0;
+    p.jumpHeld = false; // a bounce-pad launch is never cut short
     standingOn = null;
   }
   if (standingOn?.kind === "crumble") {
@@ -399,6 +445,9 @@ export function respawn(p: PlayerState) {
   p.vy = 0;
   p.riding = -1;
   p.isGrounded = false;
+  p.jumpHeld = false;
+  p.jumpBuf = 0;
+  p.frozen = RESPAWN_FREEZE;
 }
 
 export const floorOf = (map: MapDef, y: number) => map.floors.filter((f) => f <= y + 0.5).length || 1;

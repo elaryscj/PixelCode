@@ -70,6 +70,11 @@ function socialScale(kind: SocialSound, rival: boolean): number {
   return getSocialVolume(kind);
 }
 
+/** The shared AudioContext (created on first use), for other synthesized audio such as lib/tension.ts. */
+export function audioContext(): AudioContext | null {
+  return audio()?.ac ?? null;
+}
+
 function audio(): { ac: AudioContext; out: GainNode } | null {
   if (typeof window === "undefined") return null;
   if (!ctx) {
@@ -177,6 +182,12 @@ export const sfx = {
     tone(820 * d, 0.16 + s * 0.12, { type: "triangle", vol: 0.05 + s * 0.06 });
     tone(1347 * d, 0.11 + s * 0.08, { type: "triangle", vol: 0.035 + s * 0.045 });
     tone(2213 * d, 0.07, { type: "sine", vol: 0.025 + s * 0.03 });
+  },
+  /** teleported back to the last safe spot: a shimmering upward sweep */
+  teleport() {
+    tone(300, 0.32, { type: "triangle", to: 1400, vol: 0.14, at: 0.1 });
+    tone(450, 0.3, { type: "sine", to: 2100, vol: 0.08, at: 0.14 });
+    [1568, 2093, 2637].forEach((f, i) => tone(f, 0.08, { at: 0.3 + i * 0.05, type: "sine", vol: 0.06 }));
   },
   /** a door sliding open: hiss of steam + clank */
   doorHiss() {

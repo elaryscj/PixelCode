@@ -328,3 +328,138 @@ export function ceilingImpact(arena: HTMLElement | null, x: number, y: number, s
   );
   if (s > 0.55) shake(arena, 2 + s * 3);
 }
+
+/**
+ * The sprite bursts into its own pixels: every few canvas pixels become a square that flies out and
+ * falls. `hit` tints the first moment hot pink (a hazard), otherwise it is a calm dissolve (manual R).
+ */
+export function shatter(arena: HTMLElement | null, sprite: HTMLElement | null, facingLeft: boolean, hit = true) {
+  if (!arena || !sprite || reduced()) return;
+  const canvas = sprite.querySelector("canvas");
+  const ctx = canvas?.getContext("2d");
+  if (!canvas || !ctx) return;
+  const a = arena.getBoundingClientRect();
+  const c = canvas.getBoundingClientRect();
+  if (!a.width || !c.width) return;
+  const cw = canvas.width;
+  const ch = canvas.height;
+  const data = ctx.getImageData(0, 0, cw, ch).data;
+  const step = 2;
+  const sx = c.width / cw;
+  const sy = c.height / ch;
+  const cx = c.left + c.width / 2;
+  const cy = c.top + c.height / 2;
+  for (let y = 0; y < ch; y += step) {
+    for (let x = 0; x < cw; x += step) {
+      const i = (y * cw + x) * 4;
+      if (data[i + 3] < 120) continue;
+      const color = `rgb(${data[i]},${data[i + 1]},${data[i + 2]})`;
+      const vx = facingLeft ? cw - step - x : x;
+      const left = c.left + vx * sx - a.left;
+      const top = c.top + y * sy - a.top;
+      const el = document.createElement("div");
+      Object.assign(el.style, {
+        position: "absolute",
+        left: `${left}px`,
+        top: `${top}px`,
+        width: `${sx * step}px`,
+        height: `${sy * step}px`,
+        background: color,
+        zIndex: "24",
+        pointerEvents: "none",
+      });
+      arena.appendChild(el);
+      const dx = left + a.left - cx + sx;
+      const dy = top + a.top - cy + sy;
+      const len = Math.hypot(dx, dy) || 1;
+      const force = (hit ? 26 : 12) + Math.random() * (hit ? 40 : 18);
+      const ox = (dx / len) * force + (Math.random() - 0.5) * 12;
+      const oy = (dy / len) * force - (hit ? 14 : 4) - Math.random() * 10;
+      el.animate(
+        [
+          { transform: "translate(0,0) scale(1)", opacity: 1, filter: hit ? "brightness(2.2) saturate(0.3)" : "brightness(1.4)" },
+          { transform: `translate(${ox * 0.7}px, ${oy * 0.7}px) scale(0.9)`, opacity: 1, filter: "brightness(1.2)", offset: 0.35 },
+          { transform: `translate(${ox}px, ${oy + 45 + Math.random() * 30}px) scale(0.3)`, opacity: 0, filter: "brightness(1)" },
+        ],
+        { duration: 520 + Math.random() * 260, easing: "cubic-bezier(.2,.6,.6,1)" },
+      ).onfinish = () => el.remove();
+    }
+  }
+  if (hit) flash(arena, "rgba(254,44,150,0.18)");
+}
+
+/**
+ * Teleport beam at a respawn point (x = the feet centre, y = the floor; arena percentages): a column of
+ * light drops in, a ring flashes at the floor, and the sprite is rebuilt from the feet up inside it.
+ */
+export function teleportIn(arena: HTMLElement | null, sprite: HTMLElement | null, x: number, y: number) {
+  if (!arena) return;
+  if (reduced()) return;
+  const beam = document.createElement("div");
+  Object.assign(beam.style, {
+    position: "absolute",
+    left: `${x}%`,
+    bottom: `${y}%`,
+    width: "7%",
+    height: `${100 - y}%`,
+    transform: "translateX(-50%)",
+    transformOrigin: "50% 100%",
+    background:
+      "linear-gradient(90deg, rgba(1,228,255,0) 0%, rgba(1,228,255,0.35) 30%, rgba(255,255,255,0.9) 50%, rgba(1,228,255,0.35) 70%, rgba(1,228,255,0) 100%)",
+    maskImage: "linear-gradient(to top, #000 0%, #000 30%, transparent 100%)",
+    zIndex: "22",
+    pointerEvents: "none",
+  });
+  arena.appendChild(beam);
+  beam.animate(
+    [
+      { transform: "translateX(-50%) scale(0.15, 0)", opacity: 0 },
+      { transform: "translateX(-50%) scale(0.6, 1)", opacity: 1, offset: 0.25 },
+      { transform: "translateX(-50%) scale(1, 1)", opacity: 0.9, offset: 0.6 },
+      { transform: "translateX(-50%) scale(0, 1)", opacity: 0 },
+    ],
+    { duration: 520, delay: 120, easing: "ease-out", fill: "backwards" },
+  ).onfinish = () => beam.remove();
+  const ring = document.createElement("div");
+  Object.assign(ring.style, {
+    position: "absolute",
+    left: `${x}%`,
+    bottom: `${y}%`,
+    width: "10%",
+    height: "2.4%",
+    transform: "translate(-50%, 50%)",
+    borderRadius: "50%",
+    border: "2px solid #9ff3ff",
+    boxShadow: "0 0 12px #01E4FF, inset 0 0 8px #01E4FF",
+    zIndex: "22",
+    pointerEvents: "none",
+  });
+  arena.appendChild(ring);
+  ring.animate(
+    [
+      { transform: "translate(-50%, 50%) scale(0.2)", opacity: 0 },
+      { transform: "translate(-50%, 50%) scale(1)", opacity: 1, offset: 0.4 },
+      { transform: "translate(-50%, 50%) scale(1.6)", opacity: 0 },
+    ],
+    { duration: 480, delay: 260, easing: "ease-out", fill: "backwards" },
+  ).onfinish = () => ring.remove();
+  // the figure is rebuilt from the feet up, glowing white, then settles to its colours
+  sprite?.animate(
+    [
+      { opacity: 0, clipPath: "inset(100% 0 0 0)", filter: "brightness(3) saturate(0)" },
+      { opacity: 0, clipPath: "inset(100% 0 0 0)", filter: "brightness(3) saturate(0)", offset: 0.4 },
+      { opacity: 1, clipPath: "inset(0 0 0 0)", filter: "brightness(2.2) saturate(0.4)", offset: 0.8 },
+      { opacity: 1, clipPath: "inset(0 0 0 0)", filter: "brightness(1) saturate(1)" },
+    ],
+    { duration: 460, easing: "linear" },
+  );
+}
+
+/** Quick zoom punch of a whole arena (door opened). */
+export function punch(el: HTMLElement | null) {
+  if (!el || reduced()) return;
+  el.animate(
+    [{ transform: "scale(1)" }, { transform: "scale(1.022)", offset: 0.3 }, { transform: "scale(1)" }],
+    { duration: 220, easing: "cubic-bezier(.2,.9,.3,1)" },
+  );
+}
