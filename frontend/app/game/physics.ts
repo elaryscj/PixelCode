@@ -362,7 +362,8 @@ export function stepPlayer(
       const reach = h.move?.axis === "x" ? h.move.range : 0;
       const hy = h.y;
       const top = hy + (h.h ?? DEFAULT_HAZARD_H[h.kind ?? "spikes"]) + (h.move?.axis === "y" ? h.move.range : 0);
-      const sameLevel = p.y >= hy - 1 && p.y <= top + 1;
+      // on its level, or hanging / dropping over this floor (icicles): never respawn under it
+      const sameLevel = (p.y >= hy - 1 && p.y <= top + 1) || Math.abs(hazardFloor(map, h) - p.y) < 1;
       return sameLevel && p.x + CHAR_W > h.x - 5 && p.x < h.x + h.w + reach + 5;
     });
     if (!nearDanger) {

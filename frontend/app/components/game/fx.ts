@@ -400,13 +400,13 @@ export function teleportIn(arena: HTMLElement | null, sprite: HTMLElement | null
     position: "absolute",
     left: `${x}%`,
     bottom: `${y}%`,
-    width: "7%",
-    height: `${100 - y}%`,
+    width: "5%",
+    height: `${Math.min(26, 100 - y)}%`,
     transform: "translateX(-50%)",
     transformOrigin: "50% 100%",
     background:
       "linear-gradient(90deg, rgba(1,228,255,0) 0%, rgba(1,228,255,0.35) 30%, rgba(255,255,255,0.9) 50%, rgba(1,228,255,0.35) 70%, rgba(1,228,255,0) 100%)",
-    maskImage: "linear-gradient(to top, #000 0%, #000 30%, transparent 100%)",
+    maskImage: "linear-gradient(to top, #000 0%, #000 45%, transparent 100%)",
     zIndex: "22",
     pointerEvents: "none",
   });
