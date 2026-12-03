@@ -114,6 +114,7 @@ The backend tests cover the code sandbox, all 150 catalog challenges (each refer
 - [docs/SRS.md](docs/SRS.md): requirements with the status of every user story.
 - [docs/DEPLOY.md](docs/DEPLOY.md): deployment to Render + Neon, backups and restore.
 - [docs/STATUS.md](docs/STATUS.md): detailed feature list and where to find each feature.
+- [docs/API.md](docs/API.md): REST and WebSocket API.
 - [docs/qa/test-cases.md](docs/qa/test-cases.md): manual test cases and results; `docs/qa/run_api_tests.py` reruns them.
 
 ## Team
