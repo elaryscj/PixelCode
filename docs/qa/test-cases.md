@@ -1,5 +1,9 @@
 # Manual test cases (Week 10)
 
+
+Rerun on production v0.9.6-beta, 2026-12-04: 29 passed / 0 failed / 6 skipped
+
+
 Every Must user story of [SRS.md](../SRS.md) has a normal case and at least one edge case. TC-01 – TC-35 are run by the script `docs/qa/run_api_tests.py` against the REST API (repeatable; Week 13 reruns it on production); TC-36 – TC-42 are checked in the browser.
 
 **Run:** 2026-11-21T13:24:31 on a local build of `redesign-mobile` (backend at `http://localhost:8092/api`, separate database `pixelcode_qa`).
