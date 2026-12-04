@@ -85,7 +85,7 @@ STOMP over WebSocket at `/ws` (production `wss://pixelcode-api.onrender.com/ws`)
 ### Practice
 | Method | Path | Who | What it does |
 | --- | --- | --- | --- |
-| GET | `/practice/challenge?difficulty=EASY` | player | a random published challenge (EASY / MEDIUM / HARD) |
+| GET | `/practice/challenge?difficulty=EASY` | player | a random published challenge (EASY / MEDIUM / HARD); optional `exclude` = ids to skip |
 | POST | `/practice/challenge/{id}/check` | player | check code against the challenge's tests (nothing is recorded) |
 
 ### Progress, social, store
@@ -198,4 +198,5 @@ The test script [`docs/qa/run_api_tests.py`](qa/run_api_tests.py) calls most of 
 
 Checked by Arman (backend), 2026-12-04, against AuthController, RoomController,
 GameController, PracticeController, ProgressController.
-Result: I checked all of them and I didn't find mistakes.I see 5 controllers and checked them.In our app don't have a mistakes on the backend
+Result: endpoints and HTTP methods in API.md match the code of these 5 controllers.
+Found: GET /practice/challenge also takes an optional `exclude` parameter
