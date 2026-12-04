@@ -199,4 +199,4 @@ The test script [`docs/qa/run_api_tests.py`](qa/run_api_tests.py) calls most of 
 Checked by Arman (backend), 2026-12-04, against AuthController, RoomController,
 GameController, PracticeController, ProgressController.
 Result: endpoints and HTTP methods in API.md match the code of these 5 controllers.
-Found: GET /practice/challenge also takes an optional `exclude` parameter
+Found: GET /practice/challenge also takes an optional `exclude` parameter (ids of challenges to skip), it was missing in API.md - added in this PR.
