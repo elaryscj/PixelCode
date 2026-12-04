@@ -192,3 +192,10 @@ POST /api/games/A020CB/doors/1/submit
 ```
 
 The test script [`docs/qa/run_api_tests.py`](qa/run_api_tests.py) calls most of these endpoints and is a runnable reference.
+
+
+## Review
+
+Checked by Arman (backend), 2026-12-04, against AuthController, RoomController,
+GameController, PracticeController, ProgressController.
+Result: I checked all of them and I didn't find mistakes.I see 5 controllers and checked them.In our app don't have a mistakes on the backend
