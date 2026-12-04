@@ -85,7 +85,7 @@ STOMP over WebSocket at `/ws` (production `wss://pixelcode-api.onrender.com/ws`)
 ### Practice
 | Method | Path | Who | What it does |
 | --- | --- | --- | --- |
-| GET | `/practice/challenge?difficulty=EASY` | player | a random published challenge (EASY / MEDIUM / HARD) |
+| GET | `/practice/challenge?difficulty=EASY` | player | a random published challenge (EASY / MEDIUM / HARD); optional `exclude` = ids to skip |
 | POST | `/practice/challenge/{id}/check` | player | check code against the challenge's tests (nothing is recorded) |
 
 ### Progress, social, store
@@ -192,3 +192,11 @@ POST /api/games/A020CB/doors/1/submit
 ```
 
 The test script [`docs/qa/run_api_tests.py`](qa/run_api_tests.py) calls most of these endpoints and is a runnable reference.
+
+
+## Review
+
+Checked by Arman (backend), 2026-12-04, against AuthController, RoomController,
+GameController, PracticeController, ProgressController.
+Result: endpoints and HTTP methods in API.md match the code of these 5 controllers.
+Found: GET /practice/challenge also takes an optional `exclude` parameter (ids of challenges to skip), it was missing in API.md - added in this PR.
