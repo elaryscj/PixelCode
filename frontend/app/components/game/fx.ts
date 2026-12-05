@@ -343,7 +343,14 @@ export function shatter(arena: HTMLElement | null, sprite: HTMLElement | null, f
   if (!a.width || !c.width) return;
   const cw = canvas.width;
   const ch = canvas.height;
-  const data = ctx.getImageData(0, 0, cw, ch).data;
+  let data: Uint8ClampedArray;
+  try {
+    // a custom skin's texture comes from the API origin, which taints the canvas: then there is nothing to read
+    data = ctx.getImageData(0, 0, cw, ch).data;
+  } catch {
+    if (hit) flash(arena, "rgba(254,44,150,0.18)");
+    return;
+  }
   const step = 2;
   const sx = c.width / cw;
   const sy = c.height / ch;

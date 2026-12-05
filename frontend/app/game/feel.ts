@@ -77,10 +77,16 @@ export function spriteTransform(p: PlayerState): string {
  * is moved back (frozen for RESPAWN_FREEZE frames by `respawn`) and a teleport beam rebuilds them there.
  */
 export function teleportBack(arena: HTMLElement | null, sprite: HTMLElement | null, p: PlayerState, hit = true) {
-  shatter(arena, sprite, p.facingLeft, hit);
+  const facingLeft = p.facingLeft;
+  // move the player first: a failing effect must never leave them stuck where they died
   respawn(p);
-  teleportIn(arena, sprite, p.x + CHAR_W / 2, p.y);
-  sfx.teleport();
+  try {
+    shatter(arena, sprite, facingLeft, hit);
+    teleportIn(arena, sprite, p.x + CHAR_W / 2, p.y);
+    sfx.teleport();
+  } catch (e) {
+    console.warn("teleport fx failed", e);
+  }
 }
 
 /** A door opening lands like a hit: the player stops for ~0.1 s and the arena punches in. */
