@@ -58,13 +58,18 @@ export default function ChallengeModal({
     return () => clearInterval(timer);
   }, [isOpen, challenge.cpNum, hideTimer]);
 
-  // Door opened by the server (solution accepted or 4 minutes passed) -> unlock and close
+  // Door opened by the server (solution accepted or 4 minutes passed) -> unlock and close.
+  // The server's DOOR_UNLOCKED event usually arrives before the submit response. The close timer must
+  // survive the re-render that the response causes, so it is cleared only on unmount, never by a dependency change
+  // (clearing it there left the modal stuck on "opening the door...").
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (closeTimer.current) clearTimeout(closeTimer.current); }, []);
   useEffect(() => {
     if (!isOpen || !serverUnlocked || doneRef.current) return;
     doneRef.current = true;
-    const id = setTimeout(() => onSuccess(challenge.cpNum), result?.passed ? 900 : 1500);
-    return () => clearTimeout(id);
-  }, [isOpen, serverUnlocked, challenge.cpNum, onSuccess, result?.passed]);
+    const cp = challenge.cpNum;
+    closeTimer.current = setTimeout(() => onSuccess(cp), 1200);
+  }, [isOpen, serverUnlocked, challenge.cpNum, onSuccess]);
 
   if (!isOpen) return null;
 
