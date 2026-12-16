@@ -5,6 +5,17 @@ A real-time 1v1 browser game where two players race down a pixel platform level 
 **Play it:** https://pixelcode-arena.onrender.com (backend: https://pixelcode-api.onrender.com/api/health)
 The free server sleeps after 15 minutes without players: the first visit can take up to a minute.
 
+**Design (Figma):** https://www.figma.com/design/w72YiJ7dyPp1Zfzmo77z5A/PixelCODE?node-id=0-1
+
+**Demo accounts** (sign in at the link above):
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Player | `demo_user` | `Demo-1b05ae16` |
+| Admin | `demo_admin` | given in the Project Document and the Moodle submission (not published here, because the repository is public and an admin can ban players and edit the store) |
+
+You can also create your own account in a few seconds. With nobody else in the queue, PLAY gives you a match against PIXEL_BOT after a few seconds.
+
 ![Main menu](docs/screenshots/menu.png)
 
 ## The problem and who it is for
@@ -115,6 +126,7 @@ The backend tests cover the code sandbox, all 150 catalog challenges (each refer
 - [docs/DEPLOY.md](docs/DEPLOY.md): deployment to Render + Neon, backups and restore.
 - [docs/STATUS.md](docs/STATUS.md): detailed feature list and where to find each feature.
 - [docs/API.md](docs/API.md): REST and WebSocket API.
+- [docs/PixelCode-Arena.postman_collection.json](docs/PixelCode-Arena.postman_collection.json): Postman collection of every REST endpoint (import it in Postman, set `password`, run `POST /auth/login` first).
 - [docs/qa/test-cases.md](docs/qa/test-cases.md): manual test cases and results; `docs/qa/run_api_tests.py` reruns them.
 
 ## Team

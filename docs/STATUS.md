@@ -69,7 +69,7 @@ The header shows where the game server really runs: the backend's SERVER_REGION 
 - Seasons: one per calendar month (UTC). At the end the top 10 with at least 3 ranked matches get 1000/700/500/200 PIXELS and a badge; every rating moves halfway back to 1500. Shown on /progress and above the leaderboard.
 
 ## Open items
-- Full end-to-end test in several browsers (NFR-08) and the 50-match load test (NFR-02/03) are not done.
+- Browser check in Edge and Firefox (NFR-08) done 2026-12-04, see [qa/browser-check.md](qa/browser-check.md). The 50-match load test (NFR-02/03) is not done.
 - E-mail verification. (Old login tokens now stop working after a password change or reset.)
 - Byte Knight skin art is a placeholder.
 
