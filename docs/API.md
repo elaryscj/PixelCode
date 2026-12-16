@@ -2,6 +2,8 @@
 
 Base URL: production `https://pixelcode-api.onrender.com/api`, local `http://localhost:8080/api`. All paths below are relative to it.
 
+**Postman:** import [PixelCode-Arena.postman_collection.json](PixelCode-Arena.postman_collection.json) (all endpoints below, grouped like this page). `POST /auth/login` saves the token for the other requests.
+
 ## Conventions
 
 - **Format:** JSON in and out (`Content-Type: application/json`), except the payment callback (form in, XML out) and skin images (PNG).

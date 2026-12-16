@@ -1,0 +1,3218 @@
+{
+  "info": {
+    "name": "PixelCode Arena API",
+    "description": "Generated from docs/API.md. Run 'POST /auth/login' first: it stores the token used by all other requests. Base URL defaults to production.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://pixelcode-api.onrender.com/api"
+    },
+    {
+      "key": "username",
+      "value": "demo_user"
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "lessonToken",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health and public data",
+      "item": [
+        {
+          "name": "GET /health",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health"
+              ]
+            },
+            "description": "Who: guest. `{\"status\":\"ok\",\"region\":\"frankfurt\"}`; used by the uptime monitor",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /health/deep",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health/deep",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health",
+                "deep"
+              ]
+            },
+            "description": "Who: guest. also checks the database connection",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /stats",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/stats",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "stats"
+              ]
+            },
+            "description": "Who: guest. players online, players in the queue, running matches (menu line)",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /seasons/current",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/seasons/current",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "seasons",
+                "current"
+              ]
+            },
+            "description": "Who: guest. current monthly season and its end time",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /leaderboard",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/leaderboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "leaderboard"
+              ]
+            },
+            "description": "Who: guest. top players by rating (rank, username, rating)",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /avatars/{id}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/avatars/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "avatars",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. profile picture of a user",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /cosmetics/{skinId}/texture",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/cosmetics/:skinId/texture",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "cosmetics",
+                ":skinId",
+                "texture"
+              ],
+              "variable": [
+                {
+                  "key": "skinId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. 32x16 texture of a skin (for the animation rig)",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /cosmetics/{skinId}/image",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/cosmetics/:skinId/image",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "cosmetics",
+                ":skinId",
+                "image"
+              ],
+              "variable": [
+                {
+                  "key": "skinId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. preview picture of a skin",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Account (US-01 – US-04, US-08)",
+      "item": [
+        {
+          "name": "POST /auth/register",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/auth/register",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            },
+            "description": "Who: guest. create an account (`username` 2-16, `email`, `password` 8-72); returns the token",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{username}}\",\n  \"email\": \"you@example.com\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const t = pm.response.json().token;",
+                  "if (t) pm.collectionVariables.set('token', t);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "POST /auth/login",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "Who: guest. sign in; wrong username or password give the same 401 message",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"{{username}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const t = pm.response.json().token;",
+                  "if (t) pm.collectionVariables.set('token', t);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "POST /auth/forgot",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/auth/forgot",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "forgot"
+              ]
+            },
+            "description": "Who: guest. request a password reset link; same answer whether the e-mail exists or not",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /auth/reset",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/auth/reset",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "reset"
+              ]
+            },
+            "description": "Who: guest. set a new password with the token from the e-mail",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /auth/me",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
+            "description": "Who: player. the signed-in user (rating, PIXELS, skin, admin / teacher flags)",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /profile/{id}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). profile data",
+            "header": []
+          }
+        },
+        {
+          "name": "PUT /profile/{id}",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). change username / e-mail (a new e-mail must be confirmed again)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /profile/{id}/avatar",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id/avatar",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id",
+                "avatar"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). upload a profile picture",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /profile/{id}/password",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id/password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id",
+                "password"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). change the password (needs the old one)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE /profile/{id}",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). delete the account and its data (body must confirm)",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /profile/email/verify?token=",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/profile/email/verify?token=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                "email",
+                "verify"
+              ],
+              "query": [
+                {
+                  "key": "token",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. confirm the e-mail address from the link in the e-mail",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "POST /profile/{id}/email/resend",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/profile/:id/email/resend",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "profile",
+                ":id",
+                "email",
+                "resend"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own id). send the confirmation link again (max 3 per hour)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Matchmaking and rooms (US-09 – US-11, US-32)",
+      "item": [
+        {
+          "name": "POST /matchmaking/join",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/matchmaking/join",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "matchmaking",
+                "join"
+              ]
+            },
+            "description": "Who: player. enter the ranked queue; 403 with the end time if the player is banned",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /matchmaking/status",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/matchmaking/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "matchmaking",
+                "status"
+              ]
+            },
+            "description": "Who: player. `IDLE`, `SEARCHING` (seconds waited) or `MATCHED` (`roomCode`)",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /matchmaking/cancel",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/matchmaking/cancel",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "matchmaking",
+                "cancel"
+              ]
+            },
+            "description": "Who: player. leave the queue",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /rooms",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms"
+              ]
+            },
+            "description": "Who: player. create a private room (invite link `/join/CODE`)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /rooms/mine",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/mine",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                "mine"
+              ]
+            },
+            "description": "Who: player. the player's open room, if any",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /rooms/{code}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. room state: players, ratings, ready flags, map votes, join deadline",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "POST /rooms/{code}/join",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code/join",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code",
+                "join"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. join a room (refused if a player blocked the other)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /rooms/{code}/ready",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code/ready",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code",
+                "ready"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. mark ready; the match starts when both are ready",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /rooms/{code}/vote",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code/vote",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code",
+                "vote"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. vote for a map (`mapId` 0-5)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /rooms/{code}/rematch",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code/rematch",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code",
+                "rematch"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. offer / accept a rematch after a match",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /rooms/{code}/leave",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/rooms/:code/leave",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rooms",
+                ":code",
+                "leave"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. leave the room",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Match (US-12 – US-21, US-24, US-25, US-33 – US-35)",
+      "item": [
+        {
+          "name": "GET /games/{code}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. full match state: map, both positions, doors, timers, result (also used to reconnect)",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /games/{code}/doors/{cp}/open",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/doors/:cp/open",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "doors",
+                ":cp",
+                "open"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                },
+                {
+                  "key": "cp",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. open door `cp` (1-4) at position `x,y`: returns the challenge and starts the 4-minute server timer",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /games/{code}/doors/{cp}/submit",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/doors/:cp/submit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "doors",
+                ":cp",
+                "submit"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                },
+                {
+                  "key": "cp",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. submit Java code; checked in the sandbox; unlocks the door if all tests pass",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /games/{code}/finish",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/finish",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "finish"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. claim the finish at position `x,y`; the server checks all doors are open and the player is at the exit",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /games/{code}/emote",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/emote",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "emote"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. send an emote (`wave`, `dance`) to the opponent",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /games/{code}/phrase",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/phrase",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "phrase"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player in the match. send a quick phrase (fixed list)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /games/history?limit=20",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/games/history?limit=20",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                "history"
+              ],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "20"
+                }
+              ]
+            },
+            "description": "Who: player. the player's last matches with results and rating changes",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /games/{code}/watch",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/games/:code/watch",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "games",
+                ":code",
+                "watch"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: friend of a player, admin. spectate a running match",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /replays/{code}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/replays/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "replays",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player of that match. replay of a finished match (kept 14 days)",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /solutions/match/{code}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/solutions/match/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "solutions",
+                "match",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player of that match. doors of the match with challenge ids",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /solutions/{challengeId}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/solutions/:challengeId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "solutions",
+                ":challengeId"
+              ],
+              "variable": [
+                {
+                  "key": "challengeId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player who met the challenge. shortest and fastest accepted solutions",
+            "header": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "Practice",
+      "item": [
+        {
+          "name": "GET /practice/challenge?difficulty=EASY",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/practice/challenge?difficulty=EASY",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "practice",
+                "challenge"
+              ],
+              "query": [
+                {
+                  "key": "difficulty",
+                  "value": "EASY"
+                }
+              ]
+            },
+            "description": "Who: player. a random published challenge (EASY / MEDIUM / HARD); optional `exclude` = ids to skip",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /practice/challenge/{id}/check",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/practice/challenge/:id/check",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "practice",
+                "challenge",
+                ":id",
+                "check"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. check code against the challenge's tests (nothing is recorded)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Progress, social, store",
+      "item": [
+        {
+          "name": "GET /leaderboard/me",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/leaderboard/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "leaderboard",
+                "me"
+              ]
+            },
+            "description": "Who: player. the player's own rank, even outside the top (US-27)",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /progress",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/progress",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "progress"
+              ]
+            },
+            "description": "Who: player. daily quests, achievements, season places, login streak",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /progress/daily-login",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/progress/daily-login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "progress",
+                "daily-login"
+              ]
+            },
+            "description": "Who: player. claim the daily login reward (once per UTC day)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /progress/unseen",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/progress/unseen",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "progress",
+                "unseen"
+              ]
+            },
+            "description": "Who: player. number of new rewards since the last visit",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /progress/seen",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/progress/seen",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "progress",
+                "seen"
+              ]
+            },
+            "description": "Who: player. mark rewards as seen",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /tournament",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/tournament",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tournament"
+              ]
+            },
+            "description": "Who: player. weekend tournament table and the player's points",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /players/{id}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/players/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "players",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: friend or self. public profile: rating, record, achievements, last 10 matches",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /friends",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/friends",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends"
+              ]
+            },
+            "description": "Who: player. friends with online status and pending requests",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /friends/requests",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/friends/requests",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                "requests"
+              ]
+            },
+            "description": "Who: player. send a friend request by `name`",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /friends/requests/{id}/accept",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/friends/requests/:id/accept",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                "requests",
+                ":id",
+                "accept"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. accept a request",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE /friends/requests/{id}",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/friends/requests/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                "requests",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. decline / cancel a request or remove a friend",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /friends/{userId}/challenge",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/friends/:userId/challenge",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                ":userId",
+                "challenge"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. invite an online friend to a duel",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /friends/invites",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/friends/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                "invites"
+              ]
+            },
+            "description": "Who: player. pending duel invitations",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /friends/invites/{code}/dismiss",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/friends/invites/:code/dismiss",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "friends",
+                "invites",
+                ":code",
+                "dismiss"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. dismiss an invitation",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /blocks",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/blocks",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blocks"
+              ]
+            },
+            "description": "Who: player. blocked players",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /blocks/{userId}",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/blocks/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blocks",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. block a player",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE /blocks/{userId}",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/blocks/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blocks",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. unblock",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /store",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/store",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "store"
+              ]
+            },
+            "description": "Who: player. skins with price and ownership, PIXELS balance (US-28)",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /store/buy/{skinId}",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/store/buy/:skinId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "store",
+                "buy",
+                ":skinId"
+              ],
+              "variable": [
+                {
+                  "key": "skinId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. buy a skin; price deducted once on the server (US-31)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /store/equip/{skinId}",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/store/equip/:skinId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "store",
+                "equip",
+                ":skinId"
+              ],
+              "variable": [
+                {
+                  "key": "skinId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player. equip an owned skin (US-29)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Teacher mode and lessons",
+      "item": [
+        {
+          "name": "GET /teacher/plans",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/teacher/plans",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "teacher",
+                "plans"
+              ]
+            },
+            "description": "Who: guest. subscription plans and prices",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            }
+          }
+        },
+        {
+          "name": "GET /teacher/status",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/teacher/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "teacher",
+                "status"
+              ]
+            },
+            "description": "Who: player. teacher access, trial and end date",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /teacher/trial",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/teacher/trial",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "teacher",
+                "trial"
+              ]
+            },
+            "description": "Who: player. start the free trial (once per account)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /teacher/request",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/teacher/request",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "teacher",
+                "request"
+              ]
+            },
+            "description": "Who: player. send a subscription request (plan, school, contact)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /payments/checkout",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/payments/checkout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payments",
+                "checkout"
+              ]
+            },
+            "description": "Who: player. start an online card payment (Freedom Pay), returns the payment page URL",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /payments/{orderId}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/payments/:orderId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payments",
+                ":orderId"
+              ],
+              "variable": [
+                {
+                  "key": "orderId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: player (own order). payment status",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /payments/freedom/result",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/payments/freedom/result",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payments",
+                "freedom",
+                "result"
+              ]
+            },
+            "description": "Who: Freedom Pay. signed payment callback; activates the subscription once",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /lessons",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons"
+              ]
+            },
+            "description": "Who: teacher. the teacher's lessons",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /lessons",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons"
+              ]
+            },
+            "description": "Who: teacher. create a lesson (title, map, 4 challenges, 5-180 minutes); returns the join code",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /lessons/catalog",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/catalog",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                "catalog"
+              ]
+            },
+            "description": "Who: teacher. challenges to pick from (own tasks first)",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /lessons/tasks",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/tasks",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                "tasks"
+              ]
+            },
+            "description": "Who: teacher. the teacher's own tasks",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /lessons/tasks",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/tasks",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                "tasks"
+              ]
+            },
+            "description": "Who: teacher. create an own task (the reference solution must pass its tests)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /lessons/tasks/{id}",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/tasks/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                "tasks",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: teacher. edit an own task",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/start",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/start",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "start"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: teacher. start the lesson",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/end",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/end",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "end"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: teacher. end the lesson",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /lessons/{code}/board",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/board",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "board"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: teacher. live table: every student and door",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /lessons/{code}/students/{id}",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/students/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "students",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                },
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: teacher. all submissions of one student",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/join",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/join",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "join"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: guest. a student joins with a `name`; returns the lesson token",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /lessons/{code}/me",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "me"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: student. the student's state in the lesson",
+            "header": [
+              {
+                "key": "X-Lesson-Token",
+                "value": "{{lessonToken}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/doors/{door}/open",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/doors/:door/open",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "doors",
+                ":door",
+                "open"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                },
+                {
+                  "key": "door",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: student. open a door: returns the task",
+            "header": [
+              {
+                "key": "X-Lesson-Token",
+                "value": "{{lessonToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/doors/{door}/submit",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/doors/:door/submit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "doors",
+                ":door",
+                "submit"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                },
+                {
+                  "key": "door",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: student. submit code for the door",
+            "header": [
+              {
+                "key": "X-Lesson-Token",
+                "value": "{{lessonToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /lessons/{code}/finish",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/lessons/:code/finish",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lessons",
+                ":code",
+                "finish"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: student. reach the exit",
+            "header": [
+              {
+                "key": "X-Lesson-Token",
+                "value": "{{lessonToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Administration (US-22, US-23, US-30)",
+      "item": [
+        {
+          "name": "GET /admin/challenges",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/challenges",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "challenges"
+              ]
+            },
+            "description": "Who: admin. all challenges with published flag",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/challenges",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/challenges",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "challenges"
+              ]
+            },
+            "description": "Who: admin. add a challenge; published only if the reference solution passes every test",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /admin/challenges/{id}/withdraw",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/challenges/:id/withdraw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "challenges",
+                ":id",
+                "withdraw"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. hide from new matches (running matches keep it)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /admin/challenges/{id}/publish",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/challenges/:id/publish",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "challenges",
+                ":id",
+                "publish"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. publish again",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /admin/cosmetics",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics"
+              ]
+            },
+            "description": "Who: admin. all store items",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/cosmetics",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics"
+              ]
+            },
+            "description": "Who: admin. publish a skin (name, texture, price, season-prize flag)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /admin/cosmetics/{id}",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. edit a skin",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /admin/cosmetics/{id}/texture",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics/:id/texture",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics",
+                ":id",
+                "texture"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. texture for the pixel editor",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/cosmetics/{id}/publish",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics/:id/publish",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics",
+                ":id",
+                "publish"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. show / hide a skin in the store",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /admin/cosmetics/{id}/withdraw",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/cosmetics/:id/withdraw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "cosmetics",
+                ":id",
+                "withdraw"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. show / hide a skin in the store",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /admin/users?q=",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/users?q=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "users"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. search users",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/users/{id}/balance",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/users/:id/balance",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "users",
+                ":id",
+                "balance"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. change a player's PIXELS",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /admin/users/{id}/teacher",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/users/:id/teacher",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "users",
+                ":id",
+                "teacher"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. give / extend / remove teacher access (+30 days, +1 year, no end, off)",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /admin/users/teacher-requests",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/users/teacher-requests",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "users",
+                "teacher-requests"
+              ]
+            },
+            "description": "Who: admin. open subscription requests",
+            "header": []
+          }
+        },
+        {
+          "name": "POST /admin/users/teacher-requests/{requestId}/close",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/admin/users/teacher-requests/:requestId/close",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "users",
+                "teacher-requests",
+                ":requestId",
+                "close"
+              ],
+              "variable": [
+                {
+                  "key": "requestId",
+                  "value": ""
+                }
+              ]
+            },
+            "description": "Who: admin. close a request",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /admin/stats?days=30",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/stats?days=30",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "stats"
+              ],
+              "query": [
+                {
+                  "key": "days",
+                  "value": "30"
+                }
+              ]
+            },
+            "description": "Who: admin. matches and per-challenge solve rate, attempts, solve time",
+            "header": []
+          }
+        },
+        {
+          "name": "GET /payments/admin/recent",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/payments/admin/recent",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payments",
+                "admin",
+                "recent"
+              ]
+            },
+            "description": "Who: admin. recent online payments",
+            "header": []
+          }
+        }
+      ]
+    }
+  ]
+}
